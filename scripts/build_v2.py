@@ -141,6 +141,22 @@ PHONE_QUESTIONS = {
     "services-pets-boarding": ["예약제로 운영하나요?", "1박 요금과 요구 접종을 알려 주세요.", "24시간 케어·CCTV 확인이 되나요?"],
 }
 
+# 첫 화면 빠른 업종 칩 (업종 key, 칩 라벨) — 해당 업종 검증 페이지로 바로 이동
+QUICK_CHIPS = [
+    ("services-health-pediatrics", "소아과"),
+    ("places-campsites", "캠핑장"),
+    ("services-events-florists", "꽃집"),
+    ("services-health-ophthalmology", "안과"),
+    ("services-health-dental", "치과"),
+    ("services-health-orthopedics", "정형외과"),
+    ("services-beauty-hair", "미용실"),
+    ("services-fitness-gyms", "헬스장"),
+    ("services-education-math", "수학학원"),
+    ("services-realestate-agents", "부동산"),
+    ("services-legal", "변호사"),
+    ("services-pets-vets", "동물병원"),
+]
+
 MODEL_SHORT = {
     "serpapi/naver-ai-overview": "네이버 브리핑",
     "openai/gpt-6-luna": "GPT",
@@ -736,7 +752,7 @@ h3{letter-spacing:-.01em}
 .crumb a:hover{border-color:var(--ink)}
 
 /* ── 히어로 ── */
-.hero{padding:40px 0 4px}
+.hero{padding:20px 0 4px}
 .hero-cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px 56px;align-items:start;margin-top:6px}
 .axes{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
 .axes li{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--rule2);font-size:14px;color:var(--ink2);line-height:1.5}
@@ -795,15 +811,18 @@ h3{letter-spacing:-.01em}
 .group-head .gmeta{font-size:12.5px;color:var(--ink3);margin-left:auto}
 .catlist{list-style:none;margin:0;padding:0}
 .catrow{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.5fr) 108px auto;gap:4px 18px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule2)}
+.catrow .cnamecell{display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:0}
 .catrow .cname{font-weight:700;font-size:16px;text-decoration:none;line-height:1.4}
 .catrow .cname:hover{text-decoration:underline}
+.catrow .cgen{font-size:11.5px;font-weight:600;color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--rule);line-height:1.5;padding:2px 0;white-space:nowrap}
+.catrow .cgen:hover,.catrow .cgen:focus{color:var(--ink);border-color:var(--ink)}
 .catrow .ctop{color:var(--ink2);font-size:13.5px;min-width:0;line-height:1.45}
 .catrow .ctop b{color:var(--ink);font-weight:600}
 .catrow .ctop .cn{font-variant-numeric:tabular-nums;color:var(--ink3);margin-left:6px;font-size:12px}
 .catrow .cflag{justify-self:end}
 @media(max-width:820px){
   .catrow{grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:11px 0}
-  .catrow .cname{grid-column:1;grid-row:1}
+  .catrow .cnamecell{grid-column:1;grid-row:1}
   .catrow .cflag{grid-column:2;grid-row:1}
   .catrow .ctop{grid-column:1 / -1}
   .catrow .cvotes{grid-column:1 / -1}
@@ -948,17 +967,81 @@ footer.foot a{color:var(--ink2)}
 .hidden{display:none}
 .ics a{font-weight:600}
 pre.code{overflow:auto;padding:14px 16px;border:1.5px solid #c4baa6;background:#f7f2e6;font:13px/1.65 ui-monospace,Menlo,Consolas,monospace;color:#181612;white-space:pre}
-#catsearch{width:100%;max-width:440px;padding:10px 12px;font:inherit;border:1.5px solid #8a8272;background:#fbf8ef;color:#181612}
 .fetchwarn{margin:10px 0;padding:10px 14px;border:1.5px solid #9b2317;background:#fbf3ef;color:#5c1f16;font-size:14px}
+
+/* ── 첫 화면 빠른 찾기 (히어로 최상단) ── */
+.quickfind{margin:0;border:2px solid var(--ink);background:var(--sheet);padding:16px 20px 14px}
+.qf-label{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:13.5px;font-weight:700;letter-spacing:.06em;color:var(--ink);margin:0 0 8px}
+.qf-label .small{font-weight:400;letter-spacing:0}
+.qf-row{display:flex;gap:8px;align-items:stretch}
+#catsearch{flex:1 1 auto;min-width:0;width:100%;max-width:760px;min-height:52px;padding:12px 16px;font:500 18px/1.4 "Plex",system-ui,sans-serif;border:2px solid var(--ink);background:#fffdf7;color:var(--ink);border-radius:0;-webkit-appearance:none;appearance:none}
+#catsearch::-webkit-search-cancel-button,#catsearch::-webkit-search-decoration{-webkit-appearance:none;display:none}
+#catsearch::placeholder{color:var(--ink3)}
+#catsearch:focus{outline:3px solid var(--ink);outline-offset:2px}
+.qf-clear{appearance:none;border:2px solid var(--ink);background:var(--ink);color:var(--paper);font:700 14px/1 "Plex",sans-serif;padding:0 16px;min-height:52px;cursor:pointer;white-space:nowrap}
+.qf-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 0}
+.qf-chips .ql{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--ink3);margin-right:2px}
+.chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--ink2);background:transparent;color:var(--ink);font-size:13.5px;font-weight:600;text-decoration:none;white-space:nowrap}
+.chip:hover,.chip:focus{background:var(--ink);color:var(--paper)}
+.qf-status{margin:10px 0 0;font-size:12.5px;color:var(--ink2);min-height:1.4em}
+.qf-status.is-slow,.qf-status.is-warn{color:var(--danger);font-weight:600}
+.qf-results{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--ink)}
+.qf-results li{border-bottom:1px solid var(--rule2)}
+.qf-results a{display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;padding:9px 2px;text-decoration:none;font-size:14px;line-height:1.45}
+.qf-results a:hover,.qf-results a:focus{background:var(--paper)}
+.qf-results b{font-weight:700}
+.qf-results .rmeta{color:var(--ink2);font-size:12px;text-align:right}
+.qf-count{margin:8px 0 0}
+.qf-more{margin:6px 0 0;font-size:12.5px}
+.qf-next{margin:8px 0 0;font-size:12.5px;color:var(--ink2)}
+.qf-scene{margin:10px 0 0;font-size:12.5px;color:var(--ink2);line-height:1.55}
+.datastatus{margin:8px 0 0;font-size:12px;color:var(--ink2)}
+.datastatus.is-slow,.datastatus.is-warn{color:var(--danger);font-weight:600}
+
+/* ── 모바일 터치 타깃 44px · 360px 대응 ── */
+@media(max-width:720px){
+  .quickfind{padding:12px 12px 12px}
+  #catsearch{font-size:16px;min-height:48px;padding:10px 12px}
+  .qf-clear{min-height:48px;padding:0 12px}
+  .chip{min-height:44px;padding:0 13px;font-size:14px}
+  .qf-results a{padding:10px 2px;min-height:44px}
+  .qf-results .rmeta{text-align:left}
+  .fbtn{min-height:44px;padding:10px 13px;font-size:13.5px}
+  .logo{display:inline-flex;align-items:center;min-height:44px}
+  .nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-bottom:0}
+  .ent .elinks{display:flex;flex-wrap:wrap;gap:0 14px}
+  .ent .elinks a{display:inline-flex;align-items:center;min-height:44px;margin-right:0}
+  .story .links a{display:inline-flex;align-items:center;min-height:44px}
+  .cnamecell{flex-direction:row;flex-wrap:wrap;align-items:center;gap:0 10px}
+  .catrow .cname,.catrow .cgen{display:inline-flex;align-items:center;min-height:44px}
+  .catrow .cname{min-width:44px}
+  aside .box a,.callout .call-go a,main p.small a{display:inline-flex;align-items:center;min-height:44px}
+  .foot-links a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+  .ics a,.crumb a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+  .qf-next a{display:inline-flex;align-items:center;min-height:44px}
+  .mast-strip{flex-wrap:wrap;row-gap:2px}
+}
+@media(max-width:390px){
+  .wrap{padding:0 14px}
+  .qf-chips{gap:6px}
+  .chip{font-size:13.5px;padding:0 11px}
+  h1{font-size:30px}
+  .kpi b{font-size:24px}
+  .catrow .cgen{white-space:normal}
+}
 """
 
 JS = r"""
 (function(){
-  var bar=document.querySelector('[data-filterbar]');
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+
+  /* ── 1. 업종 페이지 상태 필터 ── */
+  var bar=$('[data-filterbar]');
   if(bar){
-    var btns=bar.querySelectorAll('.fbtn');
-    var rows=document.querySelectorAll('[data-status]');
-    var cnt=document.querySelector('[data-fcount]');
+    var btns=$$('.fbtn',bar);
+    var rows=$$('[data-status]');
+    var cnt=$('[data-fcount]');
     var apply=function(f){
       var shown=0;
       rows.forEach(function(r){
@@ -972,23 +1055,127 @@ JS = r"""
     btns.forEach(function(b){ b.addEventListener('click', function(){ apply(b.getAttribute('data-filter')); }); });
     apply('all');
   }
-  var q=document.getElementById('catsearch');
+
+  /* ── 2. 첫 화면 업종·업체 찾기 (히어로 최상단) ── */
+  var q=$('#catsearch');
   if(q){
-    var crows=[].slice.call(document.querySelectorAll('#fields .catrow'));
-    var ccnt=document.getElementById('catcount');
-    var filt=function(){
-      var t=(q.value||'').trim().toLowerCase(), n=0;
+    var crows=$$('#fields .catrow');
+    var ccnt=$('#catcount');
+    var st=$('#qfstatus');
+    var res=$('#qfresults');
+    var more=$('#qfmore');
+    var clear=$('#qfclear');
+    var catsDom=crows.map(function(r){
+      var a=r.querySelector('.cname');
+      return {n:a?a.textContent:'', u:a?a.getAttribute('href'):''};
+    });
+    var index=null, indexState='idle';
+    var SLOW_MS=1500, TIMEOUT_MS=5000;
+    var norm=function(s){ return (s||'').toLowerCase().replace(/\s+/g,''); };
+    var setStatus=function(txt,cls){ if(!st) return; st.textContent=txt||''; st.className='qf-status'+(cls?' '+cls:''); };
+    var loadIndex=function(){
+      if(indexState==='loading'||indexState==='slow'||indexState==='ready') return;
+      indexState='loading';
+      setStatus('업체 검색 색인을 불러오는 중… 잠시만 기다려 주세요.');
+      var slowT=setTimeout(function(){
+        if(indexState==='loading'){ indexState='slow'; setStatus('색인 응답이 느립니다 — 계속 기다리는 중입니다. 업종 이름은 아래 60개 업종 목록에서 지금 바로 걸러집니다.','is-slow'); }
+      }, SLOW_MS);
+      var ctrl=(typeof AbortController!=='undefined')?new AbortController():null;
+      var to=setTimeout(function(){ if(ctrl) ctrl.abort(); }, TIMEOUT_MS);
+      fetch(q.getAttribute('data-index')||'assets/search-index.json', ctrl?{signal:ctrl.signal}:undefined)
+        .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+        .then(function(j){
+          clearTimeout(slowT); clearTimeout(to);
+          index=j; indexState='ready';
+          setStatus('업체 '+(j.n||0).toLocaleString()+'곳 검색 준비됨 — 이름을 넣으면 업종·업체가 바로 나옵니다.');
+          if((q.value||'').trim()) run();
+        })
+        .catch(function(e){
+          clearTimeout(slowT); clearTimeout(to);
+          indexState='error';
+          var why=(e&&e.name==='AbortError')?'응답 시간 초과':((e&&e.message)||'네트워크 오류');
+          setStatus('업체 색인을 불러오지 못했습니다('+why+') — 업종 이름은 아래 60개 업종 목록에서 걸러지고, 브라우저 찾기(Ctrl+F)도 그대로 됩니다.','is-warn');
+        });
+    };
+    var li=function(href,title,meta){
+      var el=document.createElement('li');
+      var a=document.createElement('a'); a.setAttribute('href',href);
+      var b=document.createElement('b'); b.textContent=title;
+      var m=document.createElement('span'); m.className='rmeta'; m.textContent=meta;
+      a.appendChild(b); a.appendChild(m); el.appendChild(a); return el;
+    };
+    var STATUS_KO={danger:'종료 의심',warn:'변동 주의',note:'예약제',ok:'안심'};
+    var run=function(){
+      var raw=(q.value||'').trim(), t=norm(raw);
+      if(clear) clear.hidden=!raw;
+      var n=0;
       crows.forEach(function(r){
-        var ok=!t||r.textContent.toLowerCase().indexOf(t)>-1;
+        var hay=norm(r.getAttribute('data-q')||r.textContent);
+        var ok=!t||hay.indexOf(t)>-1;
         r.classList.toggle('is-hidden',!ok); if(ok) n++;
       });
-      document.querySelectorAll('#fields .group').forEach(function(g){
-        g.classList.toggle('is-hidden', !g.querySelector('.catrow:not(.is-hidden)'));
-      });
-      if(ccnt) ccnt.textContent=(t?'검색 결과 ':'전체 ')+n+'개 업종'+(t&&!n?' — 다른 낱말로 찾아보세요':'');
+      $$('#fields .group').forEach(function(g){ g.classList.toggle('is-hidden', !g.querySelector('.catrow:not(.is-hidden)')); });
+      if(ccnt) ccnt.textContent=(raw?'목록에서 걸러진 업종 ':'전체 ')+n+'개 업종'+(raw&&!n?' — 다른 낱말로 찾아보세요':'');
+      if(!res) return;
+      while(res.firstChild) res.removeChild(res.firstChild);
+      if(more) more.textContent='';
+      if(!t){ res.hidden=true; return; }
+      res.hidden=false;
+      var shown=0;
+      catsDom.forEach(function(c){ if(shown<6 && norm(c.n).indexOf(t)>-1){ res.appendChild(li(c.u,c.n,'업종')); shown++; } });
+      var eShown=0;
+      if(index && index.entities){
+        for(var i=0;i<index.entities.length && eShown<12;i++){
+          var e=index.entities[i];
+          if(norm(e[0]).indexOf(t)>-1){ res.appendChild(li(e[2], e[0], e[1]+' · '+(STATUS_KO[e[3]]||''))); eShown++; }
+        }
+      }
+      if(more && n) more.innerHTML='<a href="#fields">아래 60개 업종 목록에서 '+n+'개 업종 보기 ↓</a>';
+      if(!shown && !eShown){
+        if(indexState==='ready') setStatus('‘'+raw+'’에 해당하는 업종·업체가 없습니다. 다른 낱말로 찾아보세요 (예: 캠핑장, 소아과, 꽃집).','is-warn');
+        else if(indexState==='error') setStatus('‘'+raw+'’에 해당하는 업종이 목록에 없습니다. 업체 검색 색인을 불러오지 못해 업체 이름은 찾지 못했습니다.','is-warn');
+        else setStatus('‘'+raw+'’에 해당하는 업종이 목록에 없습니다. 업체 색인을 기다리는 중…','is-slow');
+      } else if(indexState==='ready'){
+        setStatus('‘'+raw+'’ 검색 결과 — 업종 '+shown+'개 · 업체 '+eShown+'곳');
+      } else if(indexState==='error'){
+        setStatus('‘'+raw+'’ 검색 결과 — 업종 '+shown+'개 (업체 색인은 불러오지 못했습니다)','is-warn');
+      } else {
+        setStatus('‘'+raw+'’ 검색 결과 — 업종 '+shown+'개 · 업체 색인을 불러오는 중…', indexState==='slow'?'is-slow':'');
+      }
     };
-    q.addEventListener('input',filt);
-    if((q.value||'').trim()) filt();
+    q.addEventListener('input', function(){ loadIndex(); run(); });
+    q.addEventListener('focus', function(){ loadIndex(); });
+    if(clear) clear.addEventListener('click', function(){ q.value=''; run(); q.focus(); });
+    if((q.value||'').trim()) run();
+    loadIndex();
+  }
+
+  /* ── 3. 자료 상태(fetch_status.json) — 로딩·느린 응답·실패 안내 ── */
+  var ds=$$('[data-fetchstatus]');
+  if(ds.length && typeof fetch==='function'){
+    var week=ds[0].getAttribute('data-week')||'';
+    var url=ds[0].getAttribute('data-status-url')||'data/fetch_status.json';
+    var base='마지막으로 받은 판('+week+') 기준 화면을 그대로 보여 줍니다.';
+    var fmt=function(s){ if(!s) return '기록 없음'; return String(s).replace('T',' ').replace(/\+\d\d:\d\d$|Z$/,'')+' UTC'; };
+    var render=function(txt,cls){ ds.forEach(function(el){ el.textContent=txt; el.className='datastatus'+(cls?' '+cls:''); }); };
+    var sT=setTimeout(function(){ render('자료 상태 응답이 느립니다 — 확인 중입니다. '+base,'is-slow'); }, 4000);
+    var ctrl2=(typeof AbortController!=='undefined')?new AbortController():null;
+    var rT=setTimeout(function(){ if(ctrl2) ctrl2.abort(); }, 8000);
+    fetch(url, ctrl2?{signal:ctrl2.signal}:undefined)
+      .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+      .then(function(j){
+        clearTimeout(sT); clearTimeout(rT);
+        if(j && j.ok===false){
+          render('⚠ GenRank.com API에서 새 자료를 받지 못해 '+base+' (오류: '+(j.error||'응답 없음')+')','is-warn');
+        } else {
+          render('자료 상태 정상 · '+(j.week_start||week)+' 판 · 마지막 갱신 '+fmt(j.last_success)+' (data/fetch_status.json)');
+        }
+      })
+      .catch(function(e){
+        clearTimeout(sT); clearTimeout(rT);
+        var why=(e&&e.name==='AbortError')?'응답 시간 초과(8초)':((e&&e.message)||'네트워크 오류');
+        render('자료 상태 파일(data/fetch_status.json)을 불러오지 못했습니다('+why+'). '+base,'is-warn');
+      });
   }
 })();
 """
@@ -1016,7 +1203,7 @@ def page(title, desc, rel, body, og=None, canonical=None, extra_head="", js=Fals
 </head>
 <body>
 {body}
-{f'<script src="{rel}assets/app.js"></script>' if js else ''}
+<script src="{rel}assets/app.js"></script>
 </body>
 </html>
 """
@@ -1049,6 +1236,7 @@ def footer(rel):
 <p><b>출처: GenRank.com</b> — 이 화면의 AI 추천·4주 호명 수·인용 문장은 GenRank.com API v2 응답({WEEK_LABEL} · {WEEK_START} 측정, 4주 창 {WIN_FROM}~{WIN_TO})에서 가져왔습니다.</p>
 <p>4주 호명 수(6곳×4주=24칸)는 GenRank.com 공식 순위 점수와 다른 숫자입니다. AI 추천은 품질·판매 순위가 아니며, 이 화면의 배지는 GenRank.com 공식 지표가 아닙니다. 방문 전에 전화로 확인하세요.</p>
 <div class="foot-links"><a href="{rel}about/index.html">검증 규칙</a><a href="{rel}runs/index.html">측정 주</a><a href="{rel}next-edition.ics">다음 판(2026-12-27) 캘린더에 넣기 (.ics)</a><a href="https://www.genrank.com/ko-kr/r/{REGION_SLUG}" rel="noopener">GenRank 부천 지역 지수</a><a href="https://www.genrank.com/ko-kr/contest" rel="noopener">GenRank.com 공모전 2027</a></div>
+<p class="datastatus" data-fetchstatus data-status-url="{rel}data/fetch_status.json" data-week="{WEEK_START}">자료 상태 확인 중… (마지막으로 받은 판 {WEEK_START})</p>
 <p class="src-note">데이터 출처: GenRank.com (https://www.genrank.com). 이 사이트는 주최사와 별개이며, GenRank.com이 추천 업체를 보증하지 않습니다.</p>
 </div>
 </div>
@@ -1172,8 +1360,10 @@ def build_home(site):
                 flag = '<span class="badge b-unanim">만장일치 6/6</span>'
             else:
                 flag = f'<span class="badge b-major">다수 합의 {c["consensus"]["models"]}/6</span>'
+            qhay = esc(f"{c['name']} {top['name']} {g['name']}")
             rows.append(
-                f'<li class="catrow"><a class="cname" href="c/{esc(c["key"])}/index.html">{esc(c["name"])}</a>'
+                f'<li class="catrow" data-q="{qhay}"><span class="cnamecell"><a class="cname" href="c/{esc(c["key"])}/index.html">{esc(c["name"])}</a>'
+                f'<a class="cgen" href="{esc(c["genrank_category_url"])}" rel="noopener" target="_blank" title="GenRank.com 공식 부천 {esc(c["name"])} 순위 페이지">GenRank.com {esc(c["name"])} 순위 ↗</a></span>'
                 f'<span class="ctop"><b>{esc(top["name"])}</b><span class="cn">{top["mentions"]}/24</span></span>'
                 f'<span class="cvotes">{votes_html(top["models_named"], cls="split" if top["models_named"] <= 3 else "")}</span>'
                 f'<span class="cflag">{flag}</span></li>')
@@ -1191,14 +1381,32 @@ def build_home(site):
 </div>
 <p class="small" style="margin-top:10px">합의 미터(▮▮▮▮▯▯ 4/6)는 4주 동안 AI 6곳 중 몇 곳이 그 이름을 댔는지입니다. 6/6이면 만장일치, 3곳 이하면 의견 분열로 봅니다.</p>'''
 
+    chips_html = "".join(
+        f'<a class="chip" href="c/{esc(k)}/index.html">{esc(lbl)}</a>' for k, lbl in QUICK_CHIPS if k in by_key
+    )
     body = f"""{header('', '')}
 <main class="wrap">
 <section class="hero">
+<div class="quickfind" id="quickfind" role="search" aria-label="업종·업체 찾기">
+<label class="qf-label" for="catsearch">업종·업체 찾기 <span class="small">부천 60개 업종 · {T['entities']:,}곳 — 업종이나 업체 이름을 넣으면 바로 열립니다</span></label>
+<div class="qf-row">
+<input id="catsearch" type="search" placeholder="예: 캠핑장, 소아과, 꽃집, 여월농업공원" aria-label="업종·업체 이름으로 찾기" autocomplete="off" enterkeyhint="search" data-index="assets/search-index.json">
+<button type="button" id="qfclear" class="qf-clear" hidden>지우기</button>
+</div>
+<div class="qf-chips" aria-label="빠른 업종"><span class="ql">빠른 업종</span>{chips_html}</div>
+<p class="qf-status" id="qfstatus" role="status" aria-live="polite">업체 검색 색인을 불러오는 중…</p>
+<ul class="qf-results" id="qfresults" aria-label="검색 결과" hidden></ul>
+<p class="qf-more" id="qfmore"></p>
+<p class="small qf-count" id="catcount">전체 60개 업종</p>
+<p class="qf-scene"><b>여는 순간</b> — 주말에 아이와 갈 캠핑장·소아과·학원을 고르는 부모가, 지도 앱에서 찾은 곳을 예약·방문하기 전날 밤. 업체를 누르면 AI 원문 근거와 <b>전화로 물어볼 것 3개</b>, <b>네이버 지도에서 찾기</b>가 이어집니다.</p>
+<p class="qf-next">다음 판은 2026-12-27(일) 00:00 KST — <a href="next-edition.ics">새 판 나오면 다시 보기: 캘린더에 넣기 (.ics)</a> · <a href="#fields">60개 업종 목록으로 건너뛰기 ↓</a></p>
+<p class="datastatus" data-fetchstatus data-status-url="data/fetch_status.json" data-week="{WEEK_START}">자료 상태 확인 중… (마지막으로 받은 판 {WEEK_START})</p>
+<noscript><p class="qf-status">JavaScript를 꺼 두어도 아래 60개 업종 목록과 업종별 GenRank.com 링크·검증 내용은 그대로 보입니다. 검색 대신 브라우저 찾기(Ctrl+F)를 쓰세요.</p></noscript>
+</div>
 <p class="kicker">부천시 · {WEEK_LABEL} ({WEEK_START} 측정) · AI 6곳</p>
 <h1>AI가 추천한 우리 동네,<br>가기 전에 <em>팩트체크</em>.</h1>
 <div class="hero-cols">
 <p class="lead">AI 6곳이 4주 동안 부천 업체 {T['entities']:,}곳을 불렀습니다. 그중 <b>지금도 영업 중인지</b>, <b>AI들 말이 맞는지</b>, <b>뭘 물어보고 가야 하는지</b>를 GenRank.com API v2 응답의 원문 문장으로 검증했습니다.</p>
-<p class="small"><b>여는 순간</b> — 주말에 아이와 갈 캠핑장·소아과·학원을 고르는 부모가, 지도 앱에서 찾은 곳을 예약·방문하기 전날 밤. 업체를 누르면 AI 원문 근거와 <b>전화로 물어볼 것 3개</b>, <b>네이버 지도에서 찾기</b>가 이어집니다.<br>다음 판은 2026-12-27(일) 00:00 KST — <a href="next-edition.ics">새 판 나오면 다시 보기: 캘린더에 넣기 (.ics)</a></p>
 <ol class="axes">
 <li><span class="ax-no">01</span><span><b>폐업·영업 변동 위험 탐지</b>“운영 종료”, “폐장”, “동절기 휴무” 같은 문장을 AI 답변에서 찾아 출처 AI와 함께 표시</span></li>
 <li><span class="ax-no">02</span><span><b>AI 합의 강도 진단</b>6곳 중 몇 곳이 같은 이름을 댔는지 — 만장일치 6/6부터 의견 분열 3/6 이하까지</span></li>
@@ -1242,10 +1450,7 @@ def build_home(site):
 
 <section class="sec" id="fields">
 <div class="sec-head"><h2>생활 분야별 60개 업종</h2><span class="sec-note">업종을 누르면 검증 목록 · 전화 질문 · 인용 출처가 열립니다</span></div>
-<p class="small" style="margin:0 0 4px">각 줄은 왼쪽부터 업종 · 4주 호명 1위(6곳×4주=24칸 중 호명 횟수) · 합의 미터 · 대표 신호입니다. 실시간 순위 차트가 아니라 “가기 전에 무엇을 확인해야 하는지”의 목차입니다.</p>
-<div style="margin:10px 0 14px"><label for="catsearch" class="small"><b>업종·업체 찾기</b> — 이름을 넣으면 아래 60개 업종 목록을 바로 걸러 줍니다.</label><br>
-<input id="catsearch" type="search" placeholder="예: 캠핑장, 소아과, 꽃집, 학원" aria-label="업종·업체 찾기" autocomplete="off">
-<p class="small" id="catcount" style="margin:6px 0 0">전체 60개 업종</p></div>
+<p class="small" style="margin:0 0 4px">각 줄은 왼쪽부터 업종 · 4주 호명 1위(6곳×4주=24칸 중 호명 횟수) · 합의 미터 · 대표 신호입니다. 업종 이름 아래 <b>GenRank.com ○○ 순위 ↗</b>는 그 업종의 GenRank.com 공식 부천 순위 페이지로 바로 가는 링크입니다. 실시간 순위 차트가 아니라 “가기 전에 무엇을 확인해야 하는지”의 목차입니다. <a href="#quickfind">맨 위 ‘업종·업체 찾기’로 돌아가기 ↑</a></p>
 {''.join(group_html)}
 </section>
 
@@ -1619,7 +1824,12 @@ Authorization: Bearer $GENRANK_API_KEY
 <p class="lead"><b>새 판 갱신</b> — 한국어 지수는 매주 일요일 00:00 KST에 새 판이 나옵니다. <code>python3 genrank_fetch.py update</code> 가 <code>/runs</code>로 마지막 완료 판을 확인해, 로컬 <code>data/</code>보다 새로우면 60개 업종의 questions·results·history를 다시 받아 저장하고 <code>scripts/build_v2.py</code>로 사이트를 다시 빌드합니다. <code>python3 genrank_fetch.py status</code> 로 새 판 여부와 남은 API 한도를 확인합니다.</p>
 <p class="lead"><b>응답이 없을 때</b> — 갱신이 실패하거나 응답이 비면 마지막으로 받아 둔 판을 그대로 두고 <code>data/fetch_status.json</code>에 실패를 기록하며, 화면 맨 위에 “마지막으로 받은 판” 안내 줄을 띄웁니다. 업종에 4주 호명 업체가 없으면 목록 대신 안내 문구를 보여 줍니다.</p>
 
-<h2 style="margin-top:38px">7. 출처·저작권</h2>
+<h2 style="margin-top:38px">7. 첫 화면·검색·GenRank.com 업종 링크·로딩 안내</h2>
+<p class="lead"><b>첫 화면</b> — 맨 위 ‘업종·업체 찾기’ 입력창(히어로 최상단, 설명보다 위)에 업종·업체 이름을 넣으면 60개 업종 목록이 즉시 걸러지고, 업체 3,030곳 색인(<code>assets/search-index.json</code>)에서 이름이 맞는 업체를 최대 12곳까지 보여 줍니다. ‘소아과·캠핑장·꽃집·안과·치과…’ 빠른 업종 칩은 해당 검증 페이지로 바로 갑니다.</p>
+<p class="lead"><b>GenRank.com 업종 링크</b> — 첫 HTML(<code>index.html</code>)의 60개 업종 줄마다 그 업종의 GenRank.com 부천 순위 페이지(<code>https://www.genrank.com/ko-kr/c/&lt;업종키&gt;/r/gg-bucheon</code>) 링크를 직접 넣었습니다. 업종 페이지·업체 카드의 GenRank.com 링크와 같은 주소입니다.</p>
+<p class="lead"><b>로딩·느린 응답·실패 안내</b> — 화면을 연 뒤 JS가 <code>data/fetch_status.json</code>과 <code>assets/search-index.json</code>을 비동기로 읽습니다. 읽는 동안 “확인 중…/불러오는 중…”, 1.5~4초 넘게 응답이 없으면 “응답이 느립니다 — 마지막으로 받은 판(2026-12-20) 기준 화면을 그대로 보여 줍니다”, 실패하면 “불러오지 못했습니다 — 아래 60개 업종 목록에서 찾아 주세요”로 바꿔 보여 줍니다. 필터 결과가 0곳이면 “이 조건에 해당하는 업체가 없습니다. ‘전체’를 눌러 보세요.”를 표시합니다. JS를 꺼도 정적 HTML의 60개 업종·업체 검증 내용·GenRank.com 링크는 그대로 보입니다.</p>
+
+<h2 style="margin-top:38px">8. 출처·저작권</h2>
 <p class="lead">데이터 출처: GenRank.com. GenRank.com의 이용 조건에 따라 화면마다 출처를 밝히고 해당 GenRank.com 페이지로 링크합니다. 이 사이트는 공식 순위 사이트가 아니며, GenRank.com의 지수를 다시 배포하지 않습니다.</p>
 <p class="small" style="margin-top:12px">API 키는 빌드할 때 환경변수로만 쓰고 저장소·화면에 넣지 않습니다. 사이트는 정적 HTML로 생성하며 서버·유료 API가 없습니다.</p>
 </main>
@@ -1640,6 +1850,7 @@ def build_runs(site):
 <h1>언제 잰 자료인가</h1>
 <p class="lead">GenRank.com 한국어 지역 지수 최신 판: <b>{esc(r['week_start'])}</b> ({esc(str(r['status']))}, 문항 {r['questions_completed']}/{r['questions_total']}, 완료 {esc(str(r['completed_at']))} UTC). 새 판은 매주 일요일 00:00 KST에 나오고, 다음 판은 2026-12-27(일)입니다.</p>
 <p class="ics" style="margin-top:12px"><a href="../next-edition.ics">다음 판 날짜를 캘린더에 넣기 (.ics)</a></p>
+<p class="small" style="margin-top:8px">마지막 갱신 기록(<code>data/fetch_status.json</code>): {('정상' if FETCH_STATUS.get('ok', True) else '실패 — 마지막으로 받은 판을 보여 주는 중')} · 시도 {esc(str(FETCH_STATUS.get('last_attempt') or '기록 없음'))} · 성공 {esc(str(FETCH_STATUS.get('last_success') or '기록 없음'))} UTC</p>
 <h2 style="margin-top:36px">이 사이트가 읽은 60개 업종</h2>
 <div class="table-wrap"><table class="pm"><tr><th>업종 키</th><th>이름</th><th>분야</th><th class="n">측정 주</th><th class="n">4주 호명 업체</th><th class="n">1위 합의</th></tr>{rows}</table></div>
 <p class="small" style="margin-top:10px">부천시 지역 지수는 업종 65개(공개 60개)를 측정 중입니다. 이 사이트는 공개된 60개 업종을 모두 다룹니다.</p>
@@ -1666,6 +1877,34 @@ def build_404():
 </main>
 {footer('')}"""
     (APP / "404.html").write_text(page(f"찾을 수 없음 | {SITE_NAME}", "이 주소에는 화면이 없습니다.", "", body, extra_head='<meta name="robots" content="noindex">'), encoding="utf-8")
+
+
+def build_search_index(site):
+    """첫 화면 ‘업종·업체 찾기’ 색인 — 업체 3,030곳 이름·업종·링크·상태 (JS가 비동기로 읽는다)."""
+    page_slugs = entity_page_slugs(site)
+    cats = [{"n": c["name"], "u": f"c/{c['key']}/index.html"} for c in site["categories"]]
+    ents = []
+    for c in site["categories"]:
+        ents_c = c["entities"]
+        shown_at = {e["slug"] for e in ents_c[:15]} | {e["slug"] for e in ents_c[15:] if e["status"] in ("danger", "warn")}
+        for e in ents_c:
+            if e["slug"] in page_slugs:
+                url = f"e/{e['slug']}/index.html"
+            elif e["slug"] in shown_at:
+                url = f"c/{c['key']}/index.html#{e['slug']}"
+            else:
+                url = f"c/{c['key']}/index.html"
+            ents.append([e["name"], c["name"], url, e["status"]])
+    data = {"week_start": WEEK_START, "n": len(ents), "categories": cats, "entities": ents}
+    out = APP / "assets" / "search-index.json"
+    out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return len(ents)
+
+
+def build_fetch_status_public():
+    """공개용 data/fetch_status.json — 화면 JS가 열 때마다 읽어 로딩·느린 응답·실패 안내를 보여 준다."""
+    pub = {k: FETCH_STATUS.get(k) for k in ("ok", "week_start", "last_attempt", "last_success", "error")}
+    (APP / "data" / "fetch_status.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def build_site_files(site):
@@ -1787,9 +2026,10 @@ def main():
         build_question(site, c)
     n_ent = build_entities(site)
     build_about(site); build_runs(site); build_404(); build_site_files(site)
+    n_idx = build_search_index(site); build_fetch_status_public()
     build_og(site)
     T = site["totals"]
-    print("built categories:", len(site["categories"]), "entity pages:", n_ent)
+    print("built categories:", len(site["categories"]), "entity pages:", n_ent, "search index entities:", n_idx)
     print("totals:", json.dumps(T, ensure_ascii=False))
     print("site url:", SITE_URL)
 

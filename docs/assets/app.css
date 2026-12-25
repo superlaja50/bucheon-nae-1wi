@@ -47,7 +47,7 @@ h3{letter-spacing:-.01em}
 .crumb a:hover{border-color:var(--ink)}
 
 /* ── 히어로 ── */
-.hero{padding:40px 0 4px}
+.hero{padding:20px 0 4px}
 .hero-cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px 56px;align-items:start;margin-top:6px}
 .axes{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
 .axes li{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--rule2);font-size:14px;color:var(--ink2);line-height:1.5}
@@ -106,15 +106,18 @@ h3{letter-spacing:-.01em}
 .group-head .gmeta{font-size:12.5px;color:var(--ink3);margin-left:auto}
 .catlist{list-style:none;margin:0;padding:0}
 .catrow{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.5fr) 108px auto;gap:4px 18px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule2)}
+.catrow .cnamecell{display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:0}
 .catrow .cname{font-weight:700;font-size:16px;text-decoration:none;line-height:1.4}
 .catrow .cname:hover{text-decoration:underline}
+.catrow .cgen{font-size:11.5px;font-weight:600;color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--rule);line-height:1.5;padding:2px 0;white-space:nowrap}
+.catrow .cgen:hover,.catrow .cgen:focus{color:var(--ink);border-color:var(--ink)}
 .catrow .ctop{color:var(--ink2);font-size:13.5px;min-width:0;line-height:1.45}
 .catrow .ctop b{color:var(--ink);font-weight:600}
 .catrow .ctop .cn{font-variant-numeric:tabular-nums;color:var(--ink3);margin-left:6px;font-size:12px}
 .catrow .cflag{justify-self:end}
 @media(max-width:820px){
   .catrow{grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:11px 0}
-  .catrow .cname{grid-column:1;grid-row:1}
+  .catrow .cnamecell{grid-column:1;grid-row:1}
   .catrow .cflag{grid-column:2;grid-row:1}
   .catrow .ctop{grid-column:1 / -1}
   .catrow .cvotes{grid-column:1 / -1}
@@ -259,5 +262,65 @@ footer.foot a{color:var(--ink2)}
 .hidden{display:none}
 .ics a{font-weight:600}
 pre.code{overflow:auto;padding:14px 16px;border:1.5px solid #c4baa6;background:#f7f2e6;font:13px/1.65 ui-monospace,Menlo,Consolas,monospace;color:#181612;white-space:pre}
-#catsearch{width:100%;max-width:440px;padding:10px 12px;font:inherit;border:1.5px solid #8a8272;background:#fbf8ef;color:#181612}
 .fetchwarn{margin:10px 0;padding:10px 14px;border:1.5px solid #9b2317;background:#fbf3ef;color:#5c1f16;font-size:14px}
+
+/* ── 첫 화면 빠른 찾기 (히어로 최상단) ── */
+.quickfind{margin:0;border:2px solid var(--ink);background:var(--sheet);padding:16px 20px 14px}
+.qf-label{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:13.5px;font-weight:700;letter-spacing:.06em;color:var(--ink);margin:0 0 8px}
+.qf-label .small{font-weight:400;letter-spacing:0}
+.qf-row{display:flex;gap:8px;align-items:stretch}
+#catsearch{flex:1 1 auto;min-width:0;width:100%;max-width:760px;min-height:52px;padding:12px 16px;font:500 18px/1.4 "Plex",system-ui,sans-serif;border:2px solid var(--ink);background:#fffdf7;color:var(--ink);border-radius:0;-webkit-appearance:none;appearance:none}
+#catsearch::-webkit-search-cancel-button,#catsearch::-webkit-search-decoration{-webkit-appearance:none;display:none}
+#catsearch::placeholder{color:var(--ink3)}
+#catsearch:focus{outline:3px solid var(--ink);outline-offset:2px}
+.qf-clear{appearance:none;border:2px solid var(--ink);background:var(--ink);color:var(--paper);font:700 14px/1 "Plex",sans-serif;padding:0 16px;min-height:52px;cursor:pointer;white-space:nowrap}
+.qf-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 0}
+.qf-chips .ql{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--ink3);margin-right:2px}
+.chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--ink2);background:transparent;color:var(--ink);font-size:13.5px;font-weight:600;text-decoration:none;white-space:nowrap}
+.chip:hover,.chip:focus{background:var(--ink);color:var(--paper)}
+.qf-status{margin:10px 0 0;font-size:12.5px;color:var(--ink2);min-height:1.4em}
+.qf-status.is-slow,.qf-status.is-warn{color:var(--danger);font-weight:600}
+.qf-results{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--ink)}
+.qf-results li{border-bottom:1px solid var(--rule2)}
+.qf-results a{display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;padding:9px 2px;text-decoration:none;font-size:14px;line-height:1.45}
+.qf-results a:hover,.qf-results a:focus{background:var(--paper)}
+.qf-results b{font-weight:700}
+.qf-results .rmeta{color:var(--ink2);font-size:12px;text-align:right}
+.qf-count{margin:8px 0 0}
+.qf-more{margin:6px 0 0;font-size:12.5px}
+.qf-next{margin:8px 0 0;font-size:12.5px;color:var(--ink2)}
+.qf-scene{margin:10px 0 0;font-size:12.5px;color:var(--ink2);line-height:1.55}
+.datastatus{margin:8px 0 0;font-size:12px;color:var(--ink2)}
+.datastatus.is-slow,.datastatus.is-warn{color:var(--danger);font-weight:600}
+
+/* ── 모바일 터치 타깃 44px · 360px 대응 ── */
+@media(max-width:720px){
+  .quickfind{padding:12px 12px 12px}
+  #catsearch{font-size:16px;min-height:48px;padding:10px 12px}
+  .qf-clear{min-height:48px;padding:0 12px}
+  .chip{min-height:44px;padding:0 13px;font-size:14px}
+  .qf-results a{padding:10px 2px;min-height:44px}
+  .qf-results .rmeta{text-align:left}
+  .fbtn{min-height:44px;padding:10px 13px;font-size:13.5px}
+  .logo{display:inline-flex;align-items:center;min-height:44px}
+  .nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-bottom:0}
+  .ent .elinks{display:flex;flex-wrap:wrap;gap:0 14px}
+  .ent .elinks a{display:inline-flex;align-items:center;min-height:44px;margin-right:0}
+  .story .links a{display:inline-flex;align-items:center;min-height:44px}
+  .cnamecell{flex-direction:row;flex-wrap:wrap;align-items:center;gap:0 10px}
+  .catrow .cname,.catrow .cgen{display:inline-flex;align-items:center;min-height:44px}
+  .catrow .cname{min-width:44px}
+  aside .box a,.callout .call-go a,main p.small a{display:inline-flex;align-items:center;min-height:44px}
+  .foot-links a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+  .ics a,.crumb a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+  .qf-next a{display:inline-flex;align-items:center;min-height:44px}
+  .mast-strip{flex-wrap:wrap;row-gap:2px}
+}
+@media(max-width:390px){
+  .wrap{padding:0 14px}
+  .qf-chips{gap:6px}
+  .chip{font-size:13.5px;padding:0 11px}
+  h1{font-size:30px}
+  .kpi b{font-size:24px}
+  .catrow .cgen{white-space:normal}
+}

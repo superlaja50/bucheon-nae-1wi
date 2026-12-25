@@ -3,6 +3,8 @@
 > **배포 주소: https://superlaja50.github.io/bucheon-nae-1wi/**
 > **시연 영상(71.8초): https://www.instagram.com/reel/DhWtltCSrjF/** (인스타그램 릴스 공개 — 폼이 허용하는 영상 주소)
 > GenRank.com **개발 트랙** 2027 출품작 · 정적 사이트(0원 · 서버 없음 · API 키 없음)
+>
+> **v3 (2026-12-25)**: 첫 화면 맨 위 ‘업종·업체 찾기’ 검색+빠른 업종 칩(히어로 최상단) · 첫 HTML의 60개 업종 줄마다 GenRank.com 업종 순위 링크 · 로딩/느린 응답/실패 안내(fetch_status.json·search-index.json) · 모바일 360/390/414 넘침 0·터치 타깃 44px
 
 <img src="docs/og/home.png" alt="AI 추천 검증실 · 부천 공유 그림" width="720">
 
@@ -32,6 +34,13 @@ body = json.loads(urllib.request.urlopen(req, timeout=40).read().decode("utf-8")
 - 쓴 경로(전부 GET): `/regions`, `/categories/{key}/questions`, `/questions/{slug}/results`, `/questions/{slug}/history?weeks=6`, `/models`, `/runs?scope=regional&weeks=2`
 - **주간 갱신**: `python3 genrank_fetch.py status` 로 `/runs`의 마지막 완료 판(`week_start`)과 남은 한도를 확인하고, 새 판이 나왔으면 `python3 genrank_fetch.py update` 가 60개 업종을 다시 받아 `data/`를 갱신한 뒤 `scripts/build_v2.py`를 실행합니다.
 - **응답이 없을 때**: 갱신이 실패하거나 응답이 비면 마지막으로 받아 둔 판을 그대로 두고 `data/fetch_status.json`에 실패를 기록하며, 화면 맨 위에 “마지막으로 받은 판” 안내 줄을 띄웁니다.
+
+## 첫 화면에서 바로 쓰는 것 (v3)
+
+- **검색이 히어로 최상단** — 설명·제목보다 위에 ‘업종·업체 찾기’ 입력창과 빠른 업종 칩 12개(소아과 · 캠핑장 · 꽃집 · 안과 · 치과 · 정형외과 · 미용실 · 헬스장 · 수학학원 · 부동산 · 변호사 · 동물병원). 칩은 해당 검증 페이지로 바로 가고, 입력창은 60개 업종 목록을 즉시 거르고 업체 3,030곳 색인(`assets/search-index.json`)에서 이름이 맞는 업체를 최대 12곳 보여 줍니다. 빈 결과·지우기 안내 포함.
+- **첫 HTML의 GenRank.com 업종 링크** — `docs/index.html`의 60개 업종 줄마다 `https://www.genrank.com/ko-kr/c/<업종키>/r/gg-bucheon` 링크(`GenRank.com ○○ 순위 ↗`)를 직접 넣었습니다(60줄 60링크, 중복 0).
+- **로딩·느린 응답·실패 안내** — 화면을 연 뒤 JS가 `data/fetch_status.json`(자료 상태)과 `assets/search-index.json`(업체 색인)을 비동기로 읽습니다. 읽는 동안 “확인 중… / 불러오는 중…”, 지연 시 “응답이 느립니다 — 마지막으로 받은 판(2026-12-20) 기준 화면을 그대로 보여 줍니다 / 색인 응답이 느립니다”, 실패 시 “불러오지 못했습니다 — 아래 60개 업종 목록에서 찾아 주세요 / 브라우저 찾기(Ctrl+F)도 그대로 됩니다”로 바꿔 보여 줍니다. JS를 꺼도 60개 업종·GenRank.com 링크·검증 내용은 정적 HTML 그대로입니다.
+- **모바일 360·390·414px** — 가로 넘침 0, 주요 버튼·칩·입력·목록 링크 터치 타깃 44px 이상(`scripts/qa_v3.py`로 측정).
 
 ## 무엇을 하나 — 진짜 핵심 가치 3축
 
@@ -81,7 +90,9 @@ docs/                    ← GitHub Pages 로 배포되는 빌드 결과 (798쪽
 ├─ index.html            홈 — 헤드라인 3 · KPI 6칸 · 분야별 60개 업종 목차 · 검증 상태 읽는 법
 ├─ c/<업종키>/           업종 검증 페이지 60쪽   q/<질문슬러그>/  질문 60쪽
 ├─ e/<업체슬러그>/       업체 검증 카드 674쪽     about/ 검증 규칙 · runs/ 측정 주
-├─ assets/{app.css, app.js, fonts/*.ttf}  og/*.png(405장)  404.html · robots.txt · sitemap.xml · next-edition.ics
+├─ assets/{app.css, app.js, search-index.json, fonts/*.ttf}  og/*.png(405장)  404.html · robots.txt · sitemap.xml · next-edition.ics
+├─ data/fetch_status.json  자료 갱신 상태(JS가 읽는 공개용 — 로딩·느린 응답·실패 안내)
+├─ README.md              이 README 사본
 data/                    GenRank API v2 응답 원본 캐시
 ├─ results/              업종별 결과 60개 (원문 답변 · cells_4w · citations · entities)
 ├─ questions/            질문 메타 14개(질문 목록 응답이 있던 업종만; 나머지는 results 의 question 사용)
@@ -92,12 +103,13 @@ scripts/
 ├─ build_v2.py           data/ → docs/ 정적 생성 (API 호출 없음)
 ├─ subset_fonts.py       쓰인 글자만 남기는 글꼴 서브셋 (14.6MB → 0.9MB)
 ├─ qa_v2.py              헤드리스 Chromium 로 1280/390 가로 넘침·콘솔 오류 검사 + v2 스크린샷
+├─ qa_v3.py              v3 검증 — 60개 GenRank 업종 링크·검색·로딩/느린 응답/실패 안내·360/390/414 넘침·터치 44px·깨진 링크 0·API 키 문자열 0 (+ v3 스크린샷)
 ├─ record_v2.py          시연 영상용 1920×1080 데스크톱 프레임 기록 (Playwright · CDP)
 └─ compose_v2.py         시연 영상 합성(자막 ASS · 나레이션 · 인트로/엔드 카드 · ffmpeg)
 fonts/                   원본 글꼴(OFL 1.1): IBM Plex Sans KR 4종 · Nanum Myeongjo ExtraBold
 ```
 
-- 정적 생성: **화면 내용이 첫 HTML에 들어 있음**. `app.js`는 업종 페이지의 상태 필터(전체/종료 의심/변동 주의/예약제/안심)만 담당 — JS 없이도 목록·근거가 읽힘.
+- 정적 생성: **화면 내용이 첫 HTML에 들어 있음**. `app.js`는 업종 페이지의 상태 필터(전체/종료 의심/변동 주의/예약제/안심), 첫 화면 검색(업종 필터 + 업체 색인), 자료 상태·색인 로딩 안내를 담당 — JS 없이도 목록·근거·GenRank.com 링크가 읽힘.
 - 페이지마다 title · meta description · og:image(1200×630) · canonical, `sitemap.xml`, `robots.txt` 허용(404만 noindex).
 - 업종·질문·업체마다 따로 열리는 주소: `/c/{key}/`, `/q/{slug}/`, `/e/{slug}/`.
 - 데이터 옆에 측정 주(`2026-12-20 측정 (2026-52주)`, 4주 창 `2026-11-29~12-20`)와 GenRank.com 원문 페이지 링크.
@@ -128,6 +140,7 @@ python3 scripts/subset_fonts.py               # 글꼴 서브셋
 
 # 3. 화면 검사 + 스크린샷 (헤드리스 Chromium/Playwright 필요)
 python3 scripts/qa_v2.py                      # 1280·390 가로 넘침 0 · 콘솔 오류 0 확인 → out/v2_스크린샷/
+python3 scripts/qa_v3.py                      # v3: 첫 HTML GenRank 업종 링크 60 · 검색 · 로딩/지연/실패 안내 · 360/390/414 넘침 0 · 터치 44px · 깨진 링크 0 · API 키 문자열 0 → out/v3_스크린샷/
 
 # 4. GenRank.com API v2 호출·주간 갱신 — 환경변수 GENRANK_API_KEY 필요 (키는 환경변수로만)
 python3 genrank_fetch.py status                # /runs 로 새 판·남은 한도 확인
@@ -158,7 +171,7 @@ python3 genrank_fetch.py results <slug…>       # 특정 업종만 다시 받�
 | 브랜드 이름을 넣어 언급률·인용 출처를 점검하는 리포트 | 브랜드 입력 칸 없음. 업종 목차 → 검증 목록. **원문 문장 인용**이 중심 |
 | 순위를 표·차트·지도·대시보드로 다시 보여 주기 | 공식 점수 순위를 그리지 않음. “가기 전에 무엇을 확인해야 하는지”의 상태 배지·합의 미터·체크리스트 |
 | AI 서비스마다 추천이 같은지 다른지 견주는 화면 | AI별 비교 화면 없음. 합의 미터는 “이 이름을 몇 곳이 댔는지”라는 **근거의 두께** 표시이며, 핵심은 폐업·변동 위험 탐지 |
-| API 위에 붙인 챗봇·검색창 | 챗봇 없음. 첫 화면의 한 줄 검색은 60개 업종 목록을 거르는 필터(입력 → 결과 변화)일 뿐이고, 화면은 정적 HTML 798쪽 |
+| API 위에 붙인 챗봇·검색창 | 챗봇 없음. 첫 화면의 ‘업종·업체 찾기’는 60개 업종 목록과 업체 이름 색인(3,030곳)을 거르는 **찾기(필터)**일 뿐이고, 화면 내용은 정적 HTML 798쪽에 그대로 들어 있음(JS 없이도 목록·GenRank.com 링크가 보임) |
 
 ## 쓴 AI 도구와 범위
 
