@@ -258,3 +258,6 @@ footer.foot a{color:var(--ink2)}
 @media(max-width:720px){.foot-grid{grid-template-columns:1fr}}
 .hidden{display:none}
 .ics a{font-weight:600}
+pre.code{overflow:auto;padding:14px 16px;border:1.5px solid #c4baa6;background:#f7f2e6;font:13px/1.65 ui-monospace,Menlo,Consolas,monospace;color:#181612;white-space:pre}
+#catsearch{width:100%;max-width:440px;padding:10px 12px;font:inherit;border:1.5px solid #8a8272;background:#fbf8ef;color:#181612}
+.fetchwarn{margin:10px 0;padding:10px 14px;border:1.5px solid #9b2317;background:#fbf3ef;color:#5c1f16;font-size:14px}

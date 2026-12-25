@@ -5,7 +5,7 @@
 - 출력: app/index.html, app/c/<key>/index.html, app/e/<slug>/index.html, app/q/<slug>/index.html,
         app/about/index.html, app/runs/index.html, app/assets/*, app/og/*.png, robots.txt, sitemap.xml, 404.html
 """
-import json, re, math, shutil, html, datetime, pathlib, sys, os
+import json, re, math, shutil, html, datetime, pathlib, sys, os, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -25,6 +25,17 @@ WEEK_LABEL = "2026-52주"
 WEEK_START = "2026-12-20"
 WIN_FROM = "2026-11-29"
 WIN_TO = "2026-12-20"
+
+# 데이터 갱신 상태(genrank_fetch.py 가 기록). 실패하면 화면 상단에 ‘마지막으로 받은 판’ 안내를 띄운다.
+try:
+    FETCH_STATUS = json.loads((DATA / "fetch_status.json").read_text(encoding="utf-8"))
+except Exception:
+    FETCH_STATUS = {"ok": True}
+
+
+def map_url(name):
+    """네이버 지도 검색 링크 — 업체 이름 + 부천(지도에서 위치·영업시간 확인)."""
+    return "https://map.naver.com/p/search/" + urllib.parse.quote("부천 " + name)
 
 # ───────────────────────── 분야(목차)와 업종 순서 ─────────────────────────
 # (group_code, 분야명, 한 줄 설명, [업종 key …])
@@ -936,27 +947,49 @@ footer.foot a{color:var(--ink2)}
 @media(max-width:720px){.foot-grid{grid-template-columns:1fr}}
 .hidden{display:none}
 .ics a{font-weight:600}
+pre.code{overflow:auto;padding:14px 16px;border:1.5px solid #c4baa6;background:#f7f2e6;font:13px/1.65 ui-monospace,Menlo,Consolas,monospace;color:#181612;white-space:pre}
+#catsearch{width:100%;max-width:440px;padding:10px 12px;font:inherit;border:1.5px solid #8a8272;background:#fbf8ef;color:#181612}
+.fetchwarn{margin:10px 0;padding:10px 14px;border:1.5px solid #9b2317;background:#fbf3ef;color:#5c1f16;font-size:14px}
 """
 
 JS = r"""
 (function(){
   var bar=document.querySelector('[data-filterbar]');
-  if(!bar) return;
-  var btns=bar.querySelectorAll('.fbtn');
-  var rows=document.querySelectorAll('[data-status]');
-  var cnt=document.querySelector('[data-fcount]');
-  function apply(f){
-    var shown=0;
-    rows.forEach(function(r){
-      var ok=(f==='all'||r.getAttribute('data-status')===f);
-      r.classList.toggle('is-hidden', !ok);
-      if(ok) shown++;
-    });
-    btns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-filter')===f?'true':'false'); });
-    if(cnt) cnt.textContent='표시 중 '+shown+'곳';
+  if(bar){
+    var btns=bar.querySelectorAll('.fbtn');
+    var rows=document.querySelectorAll('[data-status]');
+    var cnt=document.querySelector('[data-fcount]');
+    var apply=function(f){
+      var shown=0;
+      rows.forEach(function(r){
+        var ok=(f==='all'||r.getAttribute('data-status')===f);
+        r.classList.toggle('is-hidden', !ok);
+        if(ok) shown++;
+      });
+      btns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-filter')===f?'true':'false'); });
+      if(cnt) cnt.textContent='표시 중 '+shown+'곳'+(shown?'':' — 이 조건에 해당하는 업체가 없습니다. ‘전체’를 눌러 보세요.');
+    };
+    btns.forEach(function(b){ b.addEventListener('click', function(){ apply(b.getAttribute('data-filter')); }); });
+    apply('all');
   }
-  btns.forEach(function(b){ b.addEventListener('click', function(){ apply(b.getAttribute('data-filter')); }); });
-  apply('all');
+  var q=document.getElementById('catsearch');
+  if(q){
+    var crows=[].slice.call(document.querySelectorAll('#fields .catrow'));
+    var ccnt=document.getElementById('catcount');
+    var filt=function(){
+      var t=(q.value||'').trim().toLowerCase(), n=0;
+      crows.forEach(function(r){
+        var ok=!t||r.textContent.toLowerCase().indexOf(t)>-1;
+        r.classList.toggle('is-hidden',!ok); if(ok) n++;
+      });
+      document.querySelectorAll('#fields .group').forEach(function(g){
+        g.classList.toggle('is-hidden', !g.querySelector('.catrow:not(.is-hidden)'));
+      });
+      if(ccnt) ccnt.textContent=(t?'검색 결과 ':'전체 ')+n+'개 업종'+(t&&!n?' — 다른 낱말로 찾아보세요':'');
+    };
+    q.addEventListener('input',filt);
+    if((q.value||'').trim()) filt();
+  }
 })();
 """
 
@@ -995,6 +1028,7 @@ def header(rel, cur=""):
     return f"""<header class="mast">
 <div class="wrap">
 <div class="mast-strip"><span>부천시 · {WEEK_LABEL} · {WEEK_START} 측정 · 생활 밀착 60개 업종</span><span class="ms-r">데이터 출처 <b>GenRank.com</b> · API v2</span></div>
+{f'<p class="fetchwarn">⚠ GenRank.com API에서 새 자료를 받지 못해 마지막으로 받은 판({FETCH_STATUS.get("week_start") or WEEK_START})을 보여 줍니다. ({esc(str(FETCH_STATUS.get("error") or "응답 없음"))})</p>' if not FETCH_STATUS.get("ok", True) else ''}
 <div class="mast-main">
 <a class="logo" href="{rel}index.html">AI 추천 검증실<span class="city">부천</span></a>
 <nav class="nav">{a("index.html#fields", "분야별 60개 업종", "fields")}{a("about/index.html", "검증 규칙", "about")}{a("runs/index.html", "측정 주", "runs")}<a href="https://www.genrank.com/ko-kr/r/{REGION_SLUG}" rel="noopener">GenRank 부천 지수</a></nav>
@@ -1164,6 +1198,7 @@ def build_home(site):
 <h1>AI가 추천한 우리 동네,<br>가기 전에 <em>팩트체크</em>.</h1>
 <div class="hero-cols">
 <p class="lead">AI 6곳이 4주 동안 부천 업체 {T['entities']:,}곳을 불렀습니다. 그중 <b>지금도 영업 중인지</b>, <b>AI들 말이 맞는지</b>, <b>뭘 물어보고 가야 하는지</b>를 GenRank.com API v2 응답의 원문 문장으로 검증했습니다.</p>
+<p class="small"><b>여는 순간</b> — 주말에 아이와 갈 캠핑장·소아과·학원을 고르는 부모가, 지도 앱에서 찾은 곳을 예약·방문하기 전날 밤. 업체를 누르면 AI 원문 근거와 <b>전화로 물어볼 것 3개</b>, <b>네이버 지도에서 찾기</b>가 이어집니다.<br>다음 판은 2026-12-27(일) 00:00 KST — <a href="next-edition.ics">새 판 나오면 다시 보기: 캘린더에 넣기 (.ics)</a></p>
 <ol class="axes">
 <li><span class="ax-no">01</span><span><b>폐업·영업 변동 위험 탐지</b>“운영 종료”, “폐장”, “동절기 휴무” 같은 문장을 AI 답변에서 찾아 출처 AI와 함께 표시</span></li>
 <li><span class="ax-no">02</span><span><b>AI 합의 강도 진단</b>6곳 중 몇 곳이 같은 이름을 댔는지 — 만장일치 6/6부터 의견 분열 3/6 이하까지</span></li>
@@ -1208,6 +1243,9 @@ def build_home(site):
 <section class="sec" id="fields">
 <div class="sec-head"><h2>생활 분야별 60개 업종</h2><span class="sec-note">업종을 누르면 검증 목록 · 전화 질문 · 인용 출처가 열립니다</span></div>
 <p class="small" style="margin:0 0 4px">각 줄은 왼쪽부터 업종 · 4주 호명 1위(6곳×4주=24칸 중 호명 횟수) · 합의 미터 · 대표 신호입니다. 실시간 순위 차트가 아니라 “가기 전에 무엇을 확인해야 하는지”의 목차입니다.</p>
+<div style="margin:10px 0 14px"><label for="catsearch" class="small"><b>업종·업체 찾기</b> — 이름을 넣으면 아래 60개 업종 목록을 바로 걸러 줍니다.</label><br>
+<input id="catsearch" type="search" placeholder="예: 캠핑장, 소아과, 꽃집, 학원" aria-label="업종·업체 찾기" autocomplete="off">
+<p class="small" id="catcount" style="margin:6px 0 0">전체 60개 업종</p></div>
 {''.join(group_html)}
 </section>
 
@@ -1226,7 +1264,7 @@ def build_home(site):
     (APP / "index.html").write_text(
         page(f"{SITE_NAME} — AI가 추천한 부천, 가기 전에 팩트체크",
              "부천 60개 업종에서 AI 6곳이 추천한 업체의 영업 변동 위험, AI 합의 강도, 방문 전 확인 질문과 인용 출처를 GenRank.com API 원문 문장으로 검증합니다.",
-             "", body, og="og/home.png", canonical=f"{SITE_URL}/"), encoding="utf-8")
+             "", body, og="og/home.png", canonical=f"{SITE_URL}/", js=True), encoding="utf-8")
 
 
 # ───────────────────────── 업종 페이지 ─────────────────────────
@@ -1259,7 +1297,8 @@ def build_category(site, c):
                 block = quote_html(pq["model"], pq["quote"], extra=f'<span class="q-fl">{esc(FLAG_LABEL.get(pk, pk))}</span>')
         has_page = e["slug"] in page_slugs
         links = ([f'<a href="../../e/{esc(e["slug"])}/index.html">검증 카드</a>'] if has_page else []) + [
-            f'<a href="https://www.genrank.com/ko-kr/e/{esc(e["slug"])}" rel="noopener">GenRank.com에서 이 업체 보기</a>']
+            f'<a href="https://www.genrank.com/ko-kr/e/{esc(e["slug"])}" rel="noopener">GenRank.com에서 이 업체 보기</a>',
+            f'<a href="{esc(map_url(e["name"]))}" target="_blank" rel="noopener">네이버 지도에서 찾기</a>']
         h3 = (f'<a href="../../e/{esc(e["slug"])}/index.html">{esc(e["name"])}</a>' if has_page
               else f'<span class="noname">{esc(e["name"])}</span>')
         rows.append(f'''<article class="ent{first}" data-status="{e['status']}" id="{esc(e['slug'])}">
@@ -1518,6 +1557,7 @@ def build_entities(site):
 <div class="box"><h3>전화로 물어볼 것</h3><ol class="ask">{''.join(f'<li>{esc(q)}</li>' for q in c['phone_questions'])}</ol></div>
 <div class="box"><h3>이 질문에 AI가 인용한 출처</h3><ul class="srclist">{src_rows}</ul></div>
 <div class="box"><h3>GenRank.com에서 보기</h3><p class="small"><a href="https://www.genrank.com/ko-kr/e/{esc(e['slug'])}" rel="noopener">GenRank.com에서 이 업체 보기</a><br><a href="{esc(c['genrank_category_url'])}" rel="noopener">부천 {esc(c['name'])} 지역 지수</a></p></div>
+<div class="box"><h3>방문 전에 이어서 할 일</h3><p class="small"><a href="{esc(map_url(e['name']))}" target="_blank" rel="noopener">네이버 지도에서 ‘{esc(e['name'])}’ 위치·영업시간 보기</a> — 지도에서 찾은 뒤 바로 위 ‘전화로 물어볼 것’ 3개를 물어보세요.</p></div>
 </aside>
 </div>
 </main>
@@ -1564,7 +1604,22 @@ def build_about(site):
 <h2 style="margin-top:38px">5. 측정 주와 갱신</h2>
 <p class="lead">GenRank.com 한국어 지수는 매주 일요일 00:00(KST)에 새 판이 나옵니다. 이 사이트의 자료는 {WEEK_LABEL} 판({WEEK_START} 측정)입니다. 다음 판은 2026-12-27(일) 00:00 KST입니다. <a href="../next-edition.ics">다음 판 캘린더에 넣기 (.ics)</a></p>
 
-<h2 style="margin-top:38px">6. 출처·저작권</h2>
+<h2 style="margin-top:38px">6. API 사용과 자동 갱신</h2>
+<p class="lead">모든 수치는 GenRank.com API v2(<code>https://www.genrank.com/api/v2</code>)의 GET 응답을 <code>data/</code>에 저장해 두고 <code>scripts/build_v2.py</code>로 정적 생성합니다. HTTP 요청을 보내는 코드는 저장소 루트의 <code>genrank_fetch.py</code> 한 곳에 있습니다(예전 진입점 <code>scripts/gr_fetch.py</code>는 이 파일을 부릅니다).</p>
+<pre class="code">GET https://www.genrank.com/api/v2/questions/{{slug}}/results?language=ko&amp;region_id=gg-bucheon
+Authorization: Bearer $GENRANK_API_KEY
+
+# 이 사이트가 쓰는 경로 (전부 GET)
+/regions                              지역 목록 (부천 gg-bucheon)
+/categories/{{key}}/questions           업종 질문
+/questions/{{slug}}/results             이번 주 AI 6곳 답변 원문 · 4주 집계 cells_4w · 인용 출처
+/questions/{{slug}}/history?weeks=6     6주 주별 호명
+/models                               가중 패널 6곳
+/runs?scope=regional&amp;weeks=2          측정 판(week_start · completed) 확인</pre>
+<p class="lead"><b>새 판 갱신</b> — 한국어 지수는 매주 일요일 00:00 KST에 새 판이 나옵니다. <code>python3 genrank_fetch.py update</code> 가 <code>/runs</code>로 마지막 완료 판을 확인해, 로컬 <code>data/</code>보다 새로우면 60개 업종의 questions·results·history를 다시 받아 저장하고 <code>scripts/build_v2.py</code>로 사이트를 다시 빌드합니다. <code>python3 genrank_fetch.py status</code> 로 새 판 여부와 남은 API 한도를 확인합니다.</p>
+<p class="lead"><b>응답이 없을 때</b> — 갱신이 실패하거나 응답이 비면 마지막으로 받아 둔 판을 그대로 두고 <code>data/fetch_status.json</code>에 실패를 기록하며, 화면 맨 위에 “마지막으로 받은 판” 안내 줄을 띄웁니다. 업종에 4주 호명 업체가 없으면 목록 대신 안내 문구를 보여 줍니다.</p>
+
+<h2 style="margin-top:38px">7. 출처·저작권</h2>
 <p class="lead">데이터 출처: GenRank.com. GenRank.com의 이용 조건에 따라 화면마다 출처를 밝히고 해당 GenRank.com 페이지로 링크합니다. 이 사이트는 공식 순위 사이트가 아니며, GenRank.com의 지수를 다시 배포하지 않습니다.</p>
 <p class="small" style="margin-top:12px">API 키는 빌드할 때 환경변수로만 쓰고 저장소·화면에 넣지 않습니다. 사이트는 정적 HTML로 생성하며 서버·유료 API가 없습니다.</p>
 </main>

@@ -1,6 +1,7 @@
 # AI 추천 검증실 · 부천 — AI가 추천한 우리 동네, 가기 전에 팩트체크
 
-> **배포 주소: https://superlaja50.github.io/bucheon-nae-1wi/** (저장소 생성·Pages 활성화 후)
+> **배포 주소: https://superlaja50.github.io/bucheon-nae-1wi/**
+> **시연 영상(71.8초): https://www.instagram.com/reel/DhWtltCSrjF/** (인스타그램 릴스 공개 — 폼이 허용하는 영상 주소)
 > GenRank.com **개발 트랙** 2027 출품작 · 정적 사이트(0원 · 서버 없음 · API 키 없음)
 
 <img src="docs/og/home.png" alt="AI 추천 검증실 · 부천 공유 그림" width="720">
@@ -14,6 +15,23 @@ AI 6곳(네이버 AI 브리핑 · GPT · 클로드 · 구글 AI · 제미나이 
 - **데이터 출처: GenRank.com** (https://www.genrank.com) — 화면 곳곳에 `출처: GenRank.com` 표기, 데이터마다 GenRank.com 원문 페이지 링크
 - 서버 없음 · 데이터베이스 없음 · 유료 API 없음 · **API 키는 저장소·화면 어디에도 없음** (빌드 스크립트가 환경변수 `GENRANK_API_KEY`로만 읽음)
 - 이 앱은 GenRank.com 주최사와 별개이며, GenRank.com이 추천 업체를 보증하지 않습니다.
+
+## GenRank.com API 호출 코드 — 저장소 루트 `genrank_fetch.py`
+
+GenRank.com API v2(`https://www.genrank.com/api/v2`)에 GET 요청을 보내 `data/`에 저장하는 코드는 **저장소 루트의 [`genrank_fetch.py`](genrank_fetch.py)** 한 곳에 있습니다. `scripts/gr_fetch.py`는 같은 구현을 부르는 진입점이고, `scripts/build_v2.py`는 `data/` 캐시만 읽어 정적 HTML을 만듭니다.
+
+```python
+# genrank_fetch.py — 실제 HTTP 요청 (Bearer 키는 환경변수 GENRANK_API_KEY 로만 읽음)
+BASE = "https://www.genrank.com/api/v2"
+req = urllib.request.Request(
+    f"{BASE}/questions/{slug}/results?language=ko&region_id=gg-bucheon",
+    headers={"Authorization": "Bearer " + os.environ["GENRANK_API_KEY"], "Accept": "application/json"})
+body = json.loads(urllib.request.urlopen(req, timeout=40).read().decode("utf-8"))
+```
+
+- 쓴 경로(전부 GET): `/regions`, `/categories/{key}/questions`, `/questions/{slug}/results`, `/questions/{slug}/history?weeks=6`, `/models`, `/runs?scope=regional&weeks=2`
+- **주간 갱신**: `python3 genrank_fetch.py status` 로 `/runs`의 마지막 완료 판(`week_start`)과 남은 한도를 확인하고, 새 판이 나왔으면 `python3 genrank_fetch.py update` 가 60개 업종을 다시 받아 `data/`를 갱신한 뒤 `scripts/build_v2.py`를 실행합니다.
+- **응답이 없을 때**: 갱신이 실패하거나 응답이 비면 마지막으로 받아 둔 판을 그대로 두고 `data/fetch_status.json`에 실패를 기록하며, 화면 맨 위에 “마지막으로 받은 판” 안내 줄을 띄웁니다.
 
 ## 무엇을 하나 — 진짜 핵심 가치 3축
 
@@ -58,6 +76,7 @@ AI 6곳(네이버 AI 브리핑 · GPT · 클로드 · 구글 AI · 제미나이 
 ## 저장소 구성
 
 ```
+genrank_fetch.py         ★ GenRank.com API v2 호출·주간 갱신 스크립트 (루트 — 이 앱의 유일한 API 호출 코드)
 docs/                    ← GitHub Pages 로 배포되는 빌드 결과 (798쪽 정적 HTML · 405장 og:image)
 ├─ index.html            홈 — 헤드라인 3 · KPI 6칸 · 분야별 60개 업종 목차 · 검증 상태 읽는 법
 ├─ c/<업종키>/           업종 검증 페이지 60쪽   q/<질문슬러그>/  질문 60쪽
@@ -69,7 +88,7 @@ data/                    GenRank API v2 응답 원본 캐시
 ├─ history_*.json        6주 history 10개 업종
 └─ categories.json · regions.json · models_regional.json · runs_regional.json
 scripts/
-├─ gr_fetch.py           GenRank API v2 → data/  (키: 환경변수 GENRANK_API_KEY)
+├─ gr_fetch.py           genrank_fetch.py 를 부르는 진입점 (예전 명령 호환)
 ├─ build_v2.py           data/ → docs/ 정적 생성 (API 호출 없음)
 ├─ subset_fonts.py       쓰인 글자만 남기는 글꼴 서브셋 (14.6MB → 0.9MB)
 ├─ qa_v2.py              헤드리스 Chromium 로 1280/390 가로 넘침·콘솔 오류 검사 + v2 스크린샷
@@ -110,9 +129,10 @@ python3 scripts/subset_fonts.py               # 글꼴 서브셋
 # 3. 화면 검사 + 스크린샷 (헤드리스 Chromium/Playwright 필요)
 python3 scripts/qa_v2.py                      # 1280·390 가로 넘침 0 · 콘솔 오류 0 확인 → out/v2_스크린샷/
 
-# 4. (선택) 데이터 다시 받기 — 환경변수 GENRANK_API_KEY 필요, 한도 주의
-python3 scripts/gr_fetch.py questions <key…>
-python3 scripts/gr_fetch.py results <slug…>
+# 4. GenRank.com API v2 호출·주간 갱신 — 환경변수 GENRANK_API_KEY 필요 (키는 환경변수로만)
+python3 genrank_fetch.py status                # /runs 로 새 판·남은 한도 확인
+python3 genrank_fetch.py update                # 새 판이면 60개 업종 다시 받기 → data/ 갱신 → build_v2.py 재빌드
+python3 genrank_fetch.py results <slug…>       # 특정 업종만 다시 받기
 ```
 
 ## 검증 규칙 (요약 — 화면 `검증 규칙` 참고)
@@ -138,7 +158,7 @@ python3 scripts/gr_fetch.py results <slug…>
 | 브랜드 이름을 넣어 언급률·인용 출처를 점검하는 리포트 | 브랜드 입력 칸 없음. 업종 목차 → 검증 목록. **원문 문장 인용**이 중심 |
 | 순위를 표·차트·지도·대시보드로 다시 보여 주기 | 공식 점수 순위를 그리지 않음. “가기 전에 무엇을 확인해야 하는지”의 상태 배지·합의 미터·체크리스트 |
 | AI 서비스마다 추천이 같은지 다른지 견주는 화면 | AI별 비교 화면 없음. 합의 미터는 “이 이름을 몇 곳이 댔는지”라는 **근거의 두께** 표시이며, 핵심은 폐업·변동 위험 탐지 |
-| API 위에 붙인 챗봇·검색창 | 입력창 없음. 정적 페이지 798쪽 |
+| API 위에 붙인 챗봇·검색창 | 챗봇 없음. 첫 화면의 한 줄 검색은 60개 업종 목록을 거르는 필터(입력 → 결과 변화)일 뿐이고, 화면은 정적 HTML 798쪽 |
 
 ## 쓴 AI 도구와 범위
 

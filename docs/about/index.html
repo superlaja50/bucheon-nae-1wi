@@ -19,6 +19,7 @@
 <header class="mast">
 <div class="wrap">
 <div class="mast-strip"><span>부천시 · 2026-52주 · 2026-12-20 측정 · 생활 밀착 60개 업종</span><span class="ms-r">데이터 출처 <b>GenRank.com</b> · API v2</span></div>
+
 <div class="mast-main">
 <a class="logo" href="../index.html">AI 추천 검증실<span class="city">부천</span></a>
 <nav class="nav"><a href="../index.html#fields">분야별 60개 업종</a><a href="../about/index.html" class="on">검증 규칙</a><a href="../runs/index.html">측정 주</a><a href="https://www.genrank.com/ko-kr/r/gg-bucheon" rel="noopener">GenRank 부천 지수</a></nav>
@@ -54,7 +55,22 @@
 <h2 style="margin-top:38px">5. 측정 주와 갱신</h2>
 <p class="lead">GenRank.com 한국어 지수는 매주 일요일 00:00(KST)에 새 판이 나옵니다. 이 사이트의 자료는 2026-52주 판(2026-12-20 측정)입니다. 다음 판은 2026-12-27(일) 00:00 KST입니다. <a href="../next-edition.ics">다음 판 캘린더에 넣기 (.ics)</a></p>
 
-<h2 style="margin-top:38px">6. 출처·저작권</h2>
+<h2 style="margin-top:38px">6. API 사용과 자동 갱신</h2>
+<p class="lead">모든 수치는 GenRank.com API v2(<code>https://www.genrank.com/api/v2</code>)의 GET 응답을 <code>data/</code>에 저장해 두고 <code>scripts/build_v2.py</code>로 정적 생성합니다. HTTP 요청을 보내는 코드는 저장소 루트의 <code>genrank_fetch.py</code> 한 곳에 있습니다(예전 진입점 <code>scripts/gr_fetch.py</code>는 이 파일을 부릅니다).</p>
+<pre class="code">GET https://www.genrank.com/api/v2/questions/{slug}/results?language=ko&amp;region_id=gg-bucheon
+Authorization: Bearer $GENRANK_API_KEY
+
+# 이 사이트가 쓰는 경로 (전부 GET)
+/regions                              지역 목록 (부천 gg-bucheon)
+/categories/{key}/questions           업종 질문
+/questions/{slug}/results             이번 주 AI 6곳 답변 원문 · 4주 집계 cells_4w · 인용 출처
+/questions/{slug}/history?weeks=6     6주 주별 호명
+/models                               가중 패널 6곳
+/runs?scope=regional&amp;weeks=2          측정 판(week_start · completed) 확인</pre>
+<p class="lead"><b>새 판 갱신</b> — 한국어 지수는 매주 일요일 00:00 KST에 새 판이 나옵니다. <code>python3 genrank_fetch.py update</code> 가 <code>/runs</code>로 마지막 완료 판을 확인해, 로컬 <code>data/</code>보다 새로우면 60개 업종의 questions·results·history를 다시 받아 저장하고 <code>scripts/build_v2.py</code>로 사이트를 다시 빌드합니다. <code>python3 genrank_fetch.py status</code> 로 새 판 여부와 남은 API 한도를 확인합니다.</p>
+<p class="lead"><b>응답이 없을 때</b> — 갱신이 실패하거나 응답이 비면 마지막으로 받아 둔 판을 그대로 두고 <code>data/fetch_status.json</code>에 실패를 기록하며, 화면 맨 위에 “마지막으로 받은 판” 안내 줄을 띄웁니다. 업종에 4주 호명 업체가 없으면 목록 대신 안내 문구를 보여 줍니다.</p>
+
+<h2 style="margin-top:38px">7. 출처·저작권</h2>
 <p class="lead">데이터 출처: GenRank.com. GenRank.com의 이용 조건에 따라 화면마다 출처를 밝히고 해당 GenRank.com 페이지로 링크합니다. 이 사이트는 공식 순위 사이트가 아니며, GenRank.com의 지수를 다시 배포하지 않습니다.</p>
 <p class="small" style="margin-top:12px">API 키는 빌드할 때 환경변수로만 쓰고 저장소·화면에 넣지 않습니다. 사이트는 정적 HTML로 생성하며 서버·유료 API가 없습니다.</p>
 </main>

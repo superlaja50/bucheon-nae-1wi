@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "last_attempt": "2026-12-25T02:55:00+00:00",
+ "week_start": "2026-12-20",
+ "last_success": "2026-12-25T02:55:00+00:00",
+ "error": null,
+ "endpoints": [
+  "/regions?language=ko",
+  "/categories/{key}/questions?language=ko&region_id=gg-bucheon",
+  "/questions/{slug}/results?language=ko&region_id=gg-bucheon",
+  "/questions/{slug}/history?language=ko&region_id=gg-bucheon&weeks=6",
+  "/models?language=ko&scope=regional",
+  "/runs?language=ko&scope=regional&weeks=2"
+ ],
+ "quota_remaining": null
+}
