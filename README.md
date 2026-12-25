@@ -1,133 +1,155 @@
-# 부천 내 순위 — AI가 1위라고 한 곳, 내가 갈 수 있는 곳인가
+# AI 추천 검증실 · 부천 — AI가 추천한 우리 동네, 가기 전에 팩트체크
 
-> **배포 주소: https://superlaja50.github.io/bucheon-nae-1wi/**
-> GenRank.com **개발 트랙**(API로 앱·서비스 만들기) 2027 출품작 · 정적 사이트(0원 · 서버 없음)
+> **배포 주소: https://superlaja50.github.io/bucheon-nae-1wi/** (저장소 생성·Pages 활성화 후)
+> GenRank.com **개발 트랙** 2027 출품작 · 정적 사이트(0원 · 서버 없음 · API 키 없음)
 
-<img src="docs/og/home.png" alt="부천 내 순위 공유 그림" width="720">
+<img src="docs/og/home.png" alt="AI 추천 검증실 · 부천 공유 그림" width="720">
 
+ChatGPT에 “부천 캠핑장 추천해 줘”라고 물으면 AI 6곳이 일제히 같은 이름을 댑니다.
+그런데 그 1위가 **“현재는 폐장 상태”** 일 수 있습니다. 「AI 추천 검증실 · 부천」은
 GenRank.com API v2의 **부천 지역 지수**(2026-52주 · 2026-12-20 측정, 4주 창 11-29~12-20)에서
-AI 6곳(네이버 AI 브리핑 · GPT · 클로드 · 구글 AI · 제미나이 · 네이버 AI탭)의 답변 문장·4주 호명 수·인용 출처를 가져와,
-**내 조건(성인 남 · 성인 여 · 아이 초등 · 아이 유아)에 맞춰 ‘나의 1위’를 다시 세우고**,
-판정 근거가 된 AI 문장과 전화로 확인할 것을 보여 줍니다.
+AI 6곳(네이버 AI 브리핑 · GPT · 클로드 · 구글 AI · 제미나이 · 네이버 AI탭)의 답변 원문과 4주 호명 수·인용 출처를 가져와,
+**가기 전에 무엇을 확인해야 하는지**를 검증합니다.
 
 - **데이터 출처: GenRank.com** (https://www.genrank.com) — 화면 곳곳에 `출처: GenRank.com` 표기, 데이터마다 GenRank.com 원문 페이지 링크
 - 서버 없음 · 데이터베이스 없음 · 유료 API 없음 · **API 키는 저장소·화면 어디에도 없음** (빌드 스크립트가 환경변수 `GENRANK_API_KEY`로만 읽음)
 - 이 앱은 GenRank.com 주최사와 별개이며, GenRank.com이 추천 업체를 보증하지 않습니다.
 
-## 무엇을 하나
+## 무엇을 하나 — 진짜 핵심 가치 3축
 
-| 기능 | 내용 |
+| 축 | 내용 |
 |---|---|
-| 나의 1위 | 업종별 AI 4주 호명 순에서 내 프로필에 ‘해당 없음’인 곳을 빼고 첫 번째를 보여 줌 |
-| 판정 3종 | `해당 없음`(여성 전용 · 남성 전용 · 어린이 소아과) / `확인 필요`(AI가 휴무·종료를 말함) / `후보` |
-| 근거 문장 | 조건(여성 전용, 야간, 일요일, 토요일, 주차, 예약, 셔틀, 체험, 성인반, 휴무…)마다 해당 AI 답변의 **원문 문장** 인용 |
-| 6점 호명표 | AI 6곳(브리핑·G·클·구·제·탭)이 지난 4주(6곳×4주=24칸) 동안 이 이름을 몇 번 댔는지 점으로 표시 |
-| 전화로 물어볼 것 | 업종별 확인 질문 3개 |
-| 인용 출처 | 이 질문의 AI 답변이 인용한 도메인과 종류(디렉터리·블로그·포털…) |
-| 측정 주 | 데이터 옆에 `2026-12-20 측정 (2026-52주)`, `4주 11-29~12-20`, 다음 판(.ics) |
+| ① 폐업·영업 변동 위험 탐지 | AI 답변 **원문 문장**에서 “운영 종료 · 폐장 · 폐업”, “동절기 휴무 · 시즌 변동 · 공사”, “예약제”를 찾아 출처 AI와 함께 표시. 상태 배지 `종료 의심` / `변동 주의` / `예약제` / `안심` |
+| ② AI 합의 강도 진단 | 4주 동안 AI 6곳 중 몇 곳이 그 이름을 댔는지 합의 미터(**N/6**). 6/6 만장일치 · 4~5 다수 합의 · 3 이하 의견 분열 — 1위 업체 기준으로 업종마다 판정 |
+| ③ 방문 전 체크리스트 · 인용 출처 | 업종마다 전화로 물어볼 것 3가지. AI가 실제로 인용한 출처 도메인·종류 공개. GenRank.com 원문 페이지로 링크 |
 
-다루는 업종 14개(부천 지역 지수 65개 중): 헬스장 · PT 스튜디오 · 요가 및 필라테스 스튜디오 · 태권도장 및 무술 도장 · 소아과 · 치과 · 정형외과 · 한의원 · 미술학원 · 수학학원 · 영어학원 · 미용실 · 카페 및 베이커리 · 캠핑장 및 글램핑.
+## 이번 주 데이터에서 나온 발견 (2026-52주 · 60개 업종)
 
-### 시연에서 보이는 것 (시연 영상 68초, 유튜브 공개 예정)
+1. **6주 연속 매주 불린 부천 캠핑장 1·2위 — AI 4곳은 ‘폐장·운영 종료’라고 말했다**
+   - 4주 호명 1위 **여월농업공원 캠핑장**(13/24 · AI 4곳) · 2위 **야인시대 캠핑장**(7/24 · AI 3곳)
+   - 클로드: “여월농업공원 캠핑장 … 현재는 **폐장** 상태로 표시되어 있습니다.” / 제미나이: “‘야인시대 캠핑장’ … 현재는 **운영이 종료**되었습니다.” / GPT: 두 곳 모두 “지금 운영 중인 곳으로 보면 안 됩니다”
+   - 그런데 같은 주에 네이버 AI 브리핑·클로드·제미나이는 여월농업공원을 1~2순위로 꼽았고, 클로드는 야인시대를 1순위로 꼽았습니다.
+   - GenRank.com 6주 이력: 여월농업공원 6/6주 · 야인시대 6/6주 매주 호명. 인천대공원 너나들이 캠핑장은 GPT가 “동절기 12월 1일~2월 말 휴무”라고 말해 `변동 주의`.
+2. **꽃집 1위는 AI 2곳만 꼽았다 — 소아과·웨딩홀 1위는 6곳 모두**
+   - 만장일치 19개 업종 vs 의견 분열 8개 업종. 최다 호명은 웨딩플래너 및 웨딩홀 **소풍컨벤션웨딩**(23/24 · 6/6), 소아과 **부천서울어린이병원**(16/24 · 6/6). 꽃집 **유토아시스**(8/24 · 2/6), 네일샵·부동산 중개업소·냉난방 및 에어컨 설치업체도 2/6.
+3. **AI 답변 357개 중 59개(17%)가 스스로 ‘오래된 자료 · 확인 필요’라고 말한다**
+   - ‘예약제’는 45개 답변에서 72번. 그래서 업종마다 방문 전 전화 질문 3개를 붙였습니다.
 
-1. 홈 — “AI가 1위라고 한 곳, 내가 갈 수 있는 곳인가.”
-2. **성인 남 → 헬스장**: 상위 8곳 중 여성 전용 3곳(휘트니스피플 우먼 신중동·부천역·상동역)이 ‘해당 없음’으로 빠지고 **스탠다드 피트니스 부천상동점**이 나의 1위
-3. **소아과**: 성인 남은 “갈 수 있는 곳이 없습니다” → `아이 · 초등`을 누르면 그 자리에서 **부천서울어린이병원**(4주 16/24, 6곳이 말함)
-4. **캠핑장**: 4주 7번 호명된 **야인시대 캠핑장**에 ‘확인 필요’ — 제미나이 “부지 활용 변경… 현재는 운영이 종료되었습니다”
-5. **전화로 물어볼 것 3개** + **출처: GenRank.com**
+## 수록 범위
+
+- **부천시 공개 업종 60개 전부** (부천시 측정 65개 중 비공개 식당 5개 제외)
+  - 의료·건강 15 · 교육·아이 6 · 미용·운동 11 · 주거·생활 19 · 여가·외식·반려동물 9
+- 4주 호명이 있는 부천 업체 **3,030곳** · AI 답변 **357개**(60개 업종 × 6곳 = 360칸 중 빈 응답 3개) · AI 6곳
+- 6주 주별 호명 추이(history)는 10개 업종(캠핑장 · 치과 · 수학학원 · 꽃집 · 네일샵 · 부동산 중개업소 · 인테리어 · 어린이집 · 헬스장 · 소아과)에 수록
+- 정적 페이지 **798쪽**: 홈 1 · 업종 60 · 질문 60 · 업체 검증 카드 674 · 검증 규칙 1 · 측정 주 1 · 404 1
+
+## 시연 영상 (71.8초 · 1920×1080 · 30fps · H.264/AAC · 11.5MB)
+
+`out/v2_시연영상_1080p.mp4` — 데스크톱 16:9 와이드 화면을 헤드리스 Chromium으로 30fps 녹화하고
+한국어 TTS 나레이션(`speech`, ko-kr-podcaster-9)과 자막·인트로/엔드 카드를 ffmpeg로 합성했습니다.
+
+1. 홈 — “AI가 추천한 우리 동네, 가기 전에 팩트체크.” + KPI (60개 업종 · 3,030곳 · 357개 답변)
+2. 생활 분야별 60개 업종 목차 (의료·건강 / 교육·아이 / 미용·운동 / 주거·생활 / 여가·외식·반려동물)
+3. **캠핑장 · 종료 의심** — 클로드·제미나이 원문 인용, `종료 의심 2` 필터로 두 곳만 남김
+4. **여월농업공원 캠핑장 검증 카드** — 4주 13번 · AI 4곳, 원문 문장, 주별 호명(6주), AI별 호명표
+5. **의견 분열(꽃집 2/6) vs 만장일치(소아과 6/6)**
+6. 방문 전 전화 체크리스트 · 인용 출처 · `출처: GenRank.com`
 
 ## 저장소 구성
 
 ```
-docs/                    ← GitHub Pages 로 배포되는 빌드 결과 (196쪽 정적 HTML)
-├─ index.html            홈 — 프로필 4칩 · 업종별 나의 1위 · 이번 주 부천에서 찾은 것 5개
-├─ c/<업종키>/           판정표 14쪽      q/<질문슬러그>/  질문 14쪽
-├─ e/<업체슬러그>/       업체 164쪽       about/  계산 방법 · runs/  측정 주
-├─ assets/{app.css, app.js, fonts/*.ttf}  data/bucheon.json  og/*.png(195장)  404.html · robots.txt · sitemap.xml
-data/                    GenRank API v2 응답 원본 캐시 (14개 업종: questions/ · results/ · regions.json · models_· runs_)
+docs/                    ← GitHub Pages 로 배포되는 빌드 결과 (798쪽 정적 HTML · 405장 og:image)
+├─ index.html            홈 — 헤드라인 3 · KPI 6칸 · 분야별 60개 업종 목차 · 검증 상태 읽는 법
+├─ c/<업종키>/           업종 검증 페이지 60쪽   q/<질문슬러그>/  질문 60쪽
+├─ e/<업체슬러그>/       업체 검증 카드 674쪽     about/ 검증 규칙 · runs/ 측정 주
+├─ assets/{app.css, app.js, fonts/*.ttf}  og/*.png(405장)  404.html · robots.txt · sitemap.xml · next-edition.ics
+data/                    GenRank API v2 응답 원본 캐시
+├─ results/              업종별 결과 60개 (원문 답변 · cells_4w · citations · entities)
+├─ questions/            질문 메타 14개(질문 목록 응답이 있던 업종만; 나머지는 results 의 question 사용)
+├─ history_*.json        6주 history 10개 업종
+└─ categories.json · regions.json · models_regional.json · runs_regional.json
 scripts/
 ├─ gr_fetch.py           GenRank API v2 → data/  (키: 환경변수 GENRANK_API_KEY)
-├─ build.py              data/ → docs/ 정적 생성 (API 호출 없음)
+├─ build_v2.py           data/ → docs/ 정적 생성 (API 호출 없음)
 ├─ subset_fonts.py       쓰인 글자만 남기는 글꼴 서브셋 (14.6MB → 0.9MB)
-├─ qa_shots.py           헤드리스 Chromium 로 화면·링크·가로 넘침 검사 + 스크린샷
-├─ record_demo.py        시연 영상용 폰 화면(390×844·2배) 프레임 기록
-└─ compose_video.py      시연 영상 합성(자막 ASS · 나레이션 · 카드 · ffmpeg)
+├─ qa_v2.py              헤드리스 Chromium 로 1280/390 가로 넘침·콘솔 오류 검사 + v2 스크린샷
+├─ record_v2.py          시연 영상용 1920×1080 데스크톱 프레임 기록 (Playwright · CDP)
+└─ compose_v2.py         시연 영상 합성(자막 ASS · 나레이션 · 인트로/엔드 카드 · ffmpeg)
 fonts/                   원본 글꼴(OFL 1.1): IBM Plex Sans KR 4종 · Nanum Myeongjo ExtraBold
 ```
 
-- 정적 생성: **화면 내용이 첫 HTML에 들어 있음**. `app.js`는 프로필 전환·나의 1위 다시 세우기만 담당(JS 없이도 판정표·근거가 읽힘).
+- 정적 생성: **화면 내용이 첫 HTML에 들어 있음**. `app.js`는 업종 페이지의 상태 필터(전체/종료 의심/변동 주의/예약제/안심)만 담당 — JS 없이도 목록·근거가 읽힘.
 - 페이지마다 title · meta description · og:image(1200×630) · canonical, `sitemap.xml`, `robots.txt` 허용(404만 noindex).
-- 브랜드·카테고리·질문마다 따로 열리는 주소: `/c/{key}/`, `/q/{slug}/`, `/e/{slug}/`.
+- 업종·질문·업체마다 따로 열리는 주소: `/c/{key}/`, `/q/{slug}/`, `/e/{slug}/`.
+- 데이터 옆에 측정 주(`2026-12-20 측정 (2026-52주)`, 4주 창 `2026-11-29~12-20`)와 GenRank.com 원문 페이지 링크.
 
-## 실행
+## 쓴 GenRank.com API v2 경로
+
+| 경로 | 쓰임 |
+|---|---|
+| `GET /regions?language=ko` | 부천시(`gg-bucheon`) 65개 업종 목록·공개 여부 |
+| `GET /categories?language=ko` | 업종 key → 한국어 이름 (62 key 사용) |
+| `GET /categories/{key}/questions?language=ko&region_id=gg-bucheon` | 질문 메타(검색 점수·공개 게이트·측정 주) — 먼저 수집한 14개 업종 |
+| `GET /questions/results?slugs=…&language=ko&region_id=gg-bucheon` | 업종별 이번 주 원문 답변 · `cells_4w`(4주 호명) · 인용 출처 · 업체 목록 (60개 업종) |
+| `GET /questions/{slug}/history?language=ko&region_id=gg-bucheon&weeks=6` | 주별 호명 추이 (10개 업종) |
+| `GET /models?language=ko&scope=regional` · `GET /runs?language=ko&scope=regional&weeks=4` | 활성 AI 6곳 가중 패널 · 최신 판 상태 |
+
+모든 호출은 GET · `language=ko` · 서버(빌드 전 수집 스크립트)에서만. **일일 한도(기본 100회/일) 안에서만 수집**했고, 키는 환경변수로만 읽습니다.
+
+## 실행 방법
 
 ```bash
-# 1) 이미 만든 화면 보기 (빌드 불필요)
-cd docs && python3 -m http.server 8765     # → http://127.0.0.1:8765/index.html
+# 1. 화면 보기 (빌드 결과를 그대로)
+python3 -m http.server 8000 -d docs      # → http://localhost:8000/
 
-# 2) data/ 를 docs/ 로 다시 만들기 (API 호출 없음)
-APP_DIR=docs SITE_URL=https://superlaja50.github.io/bucheon-nae-1wi python3 scripts/build.py
-APP_DIR=docs python3 scripts/subset_fonts.py
+# 2. 다시 빌드 (API 호출 없음, data/ 캐시만 사용)
+pip install pillow                            # og:image 생성용
+python3 scripts/build_v2.py                   # APP_DIR=docs 로 docs/ 에 바로 쓸 수 있음
+python3 scripts/subset_fonts.py               # 글꼴 서브셋
 
-# 3) 자료부터 새로 받기 (API 호출 발생 · 키는 환경변수로만)
-export GENRANK_API_KEY=grk_…               # 값을 파일·저장소에 쓰지 마세요
-python3 scripts/gr_fetch.py questions services-fitness-gyms services-health-pediatrics …
-python3 scripts/gr_fetch.py results services-fitness-gyms--gg-bucheon …
-APP_DIR=docs python3 scripts/build.py && APP_DIR=docs python3 scripts/subset_fonts.py
+# 3. 화면 검사 + 스크린샷 (헤드리스 Chromium/Playwright 필요)
+python3 scripts/qa_v2.py                      # 1280·390 가로 넘침 0 · 콘솔 오류 0 확인 → out/v2_스크린샷/
 
-# 4) 로컬 검증(헤드리스 Chromium·Playwright)
-APP_DIR=docs python3 scripts/qa_shots.py
-
-# 5) 시연 영상 다시 만들기 (record_demo.py → 나레이션 mp3 5개 → compose_video.py)
-python3 scripts/record_demo.py video_work && python3 scripts/compose_video.py video_work
+# 4. (선택) 데이터 다시 받기 — 환경변수 GENRANK_API_KEY 필요, 한도 주의
+python3 scripts/gr_fetch.py questions <key…>
+python3 scripts/gr_fetch.py results <slug…>
 ```
 
-- 파이썬 표준 라이브러리 + (빌드) Pillow + (검증·녹화) playwright + (영상) ffmpeg 만 사용. Node·번들러·프레임워크 없음.
-- Playwright Chromium 은 이 작업 환경에서 `LD_LIBRARY_PATH=/workspace/tmp/sysroot/usr/lib/x86_64-linux-gnu:/workspace/tmp/sysroot/lib/x86_64-linux-gnu` 로 실행합니다(`qa_shots.py`·`record_demo.py` 에 포함).
+## 검증 규칙 (요약 — 화면 `검증 규칙` 참고)
 
-## 쓴 GenRank.com API v2 경로 (`https://www.genrank.com/api/v2`, 전부 GET, `Authorization: Bearer grk_…`, `language=ko`)
-
-| 경로 | 쓰는 곳 |
-|---|---|
-| `GET /regions?language=ko` | 부천시(`gg-bucheon`) 지역과 측정 중인 65개 (업종, 지역) 쌍 |
-| `GET /categories/{key}/questions?language=ko&region_id=gg-bucheon` | 지역 질문 문장, 검색 점수(`rank.score`), 신호, 공개 게이트(`gate.published/entities/models_agreeing/weeks`) |
-| `GET /questions/{slug}/results?language=ko&region_id=gg-bucheon` | 이번 주 AI 6곳 원문 답변(`responses[].response_text`), 답변별 업체 순서(`entities`), 인용 출처(`citations`), 4주 집계(`cells_4w`) |
-| `GET /models?language=ko&scope=regional` | 활성 AI 6곳·가중치(0.33/0.18/0.13/0.13/0.12/0.11) |
-| `GET /runs?language=ko&scope=regional&weeks=4` | 최신 판 상태(2026-12-20 regional completed, 3,611문항) |
-| `GET /entities/{id}/overview?language=ko&region_id=gg-bucheon` | (확인용 1회) 업체 설명·지역 순위 |
-| `GET /questions/{slug}/history?language=ko&region_id=gg-bucheon&weeks=6` | (확인용) 주별·모델별 언급·순위 — 확장용 |
-
-- 응답은 `data/` 에 파일로 저장해 두고 빌드는 그 저장본만 읽습니다. 새 주 판(`/runs`의 `completed`)이 나오면 위 3)을 다시 돌립니다(주 1회).
-- API 키는 브라우저에서 쓸 수 없게(CORS 없음) 되어 있고, 이 앱은 **정적 생성 시점**에만 키를 씁니다. 저장소·화면·JSON에 키가 없습니다.
-- 2026-12-25 현재 이 키로 받은 범위: 부천 14개 업종의 질문 목록 + 질문별 결과(원문 답변·4주 집계). 지수 전체 재배포 없음 — 조건 판정과 근거 인용만 하고, 공식 순위는 GenRank.com 페이지로 보냅니다.
-
-## 계산 규칙 (요약 — 화면 `/about/`에 그대로 적음)
-
-1. **4주 호명 수**: `cells_4w`(2026-11-29~2026-12-20)에서 활성 AI 6곳의 `mentions` 합. 6곳×4주=24칸. **GenRank.com 공개 순위의 가중 점수와 다른 숫자입니다.**
-2. **줄 세우기**: 4주 호명 수 ↓, 평균 순위 ↑, 말한 AI 수 ↓, 이름 순.
-3. **해당 없음 — 여성 전용**: 이름에 ‘우먼’ 또는 답변 문장에 ‘여성 전용 헬스장·여성 회원만 이용·여성 전문·여성 전용 센터’ 등이 그 업체 이름과 함께. (성인 남 프로필에서 뺌. ‘여성 전용 레이디존’ 같은 구역은 제외)
-4. **해당 없음 — 남성 전용**: 답변 문장 근거가 있을 때 성인 여 프로필에서 뺌.
-5. **해당 없음 — 어린이 소아과**: 소아과 업종은 성인 프로필에서 뺌.
-6. **확인 필요 — 휴무·종료**: 답변 문장에 ‘운영 종료·동절기 휴무’ 등.
-7. **근거 문장**: 답변 원문을 문단(업체 단위 덩어리)→문장으로 나눠, 그 문장에 업체 이름(+끝말을 뗀 유일한 변형)과 조건 표현이 함께 있는 문장만. 목록 나열 문장·일반 안내 문장은 제외. **규칙 기반 추출이며 GenRank.com 공식 지표가 아닙니다.**
-8. 프로필 선택은 브라우저 localStorage(`bucheon-1wi-profile`)에만 저장(서버 없음).
+- **4주 호명 수**: `cells_4w`(2026-11-29~12-20)에서 활성 AI 6곳 `mentions` 합(6곳×4주=24칸). GenRank.com 공식 순위 가중 점수와 다른 숫자.
+- **합의 미터 N/6**: 4주 동안 이 이름을 한 번이라도 댄 AI 수. 6/6 만장일치 · 4~5 다수 합의 · 3 이하 의견 분열.
+- **상태 배지 4종**(AI 답변 원문에서 업체 이름과 같은 문장·문단에 나온 표현만):
+  `종료 의심` — 운영 종료·폐장·폐업·폐점·운영 중단·문을 닫·철거 예정·이전 예정 / `변동 주의` — 동절기 휴무·겨울 휴무·시즌별·임시 휴관·공사 중·확장 공사·리모델링 예정·운영시간 변경 / `예약제` — 예약제·예약 필수·사전 예약·100% 예약·당일 예약 / `안심` — 위 문장이 발견되지 않은 곳(영업 보증 아님).
+- 규칙은 정규식 기반이라 AI가 다른 이름으로 쓰거나 여러 업체를 한 문장에 나열하면 빠질 수 있습니다. 그래서 판정이 아니라 **인용한 원문 문장**을 먼저 보여 줍니다.
+- 화면의 배지·합의 미터는 GenRank.com 공식 지표가 아닙니다.
 
 ## 정직하게 밝히는 한계
 
-- 4주 호명 수(24칸)는 **GenRank.com 공개 순위 점수(가중합)와 다른 숫자**입니다. 화면 곳곳에 명시하고 공식 순위는 GenRank 링크로 보냅니다.
-- 조건 추출은 **규칙 기반**입니다. AI가 다른 이름으로 적었거나 목록을 나열한 문장은 빠질 수 있어, 문장 원문을 함께 보여 주고 `/about/`에 규칙을 그대로 적습니다. 빠진 경우 “확인된 조건 문장이 없습니다 — 조건이 없다는 뜻은 아닙니다”로 표시합니다.
-- 14개 업종만 다룹니다(부천 65개 중). 나머지는 같은 파이프라인으로 추가할 수 있습니다.
+- 4주 호명 수(24칸)는 GenRank.com 공개 순위 점수(가중합)와 다른 숫자이며, 공식 순위는 업종 페이지의 GenRank.com 링크로 보냅니다.
+- GenRank.com 공개 게이트 `models_agreeing` 은 질문 목록 응답에만 있고 14개 업종에서만 받아 둔 값이라, 합의 수치는 60개 업종 모두 같은 규칙(cells_4w에서 이 이름을 댄 AI 수)으로 계산했습니다.
+- 부천시 측정 65개 업종 중 비공개 5개(식당 계열)는 GenRank.com 공개 지수에도 없어 제외했습니다.
+- 6주 history 는 API가 업종당 상위 10곳만 돌려주므로 10개 업종에만 있습니다.
+
+## 공모전 ‘이미 많이 나온 형식’ 회피
+
+| 공식 금지 예시 | 이 작품 |
+|---|---|
+| 브랜드 이름을 넣어 언급률·인용 출처를 점검하는 리포트 | 브랜드 입력 칸 없음. 업종 목차 → 검증 목록. **원문 문장 인용**이 중심 |
+| 순위를 표·차트·지도·대시보드로 다시 보여 주기 | 공식 점수 순위를 그리지 않음. “가기 전에 무엇을 확인해야 하는지”의 상태 배지·합의 미터·체크리스트 |
+| AI 서비스마다 추천이 같은지 다른지 견주는 화면 | AI별 비교 화면 없음. 합의 미터는 “이 이름을 몇 곳이 댔는지”라는 **근거의 두께** 표시이며, 핵심은 폐업·변동 위험 탐지 |
+| API 위에 붙인 챗봇·검색창 | 입력창 없음. 정적 페이지 798쪽 |
 
 ## 쓴 AI 도구와 범위
 
-- 코드·화면·문서: **Anthropic Claude** (AI 코딩 어시스턴트) — 데이터 확인, 파이썬 빌드 스크립트·HTML/CSS/JS·문서 초안 작성. 사람이 정한 것: 작품 이름·규칙(무엇을 ‘해당 없음’으로 볼지)·수록 업종·문구.
-- 나레이션 음성: **AI 음성 합성(TTS)** 한국어 남성 음성 — 시연 영상 나레이션 5문장. 화면 캡처·편집은 Playwright·ffmpeg 스크립트.
-- 외부 라이브러리: 파이썬 표준 라이브러리, Pillow(빌드), Playwright(검증·녹화), ffmpeg(영상) — 모두 무료·오픈소스.
-- 글꼴: IBM Plex Sans KR · Nanum Myeongjo (SIL Open Font License 1.1) — 서브셋해 동봉.
-- 이미지 생성 AI·음원 생성: 0건. 아이콘: 따로 그린 이미지 없음(글자와 선).
-- 데이터: **GenRank.com API v2**만. 다른 사이트 데이터 수집 없음(공개 페이지 자동 수집 0건).
+- **Anthropic Claude (AI 코딩 어시스턴트)**: 데이터 수집·분석, 파이썬 빌드 스크립트(`build_v2.py` 등), HTML/CSS/JS 템플릿, 검증·녹화·합성 스크립트, 문서 초안.
+- **사람이 정한 것**: 작품 이름, 검증 축(위험 탐지·합의 강도·체크리스트), 상태 4종 규칙, 분야 5개 분류, 전화 질문 3개, 문구·톤, 제출 여부.
+- **나레이션**: AI 음성 합성(TTS, ko-kr-podcaster-9). 화면 캡처는 헤드리스 Chromium(Playwright), 편집은 ffmpeg.
+- **오픈소스·무료**: 파이썬 표준 라이브러리, Pillow, Playwright, ffmpeg, 글꼴 IBM Plex Sans KR · Nanum Myeongjo(SIL OFL 1.1, 서브셋해 동봉).
+- **안 쓴 것**: 이미지 생성 AI 0건, 음원·음악 생성 0건, 유료 API·카드 결제 0건(총지출 0원), 다른 사이트 데이터 수집 0건.
 
-## 라이선스·이용 조건 메모
+## 라이선스·출처
 
-- GenRank.com API 이용 조건: 제품·서비스에 쓰고 보관 가능, **출처를 GenRank.com으로 밝히고 해당 GenRank.com 페이지로 링크**, 지수를 그대로 옮긴 또 하나의 순위 사이트·데이터 상품·재판매 금지. → 이 앱은 공식 순위를 재배포하지 않고, 조건 판정이라는 다른 일을 하며, 데이터마다 GenRank.com 링크를 답니다.
-- 글꼴은 OFL 1.1, 코드는 출품용으로 작성.
+- 데이터 출처: **GenRank.com** (https://www.genrank.com) · API v2. 응답을 제품에 쓸 수 있도록 허용된 조건에서 조건 판정·근거 인용만 하고, 지수 전체를 재배포하지 않으며 데이터마다 GenRank.com 페이지로 링크합니다.
+- 글꼴: IBM Plex Sans KR · Nanum Myeongjo — SIL Open Font License 1.1 (`fonts/OFL-IBMPlexSansKR.txt`).
+- 이 앱은 GenRank.com 주최사와 별개입니다. AI 추천은 품질·판매 순위가 아닙니다. 방문 전에 전화로 확인하세요.

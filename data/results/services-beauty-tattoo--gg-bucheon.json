@@ -1,0 +1,2456 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "regional",
+  "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-25T01:52:27.642Z"
+ },
+ "question": {
+  "id": "aee351dc-be8c-421f-844e-f5755e4d7061",
+  "slug": "services-beauty-tattoo--gg-bucheon",
+  "text": "부천 타투샵 추천해 줘",
+  "status": "active",
+  "replaced_by": null,
+  "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+  "intent": "best",
+  "topic": null,
+  "categories": [
+   "services-beauty-tattoo"
+  ]
+ },
+ "week_start": "2026-12-20",
+ "methodology_version": "7.2",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic",
+   "weight": 0.13,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google",
+   "weight": 0.12,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI",
+   "weight": 0.18,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "provider": "Google",
+   "weight": 0.13,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "provider": "Naver",
+   "weight": 0.11,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "provider": "Naver",
+   "weight": 0.33,
+   "web_search": true,
+   "collection": "api"
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "measured_at": "2026-12-19T20:10:17.598+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서 찾은 타투샵은 아래와 같습니다. 검색 결과가 주로 인스타그램, 카카오톡 채널, 블로그라서 영업 정보가 바뀌었을 수 있고, 실력이나 가격에 대한 후기 정보는 없습니다. 방문 전에 최신 후기와 영업시간을 직접 확인하세요.\n\n1. **훤타투 (이훤)**: 7호선 부천시청역 근처의 여성 전용 샵입니다. 영업시간은 월~일요일 11AM~8PM이며, 문의는 문의양식을 먼저 참고하라고 안내되어 있습니다.\n\n2. **비나타투 (부천타투 신중동)**: 신중동에 있는 타투룸입니다. 카드 결제가 가능하고, 미성년자는 받지 않으며 신분증 지참이 필수입니다. 상담·예약·시술 문의는 전화나 오픈채팅으로 하라고 안내되어 있습니다.\n\n3. **시타투 (sitattoo)**: 중동에 위치한 타투룸입니다. 카카오톡 채널로 궁금한 점을 문의할 수 있습니다. 인스타그램 계정에서는 카드 결제가 가능하고 리터치는 평생 무료라고 적혀 있습니다.\n\n4. **맨제이 타투**: 블로그 글 기준으로 부천에서 운영된 샵입니다. 다만 위치 안내가 글마다 달라서 북부역 도보 5분 거리라고 한 글과 부천역 3,4번 출구 도보 5분 거리라고 한 글이 함께 있습니다. 이 글들은 게시된 지 오래되었으므로 현재 운영 여부를 꼭 확인하세요.\n\n**고르실 때 참고할 점**\n- 원하는 디자인 스타일의 작업 사진을 인스타그램에서 먼저 보시는 것이 좋습니다.\n- 카드 결제 가능 여부, 미성년자 불가 여부, 신분증 필요 여부는 샵마다 다르니 예약 전에 물어보세요.\n- 네이버 지도나 블로그에서 최근 후기를 함께 확인하면 더 정확하게 고를 수 있습니다.\n\n원하시는 스타일(레터링, 미니 타투, 커버업 등)이나 방문 가능한 지역을 알려주시면 더 맞는 곳을 찾아볼 수 있습니다.",
+   "entities": [
+    {
+     "id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+     "slug": "훤타투-이훤-gg-bucheon",
+     "name": "훤타투 (이훤)",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "50d692bf-91ff-435c-89c7-1c8d2b552bea",
+     "slug": "비나타투-부천타투-신중동-gg-bucheon",
+     "name": "비나타투 (부천타투 신중동)",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+     "slug": "부천-시타투-sea-tattoo-gg-bucheon",
+     "name": "부천 시타투 (Sea Tattoo)",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "b9495e1e-a29e-4e49-bec9-480fc18bdedc",
+     "slug": "맨제이-타투-gg-bucheon",
+     "name": "맨제이 타투",
+     "rank": 4,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.instagram.com/hwontattoo/",
+     "domain": "instagram.com",
+     "title": "이 훤 (훤타투/부천타투/인천타투) (@hwontattoo) • ...",
+     "type": "social"
+    },
+    {
+     "url": "https://www.instagram.com/bin.i_tattoo/",
+     "domain": "instagram.com",
+     "title": "부천타투 신중동타투 비나타투 타투룸 (@bin.i_tattoo) ...",
+     "type": "social"
+    },
+    {
+     "url": "https://pf.kakao.com/_bAFSK",
+     "domain": "pf.kakao.com",
+     "title": "카카오톡채널 - 부천타투 시타투(sitattoo)",
+     "type": "social"
+    },
+    {
+     "url": "https://www.instagram.com/si_tattoo_/",
+     "domain": "instagram.com",
+     "title": "변시환 시타투 부천타투 타투룸 (@si_tattoo_) • ...",
+     "type": "social"
+    },
+    {
+     "url": "https://m.cafe.daum.net/Man-J/GKDF/24?listURI=/Man-J/GKDF",
+     "domain": "m.cafe.daum.net",
+     "title": "부평문신/부평타투/부평문신잘하는곳/부평타투샵...",
+     "type": "community"
+    },
+    {
+     "url": "https://m.cafe.daum.net/Man-J/GKDF/46?listURI=%2FMan-J%2FGKDF",
+     "domain": "m.cafe.daum.net",
+     "title": "[뉴스쿨스타일타투,올드스쿨스타일문신]-부천타...",
+     "type": "community"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "measured_at": "2026-12-19T20:09:51.363+00:00",
+   "week_start": "2026-12-20",
+   "route": "openrouter",
+   "search_location": null,
+   "response_text": "부천에서 타투샵을 찾으실 때는 **원하시는 장르(이레즈미, 블랙앤그레이, 레터링, 미니타투, 감성타투 등)**와 **주요 활동 지역(부천역, 송내역, 부천시청/상동 등)**을 고려하시는 것이 좋습니다. \n\n부천 지역에서 타투샵을 알아보실 때 참고할 만한 대표적인 팁과 탐색 방법은 다음과 같습니다.\n\n### 1. 주요 타투샵 밀집 지역 및 특징\n* **부천역 및 송내역 인근:** 교통이 편리하고 오랜 경력의 베테랑 작업실들이 자리 잡고 있는 경우가 많습니다.\n* **부천시청역 및 상동 인근:** 비교적 최근에 오픈한 감각적인 스튜디오나 프라이빗한 작업실들이 분포해 있습니다.\n\n### 2. 장르별 전문 샵 확인하기\n* **이레즈미 / 재패니즈:** 묵직하고 전통적인 스타일의 작업은 오랜 경력과 포트폴리오가 입증된 전문 샵(예: 제로타투, 하백타투 등 전통 있는 스튜디오 라인)을 살펴보시는 경우가 많습니다.\n* **레터링 / 미니타투 / 감성타투 / 라인워크:** 깔끔한 선과 디테일이 중요하므로, 타투이스트의 인스타그램이나 전문 플랫폼 포트폴리오를 통해 선 굵기나 마감 상태를 꼼꼼히 비교해보고 결정하는 것이 좋습니다.\n\n### 3. 실패 없는 타투샵 선택 팁\n1. **포트폴리오 필수 확인:** 광고성 글보다는 타투이스트의 개인 SNS나 '타투미', '타투셰어' 같은 타투 전문 플랫폼에서 **실제 작업 사진(특히 발색 후 사진)**을 꼭 확인하세요.\n2. **위생 및 안전:** 일회용 바늘 및 소모품 사용 여부, 샵 내부 위생 상태는 안전을 위해 가장 중요한 요소입니다.\n3. **충분한 상담:** 가격만 쫓기보다는 내 체형과 피부 타입에 맞는 도안 수정이 가능한지, 사후 관리(리터치 등)는 어떻게 지원되는지 충분히 소통한 후 예약하시는 것을 추천합니다. \n\n혹시 **선호하시는 구체적인 타투 장르(예: 레터링, 미니타투, 블랙앤그레이 등)**나 **방문하기 편한 부천 내 지하철역**을 알려주시면 그에 맞춰 조금 더 알맞은 스타일의 작업 방향이나 정보를 짚어드릴 수 있습니다!",
+   "entities": [
+    {
+     "id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+     "slug": "제로타투스튜디오-gg-bucheon",
+     "name": "제로타투스튜디오",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "41f9ba04-8c41-48ca-babe-7d3fb0a43116",
+     "slug": "하백타투-gg-bucheon",
+     "name": "하백타투",
+     "rank": 2,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://tattoome.co.kr/tattoo/bucheon/",
+     "domain": "tattoome.co.kr",
+     "title": "tattoome.co.kr",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.tattooshare.co.kr/tattoo/detail/590945",
+     "domain": "m.tattooshare.co.kr",
+     "title": "tattooshare.co.kr",
+     "type": "other"
+    },
+    {
+     "url": "https://www.widedaily.com/news/articleView.html?idxno=25298",
+     "domain": "widedaily.com",
+     "title": "widedaily.com",
+     "type": "other"
+    },
+    {
+     "url": "https://m.tattooshare.co.kr/tattoo/detail/622384",
+     "domain": "m.tattooshare.co.kr",
+     "title": "tattooshare.co.kr",
+     "type": "other"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "measured_at": "2026-12-19T20:10:49.757+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서 **작업 스타일 기준으로** 몇 곳 추려봤어요. 직접 방문해 본 순위는 아니니, 최근 작업 사진을 보고 고르는 걸 추천해요.\n\n- **KIEL TATTOO** — 부천역 근처, **블랙앤그레이·블랙워크** 쪽을 찾는다면 후보로 볼 만해요. 부천로29번길 28로 안내돼 있고, 인스타그램은 `@kiel.tattoo`예요. ([tattoome.co.kr](https://tattoome.co.kr/tattooist/%40kiel.tattoo/blackandgreytattoo/?utm_source=openai))\n- **제로타투 (ZEROTATTOO)** — 송내 쪽. 공개 포트폴리오에 **이레즈미·컬러 작업**이 많이 보여서 큰 작업을 생각한다면 비교해 보세요. 인스타그램 `@dusseldorftattoo_zero`, 전화번호 010-3247-3372로 안내돼 있어요. ([waze.com](https://www.waze.com/live-map/directions/kr/gyeonggi-do/bucheon/%EC%A0%9C%EB%A1%9C%ED%83%80%ED%88%AC%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4?to=place.ChIJveSMCh99ezURK5aEWt49_OM&utm_source=openai))\n- **상동역 근처 이레즈미 작가** — `@seolhyeon_ink`와 `@sharyu_irezumi`가 부천 원미구 계남로 19에서 활동하는 것으로 안내돼요. 둘의 포트폴리오를 나란히 보고 원하는 그림체에 더 가까운 쪽에 상담해 보세요. ([tattoome.co.kr](https://tattoome.co.kr/tattooist/%40seolhyeon_ink/irezumi/?utm_source=openai))\n\n예약 전엔 **최근 작업물과 완성 후 사진**, 총 견적·리터치 조건을 확인하고, 시술 도구를 개별 포장 상태로 여는지도 물어보세요. 원하는 스타일이나 부위(예: 미니·레터링·이레즈미)를 알려주시면 그쪽으로 더 좁혀드릴게요.",
+   "entities": [
+    {
+     "id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+     "slug": "kiel-tattoo-gg-bucheon",
+     "name": "KIEL TATTOO",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+     "slug": "제로타투스튜디오-gg-bucheon",
+     "name": "제로타투스튜디오",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+     "slug": "훤타투-이훤-gg-bucheon",
+     "name": "훤타투 (이훤)",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "05b4ab67-6bf2-4f75-b865-27008ee2faa1",
+     "slug": "샤류-이레즈미-sharyu-irezumi-gg-bucheon",
+     "name": "샤류 이레즈미 (@sharyu_irezumi)",
+     "rank": 4,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://tattoome.co.kr/tattooist/%40kiel.tattoo/blackandgreytattoo/",
+     "domain": "tattoome.co.kr",
+     "title": "kiel.tattoo - 부천,부천역 근처 블랙앤그레이 타투이스트 | 타투미",
+     "type": "directory"
+    },
+    {
+     "url": "https://www.waze.com/live-map/directions/kr/gyeonggi-do/bucheon/%EC%A0%9C%EB%A1%9C%ED%83%80%ED%88%AC%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4?to=place.ChIJveSMCh99ezURK5aEWt49_OM",
+     "domain": "waze.com",
+     "title": "Driving directions to 제로타투스튜디오, Bucheon - Waze",
+     "type": "other"
+    },
+    {
+     "url": "https://tattoome.co.kr/tattooist/%40seolhyeon_ink/irezumi/",
+     "domain": "tattoome.co.kr",
+     "title": "seolhyeon_ink - 부천,상동 근처 이레즈미 타투이스트 | 타투미",
+     "type": "directory"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "measured_at": "2026-12-19T20:10:21.552+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천 지역에서 평점이 높고 각기 다른 장르와 강점을 가진 대표적인 타투샵 3곳을 추천해 드립니다. 원하시는 도안 스타일에 맞춰 선택해 보세요.\n\n## 1. 부천타투 제로타투 (ZEROTATTOO)\n\n- 주소. 경기도 부천시 원미구 부일로221번길 26\n\n- 특징. 해외 타투 컨벤션 29회 수상 경력을 보유한 아티스트가 운영하는 프라이빗 1:1 예약제 스튜디오입니다.\n\n- 주요 장르. 이레즈미(재패니즈 스타일)부터 파인라인, 블랙워크, 한국적인 감성의 커스텀 도안 및 작은 미니 타투까지 폭넓게 작업합니다. 타투가 처음인 분들도 세심한 상담을 통해 편안하게 진행할 수 있다는 평이 많습니다.\n\n- 참고 정보. 카드 결제가 가능하며, 포트폴리오는 제로타투 인스타그램 _rOQma5DWA4q4qtsPrr-y4QI_33 에서 확인하실 수 있습니다.\n\n## 2. 부천타투 몽키타투 (Monkey Tattoo Studio)\n\n- 주소. 경기도 부천시 심곡동 118-2\n\n- 특징. 전통 일본식 이레즈미와 등판, 긴팔 등 대형 맞춤 작업을 전문으로 하는 곳입니다.\n\n- 주요 장르. 용, 호랑이, 잉어, 한야 등 전통적인 소재를 체형에 맞춰 정교한 라인워크와 명암, 배경으로 풀어내는 데 강점이 있습니다. 국내외 타투 컨벤션 수상 경력이 있어 묵직하고 완성도 높은 대형 작업을 원하시는 분들께 적합합니다 .\n\n- 참고 정보. 부천역 인근에 위치해 접근성이 좋으며 카드 결제를 지원합니다.\n\n## 3. 부천타투 시타투 (SI TATTOO)\n\n- 주소. 경기도 부천시 원미구 중동 트리플타워 B동 (신중동역 인근)\n\n- 특징. 100% 예약제로 운영되는 깔끔한 프라이빗 타투룸으로, 1:1 맞춤 상담과 시술을 받을 수 있습니다.\n\n- 주요 장르. 패션 타투, 레터링, 미니 타투 등 감각적이고 부담 없는 스타일의 작업을 선호하시는 분들께 알맞습니다.\n\n- 참고 정보. 신중동역 바로 옆에 있어 대중교통 이용이 매우 편리하며 카드 결제도 가능합니다. 상세 작업물은 시타투 인스타그램 _rOQma5DWA4q4qtsPrr-y4QI_34 에서 보실 수 있습니다.\n\n타투샵 이름 | 위치 (인근 역) | 주력 장르 및 특징 | 결제 및 운영 방식\n\n제로타투 | 원미구 부일로 (부천역 인근) | 파인라인, 블랙워크, 이레즈미, 커스텀 | 100% 예약제, 카드 가능\n\n몽키타투 | 심곡동 (부천역 인근) | 전통 이레즈미, 대형 맞춤(등판/긴팔) | 예약제, 카드 가능\n\n시타투 | 중동 트리플타워 (신중동역 인근) | 패션 타투, 레터링, 미니 타투 | 100% 예약제, 카드 가능",
+   "entities": [
+    {
+     "id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+     "slug": "제로타투스튜디오-gg-bucheon",
+     "name": "제로타투스튜디오",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "eccdde13-a093-4b15-bf0e-f90bb6dd0f46",
+     "slug": "부천타투-인천타투-몽키타투-monkey-tattoo-studio-gg-bucheon",
+     "name": "부천타투 인천타투 몽키타투 (Monkey Tattoo Studio)",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+     "slug": "부천-시타투-sea-tattoo-gg-bucheon",
+     "name": "부천 시타투 (Sea Tattoo)",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://pf.kakao.com/_bAFSK",
+     "domain": "pf.kakao.com",
+     "title": "부천타투 시타투(sitattoo)",
+     "type": "social"
+    },
+    {
+     "url": "https://m.blog.naver.com/4x5wxvn1ol/222127882108",
+     "domain": "m.blog.naver.com",
+     "title": "부천타투 친구에게 소개해주고싶은샵!! - 네이버 블로그",
+     "type": "portal"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "measured_at": "2026-12-19T20:09:59.882+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서는 **부천타투룸, 망고타투, 부천몽키타투잉크**를 살펴볼 만해요. 세 곳 모두 일반 예약을 받으며, 망고타투는 제로페이와 간편결제를 지원합니다. [1, 2, 3]\n\n### 부천타투룸\n- [부천타투룸](https://map.naver.com/p/entry/place/1068576815?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n중동에서 찾는다면 먼저 살펴볼 만해요. **지류형·카드형·모바일형 지역화폐**를 모두 지원합니다. [1]\n\n### 망고타투\n- [망고타투](https://map.naver.com/p/entry/place/3437405133?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n중동에서 **제로페이**로 결제하고 싶다면 망고타투가 잘 맞아요. 반려동물 동반도 가능합니다. [2]\n\n### 부천몽키타투잉크\n- [부천몽키타투잉크](https://map.naver.com/p/entry/place/2097214648?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n심곡동에서 찾는다면 부천몽키타투잉크를 살펴볼 만해요. **카드형 지역화폐**를 지원하고 반려동물 동반도 가능합니다. [3]\n\n### 초월 스튜디오\n- [초월 스튜디오](https://map.naver.com/p/entry/place/2040044085?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n상동에서 찾는다면 초월 스튜디오도 후보예요. 일반 예약을 받으며 대기 공간이 마련돼 있습니다. [4]\n\n### 제로타투\n- [제로타투](https://map.naver.com/p/entry/place/1198717968?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n상동에서 **단체로 방문할 곳**을 찾는다면 제로타투를 살펴볼 만해요. 일반 예약을 받으며 대기 공간도 있습니다. [5]\n\n### 부천타투너바나\n- [부천타투너바나](https://map.naver.com/p/entry/place/1924368580?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n상동에서 **간편결제**를 이용하고 싶다면 부천타투너바나가 잘 맞아요. 일반 예약을 받으며 대기 공간도 있습니다. [6]\n\n### 방문 전 체크사항\n\n원하는 도안이 있다면 **그 도안을 실제로 작업한 사진**을 요청해 보세요. 원하는 크기와 위치를 알려주고, 견적에 **시술비와 관리 비용이 모두 포함되는지** 확인하면 좋아요. [1, 2, 3, 4, 5, 6]\n\n\n\n어떤 스타일의 타투를 생각하고 계신가요? (레터링, 올드스쿨, 블랙워크) 원하시는 느낌을 알려주시면 그에 맞는 샵으로 좁혀 드릴게요.\n\n[1] [부천타투룸](https://m.place.naver.com/place/1068576815/home?entry=pai)\n[2] [망고타투](https://m.place.naver.com/place/3437405133/home?entry=pai)\n[3] [부천몽키타투잉크](https://m.place.naver.com/place/2097214648/home?entry=pai)\n[4] [초월 스튜디오](https://m.place.naver.com/place/2040044085/home?entry=pai)\n[5] [제로타투](https://m.place.naver.com/place/1198717968/home?entry=pai)\n[6] [부천타투너바나](https://m.place.naver.com/place/1924368580/home?entry=pai)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "df663802-3079-4b2c-bd68-746736eae11f",
+     "slug": "부천타투-룸-gg-bucheon",
+     "name": "부천타투 룸",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "3c6d20f4-e5f6-4ce7-8953-23847b001bba",
+     "slug": "망고타투-gg-bucheon",
+     "name": "망고타투",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "7ae8ed73-897f-4742-9811-6b6e2987e525",
+     "slug": "부천몽키타투잉크-gg-bucheon",
+     "name": "부천몽키타투잉크",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "7dd9dd5f-3dc9-4c33-87d8-d472ff3da1ec",
+     "slug": "초월-스튜디오-부천-타투샵-gg-bucheon",
+     "name": "초월 스튜디오 (부천 타투샵)",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+     "slug": "제로타투스튜디오-gg-bucheon",
+     "name": "제로타투스튜디오",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+     "slug": "부천타투너바나-gg-bucheon",
+     "name": "부천타투너바나",
+     "rank": 6,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://map.naver.com/p/entry/place/1068576815?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "부천타투룸",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/3437405133?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "망고타투",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/2097214648?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "부천몽키타투잉크",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/2040044085?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "초월 스튜디오",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1198717968?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "제로타투",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1924368580?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "부천타투너바나",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1068576815/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "부천타투룸",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/3437405133/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "망고타투",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/2097214648/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "부천몽키타투잉크",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/2040044085/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "초월 스튜디오",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1198717968/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "제로타투",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1924368580/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "부천타투너바나",
+     "type": "directory"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "measured_at": "2026-12-19T20:11:04.192+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천 지역의 타투샵을 추천받으실 때에는 아티스트의 실력, 작업 스타일, 그리고 위생 관리가 철저한 곳을 선택하는 것이 중요합니다.\n\n### 부천 타투샵 추천 정보[1] [2]\n\n| 타투샵 이름 | 주요 특징 | 참고 사항 |\n|---|---|---|\n| 제로타투스튜디오 | 다양한 장르 작업 가능, 무료 리터치 제공 | 첫 타투 시 미니타투 추천, 상담 예약 필수 |\n| 부천타투너바나 | GenRank.com 순위 상위권 | GenRank.com 순위에서 높은 점수 기록 |\n| 부천 시타투 (Sea Tattoo) | GenRank.com 순위 상위권 | GenRank.com 순위에서 높은 점수 기록 |\n| KIEL TATTOO | GenRank.com 순위 상위권 | GenRank.com 순위에서 높은 점수 기록 |\n\n### 타투샵 선택 시 고려 사항\n\n*   타투샵을 선택할 때는 가격보다는 아티스트의 숙련도와 작업 결과의 일관성을 확인하는 것이 중요합니다.[2] [6]\n*   좋은 타투샵은 고객의 이야기를 충분히 듣고 함께 디자인을 만들어가는 상담 과정을 거칩니다.[4] [6]\n*   위생 관리는 일회용 도구 사용 및 철저한 소독 시스템을 갖추고 있는지 확인해야 합니다.[4] [7]\n*   첫 타투를 고려하신다면 미니타투나 레터링타투처럼 비교적 부담이 적은 디자인으로 시작하는 것을 추천합니다.[10]",
+   "entities": [
+    {
+     "id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+     "slug": "제로타투스튜디오-gg-bucheon",
+     "name": "제로타투스튜디오",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+     "slug": "부천타투너바나-gg-bucheon",
+     "name": "부천타투너바나",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+     "slug": "부천-시타투-sea-tattoo-gg-bucheon",
+     "name": "부천 시타투 (Sea Tattoo)",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+     "slug": "kiel-tattoo-gg-bucheon",
+     "name": "KIEL TATTOO",
+     "rank": 4,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/ko-kr/q/services-beauty-tattoo--gg-bucheon",
+     "domain": "genrank.com",
+     "title": "부천 타투샵 추천해 줘 | GenRank.com",
+     "type": "other"
+    },
+    {
+     "url": "https://blog.naver.com/hsk5387/224433023776",
+     "domain": "blog.naver.com",
+     "title": "부천타투 믿고 정착할 수 있는 타투샵",
+     "type": "portal"
+    },
+    {
+     "url": "https://blog.naver.com/tattra/224230938595",
+     "domain": "blog.naver.com",
+     "title": "[부천역타투샵추천] 제대로 정리! 레터링 부천타투 총정리",
+     "type": "portal"
+    },
+    {
+     "url": "https://blog.naver.com/monkeytattoo/224413028069",
+     "domain": "blog.naver.com",
+     "title": "인천타투 잘하는 곳 찾는 방법/ 치유 이레즈미가 알려드립니다",
+     "type": "portal"
+    },
+    {
+     "url": "https://blog.naver.com/tattoostation/224238705023",
+     "domain": "blog.naver.com",
+     "title": "인천 부평 부천 주안 타투 모두 다 가봤지만 제일 평이 좋은 이유를 찾았어요",
+     "type": "portal"
+    },
+    {
+     "url": "https://blog.naver.com/hsk5387/224392248481",
+     "domain": "blog.naver.com",
+     "title": "부천타투 미니타투 레터링타투 잘하는곳 ZEROTATTOO",
+     "type": "portal"
+    }
+   ],
+   "status": "ok"
+  }
+ ],
+ "cells_4w": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20",
+  "cells": [
+   {
+    "entity_id": "05b4ab67-6bf2-4f75-b865-27008ee2faa1",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "1302c07e-82ed-4c96-a20d-989bc8ad13ec",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "1b5ef2fc-94d6-4262-85f9-77b0f0db731c",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e5bef83-14d1-40bf-a976-61eeb70dd640",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "2e58a5ab-3050-43db-b07e-0c4af4d4126d",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3438376e-e9f4-479e-8d6e-16e51362f60d",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3c6d20f4-e5f6-4ce7-8953-23847b001bba",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3d45fc14-35e5-47ca-9878-210827f491f6",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41f9ba04-8c41-48ca-babe-7d3fb0a43116",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44d43103-ae07-41ac-a0b4-80e36056ad04",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.5,
+    "cited": null
+   },
+   {
+    "entity_id": "50d692bf-91ff-435c-89c7-1c8d2b552bea",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "592351e9-8fb8-45b8-a03c-c936c5e85ed6",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "769d77c8-0301-4d86-93df-d7ff27875426",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ae8ed73-897f-4742-9811-6b6e2987e525",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dd9dd5f-3dc9-4c33-87d8-d472ff3da1ec",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88f06d9d-77f8-41c9-8450-fdc2871b8d4b",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 2.67,
+    "cited": null
+   },
+   {
+    "entity_id": "8d157ec5-8737-46b0-b22f-acbb5219417c",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "97f98d0c-48db-48df-a4d6-94523f8b0687",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "af0e6f01-bf8b-41ed-901c-e45229387bc4",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.25,
+    "cited": null
+   },
+   {
+    "entity_id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b9495e1e-a29e-4e49-bec9-480fc18bdedc",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4.5,
+    "cited": null
+   },
+   {
+    "entity_id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "da434160-3157-4b54-a353-2c07ce293f2f",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "df663802-3079-4b2c-bd68-746736eae11f",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "eccdde13-a093-4b15-bf0e-f90bb6dd0f46",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "05b4ab67-6bf2-4f75-b865-27008ee2faa1",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "1302c07e-82ed-4c96-a20d-989bc8ad13ec",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1b5ef2fc-94d6-4262-85f9-77b0f0db731c",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e5bef83-14d1-40bf-a976-61eeb70dd640",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2e58a5ab-3050-43db-b07e-0c4af4d4126d",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "3438376e-e9f4-479e-8d6e-16e51362f60d",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3c6d20f4-e5f6-4ce7-8953-23847b001bba",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3d45fc14-35e5-47ca-9878-210827f491f6",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41f9ba04-8c41-48ca-babe-7d3fb0a43116",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "44d43103-ae07-41ac-a0b4-80e36056ad04",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "50d692bf-91ff-435c-89c7-1c8d2b552bea",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "592351e9-8fb8-45b8-a03c-c936c5e85ed6",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "769d77c8-0301-4d86-93df-d7ff27875426",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ae8ed73-897f-4742-9811-6b6e2987e525",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dd9dd5f-3dc9-4c33-87d8-d472ff3da1ec",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88f06d9d-77f8-41c9-8450-fdc2871b8d4b",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d157ec5-8737-46b0-b22f-acbb5219417c",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "97f98d0c-48db-48df-a4d6-94523f8b0687",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "af0e6f01-bf8b-41ed-901c-e45229387bc4",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "b9495e1e-a29e-4e49-bec9-480fc18bdedc",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "da434160-3157-4b54-a353-2c07ce293f2f",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "df663802-3079-4b2c-bd68-746736eae11f",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "eccdde13-a093-4b15-bf0e-f90bb6dd0f46",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "05b4ab67-6bf2-4f75-b865-27008ee2faa1",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1302c07e-82ed-4c96-a20d-989bc8ad13ec",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1b5ef2fc-94d6-4262-85f9-77b0f0db731c",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e5bef83-14d1-40bf-a976-61eeb70dd640",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2e58a5ab-3050-43db-b07e-0c4af4d4126d",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3438376e-e9f4-479e-8d6e-16e51362f60d",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3c6d20f4-e5f6-4ce7-8953-23847b001bba",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3d45fc14-35e5-47ca-9878-210827f491f6",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41f9ba04-8c41-48ca-babe-7d3fb0a43116",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44d43103-ae07-41ac-a0b4-80e36056ad04",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "50d692bf-91ff-435c-89c7-1c8d2b552bea",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "592351e9-8fb8-45b8-a03c-c936c5e85ed6",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "769d77c8-0301-4d86-93df-d7ff27875426",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ae8ed73-897f-4742-9811-6b6e2987e525",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dd9dd5f-3dc9-4c33-87d8-d472ff3da1ec",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88f06d9d-77f8-41c9-8450-fdc2871b8d4b",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d157ec5-8737-46b0-b22f-acbb5219417c",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "97f98d0c-48db-48df-a4d6-94523f8b0687",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "af0e6f01-bf8b-41ed-901c-e45229387bc4",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.25,
+    "cited": null
+   },
+   {
+    "entity_id": "b9495e1e-a29e-4e49-bec9-480fc18bdedc",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.75,
+    "cited": null
+   },
+   {
+    "entity_id": "da434160-3157-4b54-a353-2c07ce293f2f",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "df663802-3079-4b2c-bd68-746736eae11f",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "eccdde13-a093-4b15-bf0e-f90bb6dd0f46",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "05b4ab67-6bf2-4f75-b865-27008ee2faa1",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "1302c07e-82ed-4c96-a20d-989bc8ad13ec",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1b5ef2fc-94d6-4262-85f9-77b0f0db731c",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e5bef83-14d1-40bf-a976-61eeb70dd640",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2e58a5ab-3050-43db-b07e-0c4af4d4126d",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3438376e-e9f4-479e-8d6e-16e51362f60d",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3c6d20f4-e5f6-4ce7-8953-23847b001bba",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3d45fc14-35e5-47ca-9878-210827f491f6",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41f9ba04-8c41-48ca-babe-7d3fb0a43116",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44d43103-ae07-41ac-a0b4-80e36056ad04",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "50d692bf-91ff-435c-89c7-1c8d2b552bea",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "592351e9-8fb8-45b8-a03c-c936c5e85ed6",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "769d77c8-0301-4d86-93df-d7ff27875426",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ae8ed73-897f-4742-9811-6b6e2987e525",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dd9dd5f-3dc9-4c33-87d8-d472ff3da1ec",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88f06d9d-77f8-41c9-8450-fdc2871b8d4b",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d157ec5-8737-46b0-b22f-acbb5219417c",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "97f98d0c-48db-48df-a4d6-94523f8b0687",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "af0e6f01-bf8b-41ed-901c-e45229387bc4",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b9495e1e-a29e-4e49-bec9-480fc18bdedc",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "da434160-3157-4b54-a353-2c07ce293f2f",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "df663802-3079-4b2c-bd68-746736eae11f",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "eccdde13-a093-4b15-bf0e-f90bb6dd0f46",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "05b4ab67-6bf2-4f75-b865-27008ee2faa1",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1302c07e-82ed-4c96-a20d-989bc8ad13ec",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1b5ef2fc-94d6-4262-85f9-77b0f0db731c",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "1e5bef83-14d1-40bf-a976-61eeb70dd640",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2e58a5ab-3050-43db-b07e-0c4af4d4126d",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3438376e-e9f4-479e-8d6e-16e51362f60d",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3c6d20f4-e5f6-4ce7-8953-23847b001bba",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3d45fc14-35e5-47ca-9878-210827f491f6",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41f9ba04-8c41-48ca-babe-7d3fb0a43116",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44d43103-ae07-41ac-a0b4-80e36056ad04",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "50d692bf-91ff-435c-89c7-1c8d2b552bea",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "592351e9-8fb8-45b8-a03c-c936c5e85ed6",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "769d77c8-0301-4d86-93df-d7ff27875426",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ae8ed73-897f-4742-9811-6b6e2987e525",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dd9dd5f-3dc9-4c33-87d8-d472ff3da1ec",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88f06d9d-77f8-41c9-8450-fdc2871b8d4b",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d157ec5-8737-46b0-b22f-acbb5219417c",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "97f98d0c-48db-48df-a4d6-94523f8b0687",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "af0e6f01-bf8b-41ed-901c-e45229387bc4",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b9495e1e-a29e-4e49-bec9-480fc18bdedc",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "da434160-3157-4b54-a353-2c07ce293f2f",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "df663802-3079-4b2c-bd68-746736eae11f",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "eccdde13-a093-4b15-bf0e-f90bb6dd0f46",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "05b4ab67-6bf2-4f75-b865-27008ee2faa1",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "1302c07e-82ed-4c96-a20d-989bc8ad13ec",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1b5ef2fc-94d6-4262-85f9-77b0f0db731c",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e5bef83-14d1-40bf-a976-61eeb70dd640",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2e58a5ab-3050-43db-b07e-0c4af4d4126d",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3438376e-e9f4-479e-8d6e-16e51362f60d",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "3c6d20f4-e5f6-4ce7-8953-23847b001bba",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3d45fc14-35e5-47ca-9878-210827f491f6",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41f9ba04-8c41-48ca-babe-7d3fb0a43116",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44d43103-ae07-41ac-a0b4-80e36056ad04",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "50d692bf-91ff-435c-89c7-1c8d2b552bea",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "592351e9-8fb8-45b8-a03c-c936c5e85ed6",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "769d77c8-0301-4d86-93df-d7ff27875426",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ae8ed73-897f-4742-9811-6b6e2987e525",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "7dd9dd5f-3dc9-4c33-87d8-d472ff3da1ec",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88f06d9d-77f8-41c9-8450-fdc2871b8d4b",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d157ec5-8737-46b0-b22f-acbb5219417c",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "97f98d0c-48db-48df-a4d6-94523f8b0687",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "af0e6f01-bf8b-41ed-901c-e45229387bc4",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b9495e1e-a29e-4e49-bec9-480fc18bdedc",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "da434160-3157-4b54-a353-2c07ce293f2f",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "df663802-3079-4b2c-bd68-746736eae11f",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "eccdde13-a093-4b15-bf0e-f90bb6dd0f46",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "05b4ab67-6bf2-4f75-b865-27008ee2faa1",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "1302c07e-82ed-4c96-a20d-989bc8ad13ec",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1b5ef2fc-94d6-4262-85f9-77b0f0db731c",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e5bef83-14d1-40bf-a976-61eeb70dd640",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2e58a5ab-3050-43db-b07e-0c4af4d4126d",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3438376e-e9f4-479e-8d6e-16e51362f60d",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3c6d20f4-e5f6-4ce7-8953-23847b001bba",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 3.67,
+    "cited": null
+   },
+   {
+    "entity_id": "3d45fc14-35e5-47ca-9878-210827f491f6",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 9,
+    "cited": null
+   },
+   {
+    "entity_id": "41f9ba04-8c41-48ca-babe-7d3fb0a43116",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44d43103-ae07-41ac-a0b4-80e36056ad04",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "50d692bf-91ff-435c-89c7-1c8d2b552bea",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "592351e9-8fb8-45b8-a03c-c936c5e85ed6",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "769d77c8-0301-4d86-93df-d7ff27875426",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ae8ed73-897f-4742-9811-6b6e2987e525",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 2.5,
+    "cited": null
+   },
+   {
+    "entity_id": "7dd9dd5f-3dc9-4c33-87d8-d472ff3da1ec",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.75,
+    "cited": null
+   },
+   {
+    "entity_id": "88f06d9d-77f8-41c9-8450-fdc2871b8d4b",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d157ec5-8737-46b0-b22f-acbb5219417c",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "97f98d0c-48db-48df-a4d6-94523f8b0687",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "af0e6f01-bf8b-41ed-901c-e45229387bc4",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b9495e1e-a29e-4e49-bec9-480fc18bdedc",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "da434160-3157-4b54-a353-2c07ce293f2f",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 8,
+    "cited": null
+   },
+   {
+    "entity_id": "df663802-3079-4b2c-bd68-746736eae11f",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "eccdde13-a093-4b15-bf0e-f90bb6dd0f46",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "05b4ab67-6bf2-4f75-b865-27008ee2faa1",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "1302c07e-82ed-4c96-a20d-989bc8ad13ec",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1b5ef2fc-94d6-4262-85f9-77b0f0db731c",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e5bef83-14d1-40bf-a976-61eeb70dd640",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2e58a5ab-3050-43db-b07e-0c4af4d4126d",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3438376e-e9f4-479e-8d6e-16e51362f60d",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3c6d20f4-e5f6-4ce7-8953-23847b001bba",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3d45fc14-35e5-47ca-9878-210827f491f6",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41f9ba04-8c41-48ca-babe-7d3fb0a43116",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44d43103-ae07-41ac-a0b4-80e36056ad04",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "50d692bf-91ff-435c-89c7-1c8d2b552bea",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "592351e9-8fb8-45b8-a03c-c936c5e85ed6",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "769d77c8-0301-4d86-93df-d7ff27875426",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "7ae8ed73-897f-4742-9811-6b6e2987e525",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dd9dd5f-3dc9-4c33-87d8-d472ff3da1ec",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88f06d9d-77f8-41c9-8450-fdc2871b8d4b",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d157ec5-8737-46b0-b22f-acbb5219417c",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "97f98d0c-48db-48df-a4d6-94523f8b0687",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "af0e6f01-bf8b-41ed-901c-e45229387bc4",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "b9495e1e-a29e-4e49-bec9-480fc18bdedc",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "da434160-3157-4b54-a353-2c07ce293f2f",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "df663802-3079-4b2c-bd68-746736eae11f",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "eccdde13-a093-4b15-bf0e-f90bb6dd0f46",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   }
+  ]
+ },
+ "entities": [
+  {
+   "id": "05b4ab67-6bf2-4f75-b865-27008ee2faa1",
+   "slug": "샤류-이레즈미-sharyu-irezumi-gg-bucheon",
+   "name": "샤류 이레즈미 (@sharyu_irezumi)"
+  },
+  {
+   "id": "087b0c42-8a18-479e-8014-2fa1f33bbe1c",
+   "slug": "부천타투너바나-gg-bucheon",
+   "name": "부천타투너바나"
+  },
+  {
+   "id": "3c6d20f4-e5f6-4ce7-8953-23847b001bba",
+   "slug": "망고타투-gg-bucheon",
+   "name": "망고타투"
+  },
+  {
+   "id": "41f9ba04-8c41-48ca-babe-7d3fb0a43116",
+   "slug": "하백타투-gg-bucheon",
+   "name": "하백타투"
+  },
+  {
+   "id": "4c23e936-de79-43f8-ac11-5caea1c90aa5",
+   "slug": "부천-시타투-sea-tattoo-gg-bucheon",
+   "name": "부천 시타투 (Sea Tattoo)"
+  },
+  {
+   "id": "50d692bf-91ff-435c-89c7-1c8d2b552bea",
+   "slug": "비나타투-부천타투-신중동-gg-bucheon",
+   "name": "비나타투 (부천타투 신중동)"
+  },
+  {
+   "id": "7ae8ed73-897f-4742-9811-6b6e2987e525",
+   "slug": "부천몽키타투잉크-gg-bucheon",
+   "name": "부천몽키타투잉크"
+  },
+  {
+   "id": "7dd9dd5f-3dc9-4c33-87d8-d472ff3da1ec",
+   "slug": "초월-스튜디오-부천-타투샵-gg-bucheon",
+   "name": "초월 스튜디오 (부천 타투샵)"
+  },
+  {
+   "id": "b03b0852-9b0d-4159-9436-50b8b2528531",
+   "slug": "훤타투-이훤-gg-bucheon",
+   "name": "훤타투 (이훤)"
+  },
+  {
+   "id": "b1875176-dc61-4903-8f88-38e8566e64ed",
+   "slug": "kiel-tattoo-gg-bucheon",
+   "name": "KIEL TATTOO"
+  },
+  {
+   "id": "b9495e1e-a29e-4e49-bec9-480fc18bdedc",
+   "slug": "맨제이-타투-gg-bucheon",
+   "name": "맨제이 타투"
+  },
+  {
+   "id": "d7ea53bc-012a-45dd-a871-9936bb52dd8f",
+   "slug": "제로타투스튜디오-gg-bucheon",
+   "name": "제로타투스튜디오"
+  },
+  {
+   "id": "df663802-3079-4b2c-bd68-746736eae11f",
+   "slug": "부천타투-룸-gg-bucheon",
+   "name": "부천타투 룸"
+  },
+  {
+   "id": "eccdde13-a093-4b15-bf0e-f90bb6dd0f46",
+   "slug": "부천타투-인천타투-몽키타투-monkey-tattoo-studio-gg-bucheon",
+   "name": "부천타투 인천타투 몽키타투 (Monkey Tattoo Studio)"
+  },
+  {
+   "id": "1302c07e-82ed-4c96-a20d-989bc8ad13ec",
+   "slug": "야라타투-gg-bucheon",
+   "name": "야라타투"
+  },
+  {
+   "id": "1b5ef2fc-94d6-4262-85f9-77b0f0db731c",
+   "slug": "소소타투-피어싱-gg-bucheon",
+   "name": "소소타투&피어싱"
+  },
+  {
+   "id": "1e5bef83-14d1-40bf-a976-61eeb70dd640",
+   "slug": "이훤-gg-bucheon",
+   "name": "이훤"
+  },
+  {
+   "id": "2e58a5ab-3050-43db-b07e-0c4af4d4126d",
+   "slug": "호수-gg-bucheon",
+   "name": "호수"
+  },
+  {
+   "id": "3438376e-e9f4-479e-8d6e-16e51362f60d",
+   "slug": "초월타투-gg-bucheon",
+   "name": "초월타투"
+  },
+  {
+   "id": "3d45fc14-35e5-47ca-9878-210827f491f6",
+   "slug": "레이즈타투-gg-bucheon",
+   "name": "레이즈타투"
+  },
+  {
+   "id": "44d43103-ae07-41ac-a0b4-80e36056ad04",
+   "slug": "이노타투-부천-gg-bucheon",
+   "name": "이노타투 (부천)"
+  },
+  {
+   "id": "592351e9-8fb8-45b8-a03c-c936c5e85ed6",
+   "slug": "브레인뉴타투-gg-bucheon",
+   "name": "브레인뉴타투"
+  },
+  {
+   "id": "769d77c8-0301-4d86-93df-d7ff27875426",
+   "slug": "인천tm타투-gg-bucheon",
+   "name": "인천TM타투"
+  },
+  {
+   "id": "88f06d9d-77f8-41c9-8450-fdc2871b8d4b",
+   "slug": "비나타투-gg-bucheon",
+   "name": "비나타투"
+  },
+  {
+   "id": "8d157ec5-8737-46b0-b22f-acbb5219417c",
+   "slug": "하이라이트-타투-디자인-스튜디오-gg-bucheon",
+   "name": "하이라이트 타투 디자인 스튜디오"
+  },
+  {
+   "id": "97f98d0c-48db-48df-a4d6-94523f8b0687",
+   "slug": "abii-tattoo-gg-bucheon",
+   "name": "Abii tattoo"
+  },
+  {
+   "id": "af0e6f01-bf8b-41ed-901c-e45229387bc4",
+   "slug": "부천인천강서금천니케타투-gg-bucheon",
+   "name": "부천인천강서금천니케타투"
+  },
+  {
+   "id": "da434160-3157-4b54-a353-2c07ce293f2f",
+   "slug": "디아이타투-gg-bucheon",
+   "name": "디아이타투"
+  }
+ ]
+}

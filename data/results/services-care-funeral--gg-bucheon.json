@@ -1,0 +1,1840 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "regional",
+  "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-25T01:52:27.642Z"
+ },
+ "question": {
+  "id": "502923b7-ff9e-4720-8703-a02d0d950a2e",
+  "slug": "services-care-funeral--gg-bucheon",
+  "text": "부천 장례식장 추천해 줘",
+  "status": "active",
+  "replaced_by": null,
+  "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+  "intent": "best",
+  "topic": null,
+  "categories": [
+   "services-care-funeral"
+  ]
+ },
+ "week_start": "2026-12-20",
+ "methodology_version": "7.2",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic",
+   "weight": 0.13,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google",
+   "weight": 0.12,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI",
+   "weight": 0.18,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "provider": "Google",
+   "weight": 0.13,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "provider": "Naver",
+   "weight": 0.11,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "provider": "Naver",
+   "weight": 0.33,
+   "web_search": true,
+   "collection": "api"
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "measured_at": "2026-12-19T19:29:44.942+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서 찾을 수 있는 장례식장을 정리했습니다. 요금과 빈소 수는 자료마다 차이가 있으니 방문 전에 직접 전화로 확인하시는 게 좋습니다.\n\n**1. 부천장례식장 (춘의동, 전문 장례식장)**\n주차 공간이 넓은 편입니다. 한 자료에서는 주차 300대와 빈소 12실을 보유한 사설 시설로 소개합니다 경기도 부천시 원미구 원미로 213 (춘의동)에 위치한 대형 주차장 (300대), 빈소 12실, 사설 장례식장입니다. 다른 자료에서는 빈소 평균비용을 1,133,333원으로 제시합니다. 많은 조문객이 예상되거나 주차가 중요하다면 고려할 만합니다.\n\n**2. 부천시민장례식장 (심곡동, 전문 장례식장)**\n이름에 '시민'이 붙어 공공 시설처럼 느껴지지만, 실제로는 민간 시설입니다. 자료에 따르면 빈소 5실, 안치 8구, 예상 장례비용 644만~1,011만원입니다. 위치는 경기도 부천시 원미구 장말로372번길 15 (심곡동)이고, 연락처는 032-666-4440입니다.\n\n**3. 순천향부천병원장례식장 (중동, 병원 부설)**\n빈소 규모와 주차 공간이 큰 편입니다. 한 자료에서는 빈소 5곳(42~110평), 주차 742대로 소개합니다. 비용은 조문객 규모에 따라 차이가 큰데, 장례식장 비용 조문객이 없으면(무빈소) 87만원, 조문객이 있으면 448만원~918만원으로 안내됩니다. 위치는 경기도 부천시 원미구 조마루로 170 (중동, 순천향대학교부천병원)입니다.\n\n**4. 부천성모병원장례식장 (소사동, 병원 부설)**\n가톨릭대학교 부천성모병원 안에 있습니다. 예상 비용: 1,013,200원~8,867,200원으로 안내되며, 주소는 경기도 부천시 원미구 소사로 327 (소사동, 가톨릭대학교부천성모병원)입니다.\n\n**5. 뉴대성병원장례식장 (심곡동, 병원 부설)**\n경기도 부천시 원미구 부흥로 377뉴대성병원장례식장 (심곡동, DS병원)에 있으며, 전화번호는 032-666-1002입니다. 주차는 150대, 빈소는 5개로 소개됩니다.\n\n**6. 세종병원장례식장 (소사본동, 병원 부설)**\n경기도 부천시 소사구 호현로489번길 28 (소사본동, 세종병원) 소재이며, 전화번호는 032-346-1164입니다. 빈소 4개, 주차 200대 규모입니다.\n\n**7. 다니엘병원장례식장 (약대동)**\n경기도 부천시 원미구 중동로 361 (약대동)에 있습니다. 한 자료에서는 빈소 평균비용을 810,000원으로 제시하지만, 다른 자료에서는 주차 공간이 없다고 나와 있어 방문 전에 확인이 필요합니다.\n\n**그 외 참고할 곳**\n- 휴앤유병원장례식장(송내동)은 경기도 부천시 소사구 심곡로10번길 63 (송내동)에 있으며, 빈소 5개에 주차 100대 규모입니다.\n- 베스티안부천병원장례식장(송내동)도 목록에 올라 있습니다.\n\n**선택할 때 참고할 점**\n- 부천시가 직접 운영하는 공공 장례식장은 없습니다. 다만 시설관리공단이 운영하는 부천시립 장안추모공원(화장시설 및 봉안당)은 화장과 봉안을 위해 이용할 수 있습니다.\n- 병원 부설 장례식장은 병원과 가까워 이동이 편하고, 전문 장례식장은 가족장이나 무빈소장 등 형식에 맞춘 상품이 다양한 편입니다.\n- 가격은 빈소 크기, 조문객 수, 식사 규모에 따라 크게 달라지므로 여러 곳의 견적을 비교해 보세요.\n\n원하시는 조건(예상 조문객 수, 예산, 주차 필요 여부, 종교 등)을 알려주시면 더 맞는 곳을 좁혀 드리겠습니다.",
+   "entities": [
+    {
+     "id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+     "slug": "부천장례식장-gg-bucheon",
+     "name": "부천장례식장",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+     "slug": "부천시민장례식장-gg-bucheon",
+     "name": "부천시민장례식장",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+     "slug": "순천향부천병원장례식장-gg-bucheon",
+     "name": "순천향부천병원장례식장",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+     "slug": "부천성모병원장례식장-gg-bucheon",
+     "name": "부천성모병원장례식장",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+     "slug": "뉴대성병원장례식장-gg-bucheon",
+     "name": "뉴대성병원장례식장",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+     "slug": "부천세종병원-장례식장-gg-bucheon",
+     "name": "부천세종병원 장례식장",
+     "rank": 6,
+     "role": "answer"
+    },
+    {
+     "id": "cfba5dad-0368-4e8b-89c5-a6b11ff52c13",
+     "slug": "다니엘병원장례식장-gg-bucheon",
+     "name": "다니엘병원장례식장",
+     "rank": 7,
+     "role": "answer"
+    },
+    {
+     "id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+     "slug": "휴앤유병원장례식장-gg-bucheon",
+     "name": "휴앤유병원장례식장",
+     "rank": 8,
+     "role": "answer"
+    },
+    {
+     "id": "a4b4028d-6256-4ed1-9e1e-fe701b72680c",
+     "slug": "베스티안부천병원장례식장-gg-bucheon",
+     "name": "베스티안부천병원장례식장",
+     "rank": 9,
+     "role": "answer"
+    },
+    {
+     "id": "f330aa94-ac7e-4b90-a81f-a8fbe23d3d01",
+     "slug": "부천시립-장안추모공원-gg-bucheon",
+     "name": "부천시립 장안추모공원",
+     "rank": 10,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://samgolife.co.kr/funeral/1360",
+     "domain": "samgolife.co.kr",
+     "title": "부천장례식장 - 경기 소재 장례식장",
+     "type": "other"
+    },
+    {
+     "url": "https://www.goifuneral.co.kr/parlors/region/%EA%B2%BD%EA%B8%B0-%EB%B6%80%EC%B2%9C%EC%8B%9C/",
+     "domain": "goifuneral.co.kr",
+     "title": "부천시 장례식장 9곳",
+     "type": "other"
+    },
+    {
+     "url": "https://samgolife.co.kr/funeral/729",
+     "domain": "samgolife.co.kr",
+     "title": "부천시민장례식장 정보·장례비용·빈소 안내(부...",
+     "type": "other"
+    },
+    {
+     "url": "https://www.goifuneral.co.kr/parlor/152/",
+     "domain": "goifuneral.co.kr",
+     "title": "순천향부천병원장례식장 (부천순천향대장례식장...",
+     "type": "other"
+    },
+    {
+     "url": "https://www.goifuneral.co.kr/parlor/44/",
+     "domain": "goifuneral.co.kr",
+     "title": "부천성모병원장례식장(부천시) 정보, 위치, 비용, ...",
+     "type": "other"
+    },
+    {
+     "url": "https://shoppinglink.kr/%EC%9E%A5%EB%A1%80%ED%98%84%ED%99%A9/%EA%B2%BD%EA%B8%B0%EB%8F%84/%EB%B6%80%EC%B2%9C%EC%8B%9C/index.html",
+     "domain": "shoppinglink.kr",
+     "title": "부천시 장례식장 안내",
+     "type": "other"
+    },
+    {
+     "url": "https://blog.snlife.co.kr/blog/%EC%9E%A5%EB%A1%80%EC%8B%9D%EC%9E%A5%20%EB%B9%84%EC%9A%A9%20%EC%9D%8C%EC%8B%9D%20%EC%A3%BC%EC%B0%A8%EC%9E%A5/%EB%B6%80%EC%B2%9C-%EC%9E%A5%EB%A1%80%EC%8B%9D%EC%9E%A5-%EB%B9%84%EC%9A%A9-%EC%B6%94%EC%B2%9C-%EA%B0%80%EA%B2%A9,-%EA%B0%80%EC%A1%B1%EC%9E%A5%EB%B6%80%ED%84%B0-%EB%AC%B4%EB%B9%88%EC%86%8C%EC%9E%A5%EA%B9%8C%EC%A7%80-%EC%99%84%EB%B2%BD-%EB%B6%84%EC%84%9D",
+     "domain": "blog.snlife.co.kr",
+     "title": "부천 장례식장 비용 추천 가격, 가족장부터 ...",
+     "type": "other"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "measured_at": "2026-12-19T19:29:04.08+00:00",
+   "week_start": "2026-12-20",
+   "route": "openrouter",
+   "search_location": null,
+   "response_text": "부천 지역에서 이용하기 좋은 대표적인 장례식장들을 추천해 드립니다. 부천 내 장례식장은 크게 **대학병원 장례식장**과 **전문 사설 장례식장**으로 나뉘며, 유가족의 예산, 조문객 규모, 접근성 등을 고려해 선택하시는 것이 좋습니다.\n\n---\n\n### 1. 대학병원 장례식장 (시설이 우수하고 신뢰도가 높은 곳)\n\n* **가톨릭대학교 부천성모병원장례식장**\n  * **특징:** 대학병원에서 운영하여 시설이 깔끔하고 체계적이며, 전문 의료진 및 장례 시스템이 잘 갖추어져 있습니다. 규모도 비교적 큰 편입니다.\n  * **위치:** 경기 부천시 원미구 소사로 327 (소사동)\n* **순천향대학교 부천병원장례식장**\n  * **특징:** 부천 중동 지역의 대표적인 대학병원 장례식장으로, **주차 공간이 넓은 편(약 740여 대 수용)**이라 자차를 이용하시는 조문객들이 방문하기에 비교적 편리합니다.\n  * **위치:** 경기 부천시 원미구 조마루로 170 (중동)\n\n### 2. 전문 사설 장례식장 (접근성과 합리적인 비용을 중시하는 곳)\n\n* **부천장례식장 (구 춘의동 지역)**\n  * **특징:** 시설이 리모델링 등을 거쳐 깔끔하고 최신식으로 관리되고 있으며, 전문 장례지도사들이 상주해 친절하고 합리적인 절차를 안내해 줍니다. \n  * **위치:** 경기 부천시 원미구 원미로 213 (춘의동)\n* **부천시민장례식장 (구. 복사골 / 구. 세일 장례식장)**\n  * **특징:** 부천역 인근에 위치하여 대중교통 이용 및 접근성이 매우 좋습니다. 전반적인 장례 비용이나 가족장 진행 시 합리적인 견적으로 이용할 수 있어 많은 분들이 찾는 곳 중 하나입니다.\n  * **위치:** 부천시 원미구 일대 (부천역 북부 인근)\n\n---\n\n### 💡 장례식장 선택 시 팁\n1. **위치 및 주차:** 조문객들이 찾아오기 편한 위치인지, 주차 공간이 넉넉한지 확인하는 것이 좋습니다 (방문객이 많을 경우 주차 편의성이 중요합니다).\n2. **빈소 현황 확인:** 임종 직후에는 각 장례식장의 빈소(특실, 일반실 등) 잔여 상황이 수시로 변하므로, 원하시는 곳에 전화로 안치 가능 여부와 빈소 유무를 먼저 파악하시는 것이 안전합니다.\n3. **상조 서비스 연계:** 상조를 미리 가입하셨거나 이용할 계획이시라면, 해당 상조회사와 제휴가 되어 있는 장례식장인지 확인해보는 것도 비용을 절감하는 방법입니다.",
+   "entities": [
+    {
+     "id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+     "slug": "부천성모병원장례식장-gg-bucheon",
+     "name": "부천성모병원장례식장",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+     "slug": "순천향부천병원장례식장-gg-bucheon",
+     "name": "순천향부천병원장례식장",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+     "slug": "부천장례식장-gg-bucheon",
+     "name": "부천장례식장",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+     "slug": "부천시민장례식장-gg-bucheon",
+     "name": "부천시민장례식장",
+     "rank": 4,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.goifuneral.co.kr/parlors/region/%EA%B2%BD%EA%B8%B0-%EB%B6%80%EC%B2%9C%EC%8B%9C/",
+     "domain": "goifuneral.co.kr",
+     "title": "goifuneral.co.kr",
+     "type": "other"
+    },
+    {
+     "url": "https://xn--9n2b17ct9ctteg1b13mca.com/area/bucheon",
+     "domain": "xn--9n2b17ct9ctteg1b13mca.com",
+     "title": "xn--9n2b17ct9ctteg1b13mca.com",
+     "type": "other"
+    },
+    {
+     "url": "https://samgolife.co.kr/magazine/blog/f-guide/%EB%B6%80%EC%B2%9C%EC%8B%9C%EB%AF%BC%EC%9E%A5%EB%A1%80%EC%8B%9D%EC%9E%A5-%EC%8B%A4%EB%AC%B4%EC%A0%95%EB%B3%B4-%EC%A0%95%EB%A6%AC",
+     "domain": "samgolife.co.kr",
+     "title": "samgolife.co.kr",
+     "type": "other"
+    },
+    {
+     "url": "https://www.goifuneral.co.kr/parlors/region/service/%EA%B2%BD%EA%B8%B0-%EB%B6%80%EC%B2%9C%EC%8B%9C/%EA%B0%80%EC%A1%B1%EC%9E%A5/",
+     "domain": "goifuneral.co.kr",
+     "title": "goifuneral.co.kr",
+     "type": "other"
+    },
+    {
+     "url": "http://www.xn--9n2b19gz7e3tfca637e.com/",
+     "domain": "xn--9n2b19gz7e3tfca637e.com",
+     "title": "xn--9n2b19gz7e3tfca637e.com",
+     "type": "other"
+    },
+    {
+     "url": "https://xn--4y2bk2ktmez3a63d.com/halls/%EA%B2%BD%EA%B8%B0%EB%8F%84/%EB%B6%80%EC%B2%9C%EC%8B%9C/",
+     "domain": "xn--4y2bk2ktmez3a63d.com",
+     "title": "xn--4y2bk2ktmez3a63d.com",
+     "type": "other"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "measured_at": "2026-12-19T19:29:11.386+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서라면 **순천향대학교 부천병원 장례식장**을 먼저 알아보시는 걸 추천해요. 부천 중심부에 있고 대중교통 접근성이 좋으며, 규모가 다른 빈소 5실이 있어 조문객 수에 맞춰 문의하기 편합니다. **032-327-4444 / 032-327-3060**입니다. ([schmc.ac.kr](https://www.schmc.ac.kr/bucheon/fnrl/fnrlInfo.do?key=978&utm_source=openai))\n\n다른 선택지는 이렇습니다.\n\n- **주차와 지상 시설을 우선하면 — 부천장례식장**  \n  원미로 213, **032-651-0444**. 공식 안내상 지상 1~3층에서 장례를 치르고 넓은 주차장을 갖췄습니다. ([xn--9n2b19gz7e3tfca637e.com](https://www.xn--9n2b19gz7e3tfca637e.com/default/co/co1.php?utm_source=openai))\n- **소사·괴안 쪽에서 찾으면 — 부천세종병원 장례식장**  \n  호현로489번길 28. 병원은 소사역 인근에 있습니다. 장례식장 연락처는 **032-340-1444**로 안내되지만, 빈소 상황은 전화로 확인해 주세요. ([bucheon.sejongh.co.kr](https://bucheon.sejongh.co.kr/guide/contact?Depth=2&cate1=177&cate2=260&html_mode=text&utm_source=openai))\n- **원미구 소사동 쪽이면 — 부천성모병원 장례식장**  \n  소사로 327, **032-340-7300**. ([cmcbucheon.or.kr](https://www.cmcbucheon.or.kr/hospitalguide.phone_num.sp?utm_source=openai))\n\n장례식장을 정하기 전에는 **빈소 가능 여부, 빈소 사용료, 음식·접객 비용, 주차 조건**을 함께 확인하는 게 좋아요. 원하시면 부천 어느 동네인지와 주차·가격·교통 중 무엇을 우선하는지 알려주시면 후보를 더 좁혀드릴게요.",
+   "entities": [
+    {
+     "id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+     "slug": "순천향부천병원장례식장-gg-bucheon",
+     "name": "순천향부천병원장례식장",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+     "slug": "부천장례식장-gg-bucheon",
+     "name": "부천장례식장",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+     "slug": "부천세종병원-장례식장-gg-bucheon",
+     "name": "부천세종병원 장례식장",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+     "slug": "부천성모병원장례식장-gg-bucheon",
+     "name": "부천성모병원장례식장",
+     "rank": 4,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.schmc.ac.kr/bucheon/fnrl/fnrlInfo.do?key=978",
+     "domain": "schmc.ac.kr",
+     "title": "장례식장 안내>이용안내>순천향대학교 부속 부천병원",
+     "type": "public"
+    },
+    {
+     "url": "https://www.xn--9n2b19gz7e3tfca637e.com/default/co/co1.php",
+     "domain": "xn--9n2b19gz7e3tfca637e.com",
+     "title": "부천 장례식장",
+     "type": "other"
+    },
+    {
+     "url": "https://bucheon.sejongh.co.kr/guide/contact?Depth=2&cate1=177&cate2=260&html_mode=text",
+     "domain": "bucheon.sejongh.co.kr",
+     "title": "찾아오시는 길 | 부천세종병원",
+     "type": "other"
+    },
+    {
+     "url": "https://www.cmcbucheon.or.kr/hospitalguide.phone_num.sp",
+     "domain": "cmcbucheon.or.kr",
+     "title": "가톨릭대학교 부천성모병원",
+     "type": "public"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "measured_at": "2026-12-19T19:29:48.56+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서는 조문객 규모·주차 여건·빈소 예산에 따라 대학병원 부설 장례식장이나 전문·병원 장례식장을 고르는 것이 일반적입니다.\n\n## 상황별 추천 장례식장\n\n## 1. 시설·주차·신뢰도 중심(대학병원 부설)\n\n- 순천향대학교부천병원 장례식장: 경기도 부천시 원미구 조마루로 170 (중동)\n\n  - 학교법인 직영 운영으로 투명성을 강조하는 편이며, 주차 여건(약 742대 규모 안내)이 비교적 넉넉한 축에 속합니다. (문의: 032-327-3060)\n\n- 부천성모장례식장: 경기도 부천시 소사로 327 (소사동, 가톨릭대 부천성모병원)\n\n  - 빈소 선택폭이 넓고 실내 청결도가 언급되지만, 시간대별 주차 혼잡은 감안해야 합니다. (문의: 032-340-7300)\n\n## 2. 소규모·빈소 예산 절감 중심\n\n- 부천시민장례식장(구.세일장례식장): 경기도 부천시 원미구 심곡동 355-6\n\n  - 평균 빈소료가 대학병원 대비 부담이 덜한 편으로 꼽히며, 가족장·소규모 조문 위주일 때 검토할 만합니다 . (문의: 032-666-4440)\n\n- 세종병원장례식장: 경기도 부천시 소사구 호현로489번길 28\n\n  - 빈소 수가 많지 않은 만큼 비교적 차분한 규모로 진행할 때 후보가 됩니다. (문의: 032-346-1164)\n\n## 3. 대형 빈소·다수 호실 확보 중심\n\n- 부천장례식장: 경기도 부천시 원미구 춘의동 원미로 213\n\n  - 전문 장례식장으로 빈소 수가 많은 편이나, 실제 이용 후기에서는 음식비·부대비용에 따라 총액이 커질 수 있다는 지적이 있어 사전 견적 확인이 중요합니다. (문의: 032-651-0444)\n\n구분 | 장례식장 | 특징 | 확인 포인트\n\n대학병원 | 순천향대 부천병원 장례식장 | 직영 운영, 주차 여유 | 빈소 잔여 여부, 관내 운구 조건\n\n대학병원 | 부천성모장례식장 | 병설 편의·규모 | 피크 시간대 주차·동선\n\n전문·병원 | 부천시민장례식장 | 상대적 비용 부담 완화 | 소형 빈소 크기·대기 공간\n\n전문·사설 | 부천장례식장 | 다수 빈소 운영 | 접객 음식 단가·제단 옵션\n\n## 선택 전 체크리스트\n\n- 빈소 가용성: 실제 장례에서는 추천 순위보다 당시 빈 빈소와 발인·화장장(함백산추모공원 등) 일정이 우선입니다.\n\n- 총액 기준 비교: 빈소 사용료 외에 식대(1인 단가·여분)와 꽃·용품 항목 이 전체 비용을 좌우하므로 항목별 견적서를 받아 비교해 보세요.\n\n- 부천 지역 비용 구조와 선택 기준은 고이장례연구소 부천 장례식장 비용 안내 _Ktsma4qZMIajptQP79Gw8Aw_33 에서, 빈소 현황과 요금 안내는 부천성모장례식장 공식 페이지 _Ktsma4qZMIajptQP79Gw8Aw_34 에서 추가로 확인할 수 있습니다.\n\n예상 조문객 규모나 3일장 여부를 알려주시면, 그에 맞는:\n\n- 적정 빈소 평수 범위\n\n- 우선 연락해 볼 후보 2~3곳\n\n- 식대·용품 중심으로 확인할 견적 항목\n\n을 더 좁혀서 정리해 드릴게요.",
+   "entities": [
+    {
+     "id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+     "slug": "순천향부천병원장례식장-gg-bucheon",
+     "name": "순천향부천병원장례식장",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+     "slug": "부천성모병원장례식장-gg-bucheon",
+     "name": "부천성모병원장례식장",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+     "slug": "부천시민장례식장-gg-bucheon",
+     "name": "부천시민장례식장",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "fb00b138-b3d6-49eb-9717-a109e4e4b0b2",
+     "slug": "세일장례식장-gg-bucheon",
+     "name": "세일장례식장",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+     "slug": "부천세종병원-장례식장-gg-bucheon",
+     "name": "부천세종병원 장례식장",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+     "slug": "부천장례식장-gg-bucheon",
+     "name": "부천장례식장",
+     "rank": 6,
+     "role": "answer"
+    },
+    {
+     "id": "de825563-6096-4e4a-b736-133671c24bc8",
+     "slug": "화성-함백산추모공원-gg-bucheon",
+     "name": "화성 함백산추모공원",
+     "rank": 7,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.goifuneral.co.kr/blog/bucheon-funeral-hall-cost/",
+     "domain": "goifuneral.co.kr",
+     "title": "부천 장례식장 비용과 선택 기준 — 고이장례연구소",
+     "type": "other"
+    },
+    {
+     "url": "https://www.goifuneral.co.kr/parlors/region/%EA%B2%BD%EA%B8%B0-%EB%B6%80%EC%B2%9C%EC%8B%9C/",
+     "domain": "goifuneral.co.kr",
+     "title": "부천시 장례식장 9곳 | 경기 장례식장 정보",
+     "type": "other"
+    },
+    {
+     "url": "https://www.schmc.ac.kr/bucheon/fnrl/fnrlInfo.do?key=978",
+     "domain": "schmc.ac.kr",
+     "title": "장례식장 안내>이용안내>순천향대학교 부속 부천병원",
+     "type": "public"
+    },
+    {
+     "url": "http://bfh.catholicfuneral.co.kr/",
+     "domain": "bfh.catholicfuneral.co.kr",
+     "title": "부천성모장례식장",
+     "type": "other"
+    },
+    {
+     "url": "https://www.ajd.co.kr/lifesangjo/parlors/gyeonggi-bucheon-si/suncheonhyangbucheon",
+     "domain": "ajd.co.kr",
+     "title": "순천향부천장례식장 (부천시) 장례식장 — 위치·비용·시설 정보 - 아정당",
+     "type": "other"
+    },
+    {
+     "url": "https://silvermap.co.kr/silvertube/api/list_seo.asp?region=%EA%B2%BD%EA%B8%B0&sigungu=%EB%B6%80%EC%B2%9C%EC%8B%9C&type=%EC%9E%A5%EB%A1%80%EC%8B%9D%EC%9E%A5",
+     "domain": "silvermap.co.kr",
+     "title": "부천시 장례식장 8곳 - SM실버맵",
+     "type": "other"
+    },
+    {
+     "url": "https://blog.naver.com/wlslarhdwn131121/223988038903",
+     "domain": "blog.naver.com",
+     "title": "부천시 장례식장 비용 · 추천 · 주차장 한눈에 볼수있는 정보안내",
+     "type": "portal"
+    },
+    {
+     "url": "https://xn--4y2bk2ktmez3a63d.com/halls/%EA%B2%BD%EA%B8%B0%EB%8F%84/%EB%B6%80%EC%B2%9C%EC%8B%9C/",
+     "domain": "xn--4y2bk2ktmez3a63d.com",
+     "title": "경기도 부천시 장례식장 8곳 — 빈소·안치·주차 정보 - 어울림상조",
+     "type": "other"
+    },
+    {
+     "url": "https://blog.naver.com/junho33/224312440573",
+     "domain": "blog.naver.com",
+     "title": "부천장례식장 장례비용 실제 공개 (조문 100명·80평형 / 후불제상조 동행)",
+     "type": "portal"
+    },
+    {
+     "url": "http://www.xn--9n2b19gz7e3tfca637e.com/",
+     "domain": "xn--9n2b19gz7e3tfca637e.com",
+     "title": "부천 장례식장",
+     "type": "other"
+    },
+    {
+     "url": "http://www.xn--9n2b19gz7e3tfca637e.com/default/comm/comm1.php",
+     "domain": "xn--9n2b19gz7e3tfca637e.com",
+     "title": "고인/상주검색",
+     "type": "other"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EB%B6%80%EC%B2%9C%EC%9E%A5%EB%A1%80%EC%8B%9D%EC%9E%A5_%EB%B9%84%EC%9A%A9_%EB%B9%84%EA%B5%90_%EB%B0%8F_%EC%83%81%EC%A1%B0%EC%97%85%EC%B2%B4_%EC%84%A0%ED%83%9D_%EB%B0%A9%EB%B2%95-89372",
+     "domain": "ajd.co.kr",
+     "title": "부천장례식장 비용 비교 및 상조업체 선택 방법",
+     "type": "other"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "measured_at": "2026-12-19T19:29:09.677+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서는 **부천장례식장**, **부천시민장례식장**, **순천향대학교 부속 부천병원 장례식장**을 살펴볼 만해요. 세 곳 모두 예약을 받지만, 확인된 자료에는 이용 비용이 없어 직접 비교하기 어렵습니다. [1, 2, 3]\n\n### 부천장례식장\n- [부천장례식장](https://map.naver.com/p/entry/place/13009306?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n춘의동에 있으며 **단체 이용과 장애인 편의시설**을 갖추고 있어요. [1]\n\n### 부천시민장례식장\n- [부천시민장례식장](https://map.naver.com/p/entry/place/13116460?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n심곡동에 있으며 **방문 접수와 출장 서비스**를 안내하고 있어요. [2]\n\n### 순천향대학교 부속 부천병원 장례식장\n- [순천향대학교 부속 부천병원 장례식장](https://map.naver.com/p/entry/place/18886080?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n중동에 있는 병원 부속 장례식장입니다. [3]\n\n### 휴앤유병원장례식장\n- [휴앤유병원장례식장](https://map.naver.com/p/entry/place/18930259?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n소사구 송내동에 있으며 **단체 이용과 발렛파킹**을 안내하고 있어요. [4]\n\n### 뉴대성병원병원장례식장 부천\n- [뉴대성병원병원장례식장 부천](https://map.naver.com/p/entry/place/12902214?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n심곡동에 있으며 **방문 접수와 출장 서비스**를 안내합니다. [5]\n\n### 장례식장 이용 시 확인 사항\n\n장례식장을 고를 때는 **빈소 크기와 이용료**, **장례지도사 상담 가능 여부**, **발인 일정**을 함께 확인해 보세요. 특히 빈소가 이미 사용 중이라면 원하는 날짜에 이용할 수 있는지 먼저 문의하는 편이 좋아요. [1, 2, 3, 5, 4]\n\n\n\n개인 장례를 위한 곳인가요, 아니면 가족이나 친척을 위한 곳인가요? 상황에 따라 적합한 시설과 분위기가 달라서 알려주시면 더 알맞은 곳으로 추천해 드릴게요.\n\n[1] [부천장례식장](https://m.place.naver.com/place/13009306/home?entry=pai)\n[2] [부천시민장례식장](https://m.place.naver.com/place/13116460/home?entry=pai)\n[3] [순천향대학교 부속 부천병원 장례식장](https://m.place.naver.com/place/18886080/home?entry=pai)\n[4] [휴앤유병원장례식장](https://m.place.naver.com/place/18930259/home?entry=pai)\n[5] [뉴대성병원병원장례식장 부천](https://m.place.naver.com/place/12902214/home?entry=pai)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+     "slug": "부천장례식장-gg-bucheon",
+     "name": "부천장례식장",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+     "slug": "부천시민장례식장-gg-bucheon",
+     "name": "부천시민장례식장",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+     "slug": "순천향부천병원장례식장-gg-bucheon",
+     "name": "순천향부천병원장례식장",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+     "slug": "휴앤유병원장례식장-gg-bucheon",
+     "name": "휴앤유병원장례식장",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+     "slug": "뉴대성병원장례식장-gg-bucheon",
+     "name": "뉴대성병원장례식장",
+     "rank": 5,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://map.naver.com/p/entry/place/13009306?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "부천장례식장",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/13116460?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "부천시민장례식장",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/18886080?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "순천향대학교 부속 부천병원 장례식장",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/18930259?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "휴앤유병원장례식장",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/12902214?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "뉴대성병원병원장례식장 부천",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/13009306/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "부천장례식장",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/13116460/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "부천시민장례식장",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/18886080/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "순천향대학교 부속 부천병원 장례식장",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/18930259/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "휴앤유병원장례식장",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/12902214/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "뉴대성병원병원장례식장 부천",
+     "type": "directory"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "measured_at": "2026-12-19T19:29:18.835+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천 지역의 장례식장은 병원 부설, 전문 장례식장, 공공/기타 시설 등으로 나뉘며, 각 시설마다 특징과 비용 구조에 차이가 있습니다.\n\n### 부천 지역 장례식장 유형 비교[6] [7]\n| 구분 | 시설 유형 | 특징 | 예상 비용 (3일 기준) |\n|---|---|---|---|\n| 1 | 대학병원/종합병원 부속 | 높은 신뢰도, 우수한 시설 | 150만원 \\~ 400만원 이상 |\n| 2 | 전문 장례식장 | 합리적 비용, 다양한 장례 상품 | 100만원 \\~ 300만원 |\n| 3 | 공공/기타 시설 | 저렴한 비용, 시설이 다소 노후될 수 있음 | 80만원 \\~ 200만원 |\n\n### 장례식장 선택 시 고려 사항\n*   조문객의 접근성과 주차 공간의 편리성을 확인하는 것이 중요합니다.[6]\n*   시설의 청결도와 유가족 휴게실, 샤워실 등의 편의 시설 상태를 꼼꼼히 살펴보아야 합니다.[6]\n*   장례 절차 전반을 이끌어갈 장례지도사의 전문성과 서비스 마인드도 중요한 선택 기준이 됩니다.[6]\n*   최근에는 조문객 부담을 줄이고 가족 중심으로 추모하는 무빈소 가족장과 같은 간소화된 장례 방식이 주목받고 있습니다.[6]\n\n### 주요 부천 장례식장 정보\n*   부천시민장례식장은 5개의 빈소를 보유하고 있으며, 빈소 사용료는 평수와 층수에 따라 다르게 책정됩니다.[3]\n*   뉴대성병원장례식장, 부천성모병원장례식장, 부천시민장례식장 등 여러 병원 부설 장례식장이 운영되고 있습니다.[2] [7]\n*   부천순천향병원장례식장은 5개의 빈소와 14개의 안치실을 갖추고 있으며, 3일장 기준 예상 장례비용은 533만원에서 1,075만원 사이입니다.[8]",
+   "entities": [
+    {
+     "id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+     "slug": "부천시민장례식장-gg-bucheon",
+     "name": "부천시민장례식장",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+     "slug": "뉴대성병원장례식장-gg-bucheon",
+     "name": "뉴대성병원장례식장",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+     "slug": "부천성모병원장례식장-gg-bucheon",
+     "name": "부천성모병원장례식장",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+     "slug": "순천향부천병원장례식장-gg-bucheon",
+     "name": "순천향부천병원장례식장",
+     "rank": 4,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://funeral.kimgoon.kr/hall/detail/bb118f4962",
+     "domain": "funeral.kimgoon.kr",
+     "title": "부천장례식장 - 경기 부천시 원미구 빈소 12실·안치 24구 | 배웅",
+     "type": "other"
+    },
+    {
+     "url": "https://enosh.or.kr/place/146",
+     "domain": "enosh.or.kr",
+     "title": "부천시민장례식장 빈소·위치·장례비용 안내 - 후불제상조 에노스장례",
+     "type": "public"
+    },
+    {
+     "url": "https://blog.snlife.co.kr/blog/%EC%9E%A5%EB%A1%80%EC%8B%9D%EC%9E%A5%20%EB%B9%84%EC%9A%A9%20%EC%9D%8C%EC%8B%9D%20%EC%A3%BC%EC%B0%A8%EC%9E%A5/%EB%B6%80%EC%B2%9C-%EC%9E%A5%EB%A1%80%EC%8B%9D%EC%9E%A5-%EB%B9%84%EC%9A%A9-%EC%B6%94%EC%B2%9C-%EA%B0%80%EA%B2%A9,-%EA%B0%80%EC%A1%B1%EC%9E%A5%EB%B6%80%ED%84%B0-%EB%AC%B4%EB%B9%88%EC%86%8C%EC%9E%A5%EA%B9%8C%EC%A7%80-%EC%99%84%EB%B2%BD-%EB%B6%84%EC%84%9D",
+     "domain": "blog.snlife.co.kr",
+     "title": "부천 장례식장 비용 추천 가격, 가족장부터 무빈소장까지 완벽 분석",
+     "type": "other"
+    },
+    {
+     "url": "https://funeral.kimgoon.kr/hall/%EA%B2%BD%EA%B8%B0%EB%8F%84/%EB%B6%80%EC%B2%9C%EC%8B%9C",
+     "domain": "funeral.kimgoon.kr",
+     "title": "경기 부천시 장례식장 8곳 — 빈소·안치실·주차 | 배웅",
+     "type": "other"
+    },
+    {
+     "url": "https://doeum.kr/funeral/IZmRglwvFm",
+     "domain": "doeum.kr",
+     "title": "부천순천향병원장례식장을 알아보고 계신가요?",
+     "type": "other"
+    }
+   ],
+   "status": "ok"
+  }
+ ],
+ "cells_4w": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20",
+  "cells": [
+   {
+    "entity_id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 7.5,
+    "cited": null
+   },
+   {
+    "entity_id": "0587a5b4-7e97-40c9-a867-cbd96661bd5b",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.25,
+    "cited": null
+   },
+   {
+    "entity_id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 2.75,
+    "cited": null
+   },
+   {
+    "entity_id": "3193e582-462f-480d-acd5-2450c18aab20",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 5.75,
+    "cited": null
+   },
+   {
+    "entity_id": "5da8eeee-1861-4227-9841-9bcc5bb29eea",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 2.5,
+    "cited": null
+   },
+   {
+    "entity_id": "a4b4028d-6256-4ed1-9e1e-fe701b72680c",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 9.5,
+    "cited": null
+   },
+   {
+    "entity_id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.25,
+    "cited": null
+   },
+   {
+    "entity_id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.5,
+    "cited": null
+   },
+   {
+    "entity_id": "ca5fe2db-1ea9-4056-a972-93d3fa07f904",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "cfba5dad-0368-4e8b-89c5-a6b11ff52c13",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 7.5,
+    "cited": null
+   },
+   {
+    "entity_id": "de825563-6096-4e4a-b736-133671c24bc8",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f330aa94-ac7e-4b90-a81f-a8fbe23d3d01",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 11.67,
+    "cited": null
+   },
+   {
+    "entity_id": "f88ead0e-d244-4cef-9c66-3cc6c33c0cd7",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb00b138-b3d6-49eb-9717-a109e4e4b0b2",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "0587a5b4-7e97-40c9-a867-cbd96661bd5b",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 8,
+    "cited": null
+   },
+   {
+    "entity_id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.25,
+    "cited": null
+   },
+   {
+    "entity_id": "3193e582-462f-480d-acd5-2450c18aab20",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "5da8eeee-1861-4227-9841-9bcc5bb29eea",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 3.33,
+    "cited": null
+   },
+   {
+    "entity_id": "a4b4028d-6256-4ed1-9e1e-fe701b72680c",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "ca5fe2db-1ea9-4056-a972-93d3fa07f904",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "cfba5dad-0368-4e8b-89c5-a6b11ff52c13",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "de825563-6096-4e4a-b736-133671c24bc8",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "f330aa94-ac7e-4b90-a81f-a8fbe23d3d01",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f88ead0e-d244-4cef-9c66-3cc6c33c0cd7",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb00b138-b3d6-49eb-9717-a109e4e4b0b2",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0587a5b4-7e97-40c9-a867-cbd96661bd5b",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "3193e582-462f-480d-acd5-2450c18aab20",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "5da8eeee-1861-4227-9841-9bcc5bb29eea",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 2.5,
+    "cited": null
+   },
+   {
+    "entity_id": "a4b4028d-6256-4ed1-9e1e-fe701b72680c",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ca5fe2db-1ea9-4056-a972-93d3fa07f904",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "cfba5dad-0368-4e8b-89c5-a6b11ff52c13",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "de825563-6096-4e4a-b736-133671c24bc8",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f330aa94-ac7e-4b90-a81f-a8fbe23d3d01",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f88ead0e-d244-4cef-9c66-3cc6c33c0cd7",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb00b138-b3d6-49eb-9717-a109e4e4b0b2",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0587a5b4-7e97-40c9-a867-cbd96661bd5b",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "3193e582-462f-480d-acd5-2450c18aab20",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5da8eeee-1861-4227-9841-9bcc5bb29eea",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "a4b4028d-6256-4ed1-9e1e-fe701b72680c",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ca5fe2db-1ea9-4056-a972-93d3fa07f904",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "cfba5dad-0368-4e8b-89c5-a6b11ff52c13",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "de825563-6096-4e4a-b736-133671c24bc8",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f330aa94-ac7e-4b90-a81f-a8fbe23d3d01",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f88ead0e-d244-4cef-9c66-3cc6c33c0cd7",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "fb00b138-b3d6-49eb-9717-a109e4e4b0b2",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0587a5b4-7e97-40c9-a867-cbd96661bd5b",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3193e582-462f-480d-acd5-2450c18aab20",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "5da8eeee-1861-4227-9841-9bcc5bb29eea",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "a4b4028d-6256-4ed1-9e1e-fe701b72680c",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "ca5fe2db-1ea9-4056-a972-93d3fa07f904",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "cfba5dad-0368-4e8b-89c5-a6b11ff52c13",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "de825563-6096-4e4a-b736-133671c24bc8",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f330aa94-ac7e-4b90-a81f-a8fbe23d3d01",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f88ead0e-d244-4cef-9c66-3cc6c33c0cd7",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb00b138-b3d6-49eb-9717-a109e4e4b0b2",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0587a5b4-7e97-40c9-a867-cbd96661bd5b",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.75,
+    "cited": null
+   },
+   {
+    "entity_id": "3193e582-462f-480d-acd5-2450c18aab20",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "5da8eeee-1861-4227-9841-9bcc5bb29eea",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4.75,
+    "cited": null
+   },
+   {
+    "entity_id": "a4b4028d-6256-4ed1-9e1e-fe701b72680c",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.25,
+    "cited": null
+   },
+   {
+    "entity_id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4.25,
+    "cited": null
+   },
+   {
+    "entity_id": "ca5fe2db-1ea9-4056-a972-93d3fa07f904",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "cfba5dad-0368-4e8b-89c5-a6b11ff52c13",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "de825563-6096-4e4a-b736-133671c24bc8",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "f330aa94-ac7e-4b90-a81f-a8fbe23d3d01",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f88ead0e-d244-4cef-9c66-3cc6c33c0cd7",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb00b138-b3d6-49eb-9717-a109e4e4b0b2",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 5.75,
+    "cited": null
+   },
+   {
+    "entity_id": "0587a5b4-7e97-40c9-a867-cbd96661bd5b",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 4.5,
+    "cited": null
+   },
+   {
+    "entity_id": "3193e582-462f-480d-acd5-2450c18aab20",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "5da8eeee-1861-4227-9841-9bcc5bb29eea",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "a4b4028d-6256-4ed1-9e1e-fe701b72680c",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "ca5fe2db-1ea9-4056-a972-93d3fa07f904",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "cfba5dad-0368-4e8b-89c5-a6b11ff52c13",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "de825563-6096-4e4a-b736-133671c24bc8",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f330aa94-ac7e-4b90-a81f-a8fbe23d3d01",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f88ead0e-d244-4cef-9c66-3cc6c33c0cd7",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb00b138-b3d6-49eb-9717-a109e4e4b0b2",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0587a5b4-7e97-40c9-a867-cbd96661bd5b",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 2.5,
+    "cited": null
+   },
+   {
+    "entity_id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 2.67,
+    "cited": null
+   },
+   {
+    "entity_id": "3193e582-462f-480d-acd5-2450c18aab20",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5da8eeee-1861-4227-9841-9bcc5bb29eea",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "a4b4028d-6256-4ed1-9e1e-fe701b72680c",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.5,
+    "cited": null
+   },
+   {
+    "entity_id": "ca5fe2db-1ea9-4056-a972-93d3fa07f904",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "cfba5dad-0368-4e8b-89c5-a6b11ff52c13",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "de825563-6096-4e4a-b736-133671c24bc8",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f330aa94-ac7e-4b90-a81f-a8fbe23d3d01",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f88ead0e-d244-4cef-9c66-3cc6c33c0cd7",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb00b138-b3d6-49eb-9717-a109e4e4b0b2",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   }
+  ]
+ },
+ "entities": [
+  {
+   "id": "02b619b6-8129-4ee0-a527-2aaada7b9056",
+   "slug": "휴앤유병원장례식장-gg-bucheon",
+   "name": "휴앤유병원장례식장"
+  },
+  {
+   "id": "076aa6e6-778a-48ac-a5f4-75dfd69a4cc7",
+   "slug": "뉴대성병원장례식장-gg-bucheon",
+   "name": "뉴대성병원장례식장"
+  },
+  {
+   "id": "1c78f3ae-91ba-449c-a71c-addf5fd37ffc",
+   "slug": "부천성모병원장례식장-gg-bucheon",
+   "name": "부천성모병원장례식장"
+  },
+  {
+   "id": "34420cb4-eb07-433a-90a1-aa549cbfe42a",
+   "slug": "부천세종병원-장례식장-gg-bucheon",
+   "name": "부천세종병원 장례식장"
+  },
+  {
+   "id": "5f626c45-d44c-4b20-84a8-850fbf13d9be",
+   "slug": "부천장례식장-gg-bucheon",
+   "name": "부천장례식장"
+  },
+  {
+   "id": "a4b4028d-6256-4ed1-9e1e-fe701b72680c",
+   "slug": "베스티안부천병원장례식장-gg-bucheon",
+   "name": "베스티안부천병원장례식장"
+  },
+  {
+   "id": "a7aefb3f-14a6-4ca1-b22e-dadeaa5b57f1",
+   "slug": "순천향부천병원장례식장-gg-bucheon",
+   "name": "순천향부천병원장례식장"
+  },
+  {
+   "id": "b79ca6c1-c410-417b-b9c7-86cbc54c7af3",
+   "slug": "부천시민장례식장-gg-bucheon",
+   "name": "부천시민장례식장"
+  },
+  {
+   "id": "cfba5dad-0368-4e8b-89c5-a6b11ff52c13",
+   "slug": "다니엘병원장례식장-gg-bucheon",
+   "name": "다니엘병원장례식장"
+  },
+  {
+   "id": "de825563-6096-4e4a-b736-133671c24bc8",
+   "slug": "화성-함백산추모공원-gg-bucheon",
+   "name": "화성 함백산추모공원"
+  },
+  {
+   "id": "f330aa94-ac7e-4b90-a81f-a8fbe23d3d01",
+   "slug": "부천시립-장안추모공원-gg-bucheon",
+   "name": "부천시립 장안추모공원"
+  },
+  {
+   "id": "fb00b138-b3d6-49eb-9717-a109e4e4b0b2",
+   "slug": "세일장례식장-gg-bucheon",
+   "name": "세일장례식장"
+  },
+  {
+   "id": "0587a5b4-7e97-40c9-a867-cbd96661bd5b",
+   "slug": "쉴낙원-인천장례식장-gg-bucheon",
+   "name": "쉴낙원 인천장례식장"
+  },
+  {
+   "id": "3193e582-462f-480d-acd5-2450c18aab20",
+   "slug": "인천화장장-gg-bucheon",
+   "name": "인천화장장"
+  },
+  {
+   "id": "5da8eeee-1861-4227-9841-9bcc5bb29eea",
+   "slug": "부천순천향병원장례식장-gg-bucheon",
+   "name": "부천순천향병원장례식장"
+  },
+  {
+   "id": "ca5fe2db-1ea9-4056-a972-93d3fa07f904",
+   "slug": "인천성모장례식장-gg-bucheon",
+   "name": "인천성모장례식장"
+  },
+  {
+   "id": "f88ead0e-d244-4cef-9c66-3cc6c33c0cd7",
+   "slug": "양천효요양병원-장례식장-gg-bucheon",
+   "name": "양천효요양병원 장례식장"
+  }
+ ]
+}

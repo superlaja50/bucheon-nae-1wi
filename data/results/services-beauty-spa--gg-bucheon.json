@@ -1,0 +1,6394 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "regional",
+  "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-25T01:52:27.642Z"
+ },
+ "question": {
+  "id": "752724ef-b417-4b88-a88b-ac1710b05e0d",
+  "slug": "services-beauty-spa--gg-bucheon",
+  "text": "부천 마사지 잘하는 곳 추천해 줘",
+  "status": "active",
+  "replaced_by": null,
+  "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+  "intent": "best",
+  "topic": null,
+  "categories": [
+   "services-beauty-spa"
+  ]
+ },
+ "week_start": "2026-12-20",
+ "methodology_version": "7.2",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic",
+   "weight": 0.13,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google",
+   "weight": 0.12,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI",
+   "weight": 0.18,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "provider": "Google",
+   "weight": 0.13,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "provider": "Naver",
+   "weight": 0.11,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "provider": "Naver",
+   "weight": 0.33,
+   "web_search": true,
+   "collection": "api"
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "measured_at": "2026-12-19T19:47:39.112+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서 평이 괜찮다고 소개된 곳을 몇 군데 정리했어요. 다만 아래 내용은 마사지 예약 플랫폼과 업체 소개 글에서 가져온 정보라 광고성 내용이 섞여 있을 수 있어요. 방문 전에 네이버 지도나 카카오맵 최신 리뷰도 함께 확인해 보시는 걸 추천해요.\n\n**스웨디시 계열**\n- **블랑테라피(상동)**: 상동역 3번 출구에서 도보 약 3분 거리라 대중교통으로 접근하기 편하고 약속 전후에 이동하기도 수월하다고 소개되어 있어요.\n- **스타벅스 스파(상동)**: 리뷰가 456건으로 많은 편이에요. 가격은 80,000 ~ 수준으로 표기되어 있어요.\n- **영스테라피(신중동)**: 신중동역 주변에서 늦은 시간까지 운영하는 마사지샵을 찾는 분들에게 유리한 업체로 소개되어 있어요.\n\n**타이·아로마 계열**\n- **토이앤아로마(신중동)**: 신중동역 근처이고 리뷰가 142건, 가격은 140,000 ~으로 표기되어 있어요. 스웨디시 순위에서도 상위에 올라 있어요.\n- **타이락(신중동)**: 리뷰가 146건이고 가격은 50,000원대부터 시작해요. 업체 소개에는 타이, 아로마, 로션 전문이라고 나와 있어요.\n- **파타야(중동)**: 가격은 40,000원대부터, 리뷰는 36건이에요. 타이·아로마·크림 등 전문 마사지를 내세우고 있어요.\n\n**발 관리**\n- **더풋샵 송내점·부천시청점**: 발 관리 위주라면 후보가 될 수 있어요. 다만 이 정보는 3년 가까이 된 글이라 현재 영업 여부를 꼭 확인해 주세요.\n\n**참고**\n- 평점이 높은 곳으로 **제이테라피(중동, 여성전용)**가 리뷰 46건에 10.0점으로 표시되어 있어요.\n\n어떤 종류의 마사지를 원하시는지(근육 풀기 위주, 스웨디시, 타이, 발 관리 등), 방문 시간대(심야 여부), 남성 또는 여성 전용 여부를 알려주시면 조건에 맞춰 더 좁혀 드릴게요.",
+   "entities": [
+    {
+     "id": "67ef2835-257f-48f6-917d-35d88dd41395",
+     "slug": "블랑테라피-왁싱-gg-bucheon",
+     "name": "블랑테라피 & 왁싱",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "3bb79393-0409-43a2-b7b9-8c7690a44d6a",
+     "slug": "스타벅스-스파-gg-bucheon",
+     "name": "스타벅스 스파",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+     "slug": "영스테라피-gg-bucheon",
+     "name": "영스테라피",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "2ec8731e-c9b7-4911-ac7a-04e15942ac93",
+     "slug": "토이앤아로마-gg-bucheon",
+     "name": "토이앤아로마",
+     "rank": 6,
+     "role": "answer"
+    },
+    {
+     "id": "25a292db-39d3-4e10-bf93-c26eabbd1148",
+     "slug": "타이락-gg-bucheon",
+     "name": "타이락",
+     "rank": 7,
+     "role": "answer"
+    },
+    {
+     "id": "7be4c1da-3df8-4aa9-a278-78f451875655",
+     "slug": "파타야-gg-bucheon",
+     "name": "파타야",
+     "rank": 8,
+     "role": "answer"
+    },
+    {
+     "id": "ba8daa90-092c-4831-b1d1-820f866b8fa0",
+     "slug": "더풋샵-송내점-gg-bucheon",
+     "name": "더풋샵 송내점",
+     "rank": 9,
+     "role": "answer"
+    },
+    {
+     "id": "64149198-b6d8-4dab-9316-6917ddbec324",
+     "slug": "더풋샵-부천시청점-gg-bucheon",
+     "name": "더풋샵 부천시청점",
+     "rank": 10,
+     "role": "answer"
+    },
+    {
+     "id": "9777568f-90ce-4330-9bd4-b32c1c699581",
+     "slug": "제이테라피-gg-bucheon",
+     "name": "제이테라피",
+     "rank": 11,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.amsilsomun.com/guide/2026%EB%85%849%EC%9B%94%EB%B6%80%EC%B2%9C%EC%8A%A4%EC%9B%A8%EB%94%94%EC%8B%9Ctop7",
+     "domain": "amsilsomun.com",
+     "title": "2026년 9월 부천 스웨디시 TOP7",
+     "type": "other"
+    },
+    {
+     "url": "https://vipgunma.com/today/gyeonggi/bucheon/around",
+     "domain": "vipgunma.com",
+     "title": "부천24시마사지, 24시간 운영하는 업체 인기 순위 ...",
+     "type": "directory"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "measured_at": "2026-12-19T19:47:23.221+00:00",
+   "week_start": "2026-12-20",
+   "route": "openrouter",
+   "search_location": null,
+   "response_text": "부천에서 마사지 잘하는 곳을 찾으실 때, **어떤 목적(통증·체형 교정 vs 피로 회복·힐링 스웨디시 vs 전통 타이/중국 마사지)**으로 방문하시느냐에 따라 추천하는 샵이 달라집니다. \n\n부천 지역에서 평이 좋고 많이 찾는 대표적인 마사지 샵들을 유형별로 정리해 드립니다.\n\n---\n\n### 1. 체형 교정 및 통증 전문 (건강·수기 위주)\n* **참손길지압마사지 힐링센터 (부천점)**\n  * **위치:** 부천역 인근 (부천대학로 맞은편)\n  * **특징:** 민간 자격이 아닌 **국가공인 안마사**분들이 전통 수기 안마를 전문으로 하는 곳입니다. 단순 오일 마사지가 아니라 뭉친 근육, 체형 통증, 피로 누적을 근본적으로 풀고 싶으신 분들에게 평이 아주 좋습니다. 족욕과 약돌 찜질 코스가 포함된 풀코스 관리가 인기입니다.\n\n### 2. 피로 회복 및 림프 힐링 (스웨디시·아로마 전문)\n* **드엘르테라피 (부천역/소사역 인근)**\n  * 부천역과 소사역 사이먼 거리에 위치하며, 깔끔한 시설과 섬세한 한국인 관리사들의 실력으로 평점이 높고 재방문율이 높은 곳 중 하나입니다.\n* **중동/상동 스웨디시 전문 샵들 (순수테라피, 말캉스웨디시, 구름스웨디시 등)**\n  * 신중동역, 부천시청역, 상동역 일대에는 고급스러운 분위기에서 부드러운 오일 테라피와 림프 관리를 받을 수 있는 샵들이 밀집해 있습니다. 감성적이거나 프라이빗한 힐링을 원할 때 주로 찾습니다.\n\n### 3. 가성비 좋은 전통 타이·중국 마사지\n* **엄지손 / 약손부천 (부천역 인근)**\n  * 부천역 도보권에 위치하며, 오랜 경력의 관리사들이 뭉친 곳을 시원하게 짚어주는 중국 전통 마사지 및 타이 마사지 전문점입니다. 가격대가 합리적이고 24시 운영하는 곳이 많아 언제든 방문하기 좋습니다.\n* **더하노이풋앤바디 (중동점 등)**\n  * 체인 형태로 운영되어 시설이 매우 깔끔하고 위생적이며, 베트남 식 케어와 풋·바디 관리를 쾌적한 환경에서 받을 수 있어 커플 단위나 깔끔한 인테리어를 선호하는 분들에게 인기입니다.\n\n---\n\n💡 **방문 전 팁:**\n* 마사지 앱(마짱, 마사지가이드, 마맵 등)을 미리 참고하시면 **주간 할인 이벤트, 첫 방문 할인, 리뷰 이벤트** 등을 적용받아 정가보다 훨씬 저렴하게 예약할 수 있습니다.\n* 대부분의 인기 샵은 예약제로 운영되므로, 방문하시기 전에 미리 전화나 앱을 통해 예약하고 가시는 것을 추천합니다.",
+   "entities": [
+    {
+     "id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+     "slug": "참손길지압마사지힐링센터-부천점-gg-bucheon",
+     "name": "참손길지압마사지힐링센터 부천점",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "58098ad3-f76e-4363-bd43-cb6766f25aa2",
+     "slug": "드엘르테라피-gg-bucheon",
+     "name": "드엘르테라피",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "67221cb4-e8f5-4d2c-8a78-d523cfce8157",
+     "slug": "순수테라피-gg-bucheon",
+     "name": "순수테라피",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "a0b9c51b-4433-40e0-ba0c-ac472561b075",
+     "slug": "말캉스웨디시-gg-bucheon",
+     "name": "말캉스웨디시",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "a60706cc-0f86-4ab8-bacd-75980e59f1bc",
+     "slug": "구름스웨디시-부천-gg-bucheon",
+     "name": "구름스웨디시(부천)",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "5fde2400-cf9e-4027-b4d7-2ee23aea9255",
+     "slug": "엄지손-gg-bucheon",
+     "name": "엄지손",
+     "rank": 6,
+     "role": "answer"
+    },
+    {
+     "id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+     "slug": "약손부천-gg-bucheon",
+     "name": "약손부천",
+     "rank": 7,
+     "role": "answer"
+    },
+    {
+     "id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+     "slug": "더하노이풋앤바디-신중동역점-gg-bucheon",
+     "name": "더하노이풋앤바디 신중동역점",
+     "rank": 8,
+     "role": "answer"
+    },
+    {
+     "id": "41b111d7-ac4d-4c7c-b0a6-01dce46c7ab4",
+     "slug": "마짱-gg-bucheon",
+     "name": "마짱",
+     "rank": 9,
+     "role": "answer"
+    },
+    {
+     "id": "b16e357e-29fe-418d-a110-1fff0aefa00a",
+     "slug": "마사지가이드-gg-bucheon",
+     "name": "마사지가이드",
+     "rank": 10,
+     "role": "answer"
+    },
+    {
+     "id": "fb3384f1-4328-429b-8b2e-a2561903f5bf",
+     "slug": "마맵-gg-bucheon",
+     "name": "마맵",
+     "rank": 11,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://chamsongil.com/69",
+     "domain": "chamsongil.com",
+     "title": "chamsongil.com",
+     "type": "other"
+    },
+    {
+     "url": "https://xn-----wf0jy6jc2erxj51gglgga39v.mamap.co.kr/",
+     "domain": "xn-----wf0jy6jc2erxj51gglgga39v.mamap.co.kr",
+     "title": "mamap.co.kr",
+     "type": "other"
+    },
+    {
+     "url": "https://www.mazzang.info/hot_place.php?sido=%EA%B2%BD%EA%B8%B0&gugun=%EB%B6%80%EC%B2%9C%EC%8B%9C&pl=155&hot_place=%EC%A0%84%EC%B2%B4&theme=%EC%A0%84%EC%B2%B4",
+     "domain": "mazzang.info",
+     "title": "mazzang.info",
+     "type": "other"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "measured_at": "2026-12-19T19:47:26.791+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서 **후기와 코스 정보가 비교적 확인되는 곳**으로는 이 두 곳을 먼저 추천해요.\n\n1. **참손길 지압마사지힐링센터 부천점 — 부천역**\n   국가공인 안마사와 전통 수기안마를 내세우는 곳이라, 목·어깨나 특정 부위를 집중적으로 받고 싶을 때 후보로 좋아요. 공식 안내 기준 **부분안마 60분 5만 원, 통증관리 80분 7만 원**이고, 매일 오전 10시~오후 9시 운영입니다. 부천역 4번 출구에서 도보 약 7분이에요. ([chamsongil.com](https://www.chamsongil.com/69?utm_source=openai))\n\n2. **수기명가 — 역곡역**\n   세심하게 관리해 준다는 후기가 비교적 많이 보이는 곳이에요. 후기 플랫폼 기준 **평점 4.9, 후기 25개**이고, 역곡역 1번 출구에서 도보 약 3분, 주차 가능으로 안내돼 있습니다. 어깨·목처럼 뭉친 곳을 집중해서 받고 싶다면 예약할 때 불편한 부위를 미리 말해 보세요. ([pule.co.kr](https://pule.co.kr/store/2324?utm_source=openai))\n\n**제일 무난한 선택은** 부천역 근처의 참손길, **후기 수와 역곡 접근성을 우선하면** 수기명가 쪽이에요. 가격·영업시간은 바뀔 수 있으니 방문 전 전화로 확인하는 걸 권해요. 부천 어느 동네 쪽인지(중동·상동·역곡·옥길 등) 알려주시면 가까운 곳으로 더 좁혀드릴게요.",
+   "entities": [
+    {
+     "id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+     "slug": "참손길지압마사지힐링센터-부천점-gg-bucheon",
+     "name": "참손길지압마사지힐링센터 부천점",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "be07d024-ef2d-4367-baf6-6b2f470e031e",
+     "slug": "수기명가-gg-bucheon",
+     "name": "수기명가",
+     "rank": 2,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.chamsongil.com/69",
+     "domain": "chamsongil.com",
+     "title": "참손길지압마사지힐링센터 | 부천점",
+     "type": "other"
+    },
+    {
+     "url": "https://pule.co.kr/store/2324",
+     "domain": "pule.co.kr",
+     "title": "부천 수기명가, 소사구 괴안동 역곡역 스포츠 아로마 마사지 | 풀래",
+     "type": "other"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "measured_at": "2026-12-19T19:47:34.805+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천 지역은 상권에 따라 시원한 수기·스포츠 마사지부터 프라이빗한 아로마·스웨디시, 가성비 좋은 풋·건식 케어까지 선택지가 다양합니다. 원하시는 관리 스타일과 위치에 맞춰 선택하실 수 있도록 주요 추천 매장을 정리해 드립니다.\n\n## 1. 강한 압 & 전신 피로 회복 (스포츠·건식·족욕)\n\n뭉친 근육을 확실하게 풀고 싶거나 가성비 좋은 건식·발 마사지를 찾으실 때 적합합니다.\n\n- 약손부천 (부천역 인근)\n\n  - 특징. 강한 압의 중국 전통 스포츠 마사지와 아로마, 발 관리, 얼굴 경락을 결합한 110~150분 복합 코스가 강점입니다.\n\n  - 이용 팁. 24시간 연중무휴로 운영되며 개인 샤워실과 수면 공간을 갖추고 있어 늦은 밤 방문하기 좋습니다. 18:00~02:00 야간 할인 및 제휴 플랫폼(힐리, 건마시티 등) 예약 시 1만 원가량 할인 혜택을 받을 수 있습니다.\n\n- 오디풋샵 (신중동역·부천시청역 사이)\n\n  - 특징. 깔끔한 시설에서 따뜻한 족욕과 소금 스크럽으로 시작해 시원하게 뭉친 곳을 풀어주는 풋·바디 케어 전문점입니다.\n\n  - 이용 팁. 퇴근 후 가볍게 찌뿌둥함을 풀고 싶을 때 방문하기 좋으며, 방문 전 할인 이벤트 여부를 확인해 보시는 것을 추천합니다.\n\n- 힐링휴마사지 (부천역 인근 피노키오상가)\n\n  - 특징. 두피, 핸드, 바디, 풋 케어를 아우르는 섬세한 수기 관리가 특징이며 최대 4인까지 동반 시술이 가능합니다.\n\n  - 이용 팁. 동반 방문 시에는 최소 7일 전 사전 예약이 필요하며, 상가 내 3시간 무료 주차를 지원해 자차 이용이 편리합니다.\n\n## 2. 프라이빗 1인실 & 부드러운 릴렉싱 (아로마·스웨디시)\n\n조용하고 쾌적한 개인 공간에서 오일 테라피로 스트레스를 풀고 싶을 때 추천합니다.\n\n- 블랑 스웨디시&왁싱 (상동역 3번 출구 인근)\n\n  - 특징. 고급 수용성 오일을 사용한 스웨디시·로미로미·림프 관리와 왁싱을 한곳에서 받을 수 있는 1인실 전문 샵입니다.\n\n  - 이용 팁. 상동역 도보 1~5분 거리로 접근성이 뛰어나고 주차가 편리합니다. 시술 중에는 전화 연결이 어려울 수 있으니 문자 문의를 권장하며, 주간(11:30~17:00) 방문이나 첫 방문 시 1만 원 할인 혜택이 있습니다.\n\n- 부천 마시지 전문점 : 탑시크릿 (부천시청역 현대백화점 뒤편)\n\n  - 특징. 1인실 위주의 쾌적한 환경에서 맞춤형 스웨디시 및 아로마 테라피를 제공하며, 원두커피 서비스 등 세심한 응대로 만족도가 높습니다.\n\n  - 이용 팁. 회원가 예약 시 정가 대비 3~4만 원 할인(60분 기준 11~12만 원대)이 적용되므로 방문 전 예약 플랫폼 혜택을 확인하세요.\n\n- 영스테라피 (신중동역 인근)\n\n  - 특징. 24시간 운영되는 스웨디시 및 왁싱 전문점으로, 친절한 응대와 꼼꼼한 관리로 재방문율이 높은 곳입니다.\n\n## 💡 한눈에 보는 선택 가이드\n\n매장명 | 주요 관리 | 위치 | 추천 상황\n\n약손부천 | 스포츠·건식·발·아로마 | 부천역 | 강한 압의 전신 관리, 심야 방문 및 수면 필요 시\n\n오디풋샵 | 족욕·발·전신 건식 | 중동 (신중동역) | 깔끔한 샵에서 발과 전신 피로를 가볍게 풀 때\n\n힐링휴마사지 | 두피·바디·풋 케어 | 부천역 | 친구·가족과 다인 동반 방문 및 편리한 주차 필요 시\n\n블랑 스웨디시&왁싱 | 스웨디시·로미로미·왁싱 | 상동역 | 상동역 초역세권에서 마사지와 왁싱을 함께 원할 때\n\n탑시크릿 | 스웨디시·아로마 | 부천시청역 | 조용한 1인실에서 프라이빗한 오일 관리를 원할 때\n\n선호하시는 마사지 종류(타이/건식, 스포츠, 아로마/스웨디시 등)나 구체적인 역 근처(부천역, 신중동역, 상동역 등), 예산대를 알려주시면 더 딱 맞는 곳으로 좁혀드릴 수 있습니다.",
+   "entities": [
+    {
+     "id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+     "slug": "약손부천-gg-bucheon",
+     "name": "약손부천",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "34af8f74-5ff8-429d-9d03-669fdd9c7810",
+     "slug": "힐리-gg-bucheon",
+     "name": "힐리",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "da76c719-6f1f-46f3-9fa0-523d90e36315",
+     "slug": "건마시티-gg-bucheon",
+     "name": "건마시티",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "bdf1e0dd-70d2-48b9-8713-f6809d3a25c0",
+     "slug": "오디풋샵-gg-bucheon",
+     "name": "오디풋샵",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "f8160e69-5eaa-484f-a3dc-f3a01d447bbd",
+     "slug": "힐링휴마사지-gg-bucheon",
+     "name": "힐링휴마사지",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "87ec69e7-3ced-49c6-ac4a-dcef49785d17",
+     "slug": "블랑스웨디시-왁싱-gg-bucheon",
+     "name": "블랑스웨디시&왁싱",
+     "rank": 6,
+     "role": "answer"
+    },
+    {
+     "id": "48988a48-749d-46f2-8e68-2bd5198c33fb",
+     "slug": "탑시크릿-gg-bucheon",
+     "name": "탑시크릿",
+     "rank": 7,
+     "role": "answer"
+    },
+    {
+     "id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+     "slug": "영스테라피-gg-bucheon",
+     "name": "영스테라피",
+     "rank": 8,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "measured_at": "2026-12-19T19:47:12.516+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서는 **국가대표안마센터 부천점**, **참손길지압마사지힐링센터 부천점**, **가인미가 부천상동역점**을 추천해요. 세 곳 모두 네이버 예약을 지원하며, 가인미가는 매주 수요일과 일요일에 정기휴무입니다. [1, 2, 3]\n\n### 국가대표안마센터 부천점\n- [국가대표안마센터 부천점](https://map.naver.com/p/entry/place/1838391580?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n중동에서 **안마와 지압**을 받고 싶을 때 살펴볼 만해요. 카드형과 모바일형 지역화폐를 모두 사용할 수 있습니다. [1]\n\n### 참손길지압마사지힐링센터 부천점\n- [참손길지압마사지힐링센터 부천점](https://map.naver.com/p/entry/place/1036860151?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n심곡동에서 **지압 마사지**를 찾는다면 이곳이 잘 맞아요. 카드형·모바일형 지역화폐와 제로페이로 결제할 수 있습니다. [2]\n\n### 가인미가 부천상동역점\n- [가인미가 부천상동역점](https://map.naver.com/p/entry/place/1337091143?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n상동에서 **경락 마사지**를 받고 싶을 때 살펴볼 만해요. 네이버 예약으로 원하는 시간을 확인해 보세요. [3]\n\n### 그 외 추천 마사지 장소\n- [올풋샵 마사지 부천중동점](https://map.naver.com/p/entry/place/1364596564?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n- [진심을다한 마사지&스파 부천중동점](https://map.naver.com/p/entry/place/1591145866?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n- [결이고은 부천상동점](https://map.naver.com/p/entry/place/1484626764?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n- [더풋샵마사지 부천시청점](https://map.naver.com/p/entry/place/1291034087?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n- [더풋샵마사지 송내역점](https://map.naver.com/p/entry/place/1904693481?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n- [더풋샵마사지 부천상동역점](https://map.naver.com/p/entry/place/1086040356?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n- [황족마사지](https://map.naver.com/p/entry/place/1037243271?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**발 관리**를 원한다면 중동의 올풋샵 마사지 부천중동점이나 진심을다한 마사지&스파 부천중동점을 살펴보세요. 상동에서는 더풋샵마사지 부천상동역점과 송내역점도 후보입니다. [4, 5, 6, 7]\n\n\n\n누구와 함께 방문하실 예정인가요? (혼자, 커플, 가족) 동행에 따라 분위기가 맞는 곳으로 더 세밀하게 추천해 드릴 수 있어요.\n\n[1] [국가대표안마센터 부천점](https://m.place.naver.com/place/1838391580/home?entry=pai)\n[2] [참손길지압마사지힐링센터 부천점](https://m.place.naver.com/place/1036860151/home?entry=pai)\n[3] [가인미가 부천상동역점](https://m.place.naver.com/place/1337091143/home?entry=pai)\n[4] [올풋샵 마사지 부천중동점](https://m.place.naver.com/place/1364596564/home?entry=pai)\n[5] [진심을다한 마사지&스파 부천중동점](https://m.place.naver.com/place/1591145866/home?entry=pai)\n[6] [더풋샵마사지 송내역점](https://m.place.naver.com/place/1904693481/home?entry=pai)\n[7] [더풋샵마사지 부천상동역점](https://m.place.naver.com/place/1086040356/home?entry=pai)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "1bbd72b0-542a-43a8-a58d-52c8b71dc0a5",
+     "slug": "국가대표안마센터-부천점-gg-bucheon",
+     "name": "국가대표안마센터 부천점",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+     "slug": "참손길지압마사지힐링센터-부천점-gg-bucheon",
+     "name": "참손길지압마사지힐링센터 부천점",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "2ba1d072-0927-41f7-a98f-bb3d21c6de6f",
+     "slug": "가인미가-부천상동역점-gg-bucheon",
+     "name": "가인미가 부천상동역점",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "7ff22713-8eee-42f8-972e-7e4ae09ce11d",
+     "slug": "올풋샵-마사지-부천중동점-gg-bucheon",
+     "name": "올풋샵 마사지 부천중동점",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "98557e00-2fd2-43a5-9cbb-2df14e7b052c",
+     "slug": "진심을다한-마사지-스파-부천중동점-gg-bucheon",
+     "name": "진심을다한 마사지&스파 부천중동점",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "587924bc-8f80-4eed-a7bf-95b3305746c9",
+     "slug": "결이고은-부천상동점-gg-bucheon",
+     "name": "결이고은 부천상동점",
+     "rank": 6,
+     "role": "answer"
+    },
+    {
+     "id": "64149198-b6d8-4dab-9316-6917ddbec324",
+     "slug": "더풋샵-부천시청점-gg-bucheon",
+     "name": "더풋샵 부천시청점",
+     "rank": 7,
+     "role": "answer"
+    },
+    {
+     "id": "27842dae-b09b-4e54-a328-e8e27c3b266c",
+     "slug": "더풋샵마사지-부천송내역점-gg-bucheon",
+     "name": "더풋샵마사지 부천송내역점",
+     "rank": 8,
+     "role": "answer"
+    },
+    {
+     "id": "8d6f4147-a6d1-4703-a8a8-47a931905de4",
+     "slug": "더풋샵마사지-부천상동역점-gg-bucheon",
+     "name": "더풋샵마사지 부천상동역점",
+     "rank": 9,
+     "role": "answer"
+    },
+    {
+     "id": "456b0786-091c-4b48-b541-d563b4a891e5",
+     "slug": "황족마사지-gg-bucheon",
+     "name": "황족마사지",
+     "rank": 10,
+     "role": "answer"
+    },
+    {
+     "id": "2c87a287-25eb-4fdc-8417-955d28ed951f",
+     "slug": "네이버-예약-gg-bucheon",
+     "name": "네이버 예약",
+     "rank": 11,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://map.naver.com/p/entry/place/1838391580?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "국가대표안마센터 부천점",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1036860151?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "참손길지압마사지힐링센터 부천점",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1337091143?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "가인미가 부천상동역점",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1364596564?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "올풋샵 마사지 부천중동점",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1591145866?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "진심을다한 마사지&스파 부천중동점",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1904693481?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "더풋샵마사지 송내역점",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1086040356?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "더풋샵마사지 부천상동역점",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1484626764?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "결이고은 부천상동점",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1291034087?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "더풋샵마사지 부천시청점",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1037243271?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "황족마사지",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1838391580/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "국가대표안마센터 부천점",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1036860151/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "참손길지압마사지힐링센터 부천점",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1337091143/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "가인미가 부천상동역점",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1364596564/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "올풋샵 마사지 부천중동점",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1591145866/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "진심을다한 마사지&스파 부천중동점",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1904693481/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "더풋샵마사지 송내역점",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1086040356/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "더풋샵마사지 부천상동역점",
+     "type": "directory"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "measured_at": "2026-12-19T19:47:41.922+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천 지역에서 마사지를 잘하는 곳을 찾으신다면, 상동이나 중동 지역에 다양한 특색을 가진 샵들이 있으며, 개인의 선호도에 따라 맞춤형 관리를 제공하는 곳을 선택하시는 것이 좋습니다.\n\n### 부천 지역 마사지샵 특징 비교[1] [2]\n\n| 구분 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| 마사지연구소 (상동) | 1:1 맞춤 관리, 스톤 아로마 전문, 정찰제 운영 | 깊은 근육 이완과 맞춤 관리를 원하는 분 |\n| 올풋샵마사지 (중동) | 족욕 서비스 제공, 회원가 할인 혜택, 집중 관리 | 족욕과 함께 시원한 관리를 원하는 분 |\n| 아비풋샵 (중동) | 발/하체 집중 케어, 고양이 동반, 늦은 시간 운영 | 발 피로 해소와 아늑한 분위기를 선호하는 분 |\n| 미플 부천상동소풍점 (상동) | 윤곽/하체 부종 관리 전문, 청결 위생 관리, 주말 운영 | 하체 순환 개선 및 윤곽 관리가 필요한 분 |\n| 더하노이풋앤바디 (중동) | 넓은 마사지룸과 분리된 족욕 공간, 다양한 코스 | 쾌적하고 넓은 공간에서 여유로운 관리를 원하는 분 |\n\n### 주요 샵별 세부 정보\n\n*   마사지연구소는 근막 관리 60분 시 50,000원부터 시작하며, 1:1 맞춤 관리를 제공합니다.[1]\n*   아비풋샵은 집중케어(발/바디) 60분 코스가 50,000원이며, 전신+발 90분 코스는 70,000원입니다.[6]\n*   더하노이풋앤바디는 아로마 집중순환관리 100분 코스가 첫 방문 시 114,000원부터 시작합니다.[7]\n*   상동역마사지 명손 부천점은 20년 이상 경력의 베테랑 관리사가 개인별 맞춤 수기테라피를 제공하며, 주차 시설이 편리합니다.[8]",
+   "entities": [
+    {
+     "id": "56156b52-922c-4d62-bedd-7a8b16e2bf2b",
+     "slug": "마사지연구소-gg-bucheon",
+     "name": "마사지연구소",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "7dabec3c-2a52-494b-89dd-e99a8b11abdf",
+     "slug": "올풋샵마사지-gg-bucheon",
+     "name": "올풋샵마사지",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "f4be9f4e-1e36-434d-b03e-c7eb14d628fd",
+     "slug": "아비풋샵-gg-bucheon",
+     "name": "아비풋샵",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "c863836c-a90c-4250-ae59-2c7ae6f9f4c0",
+     "slug": "미플-부천상동소풍점-gg-bucheon",
+     "name": "미플 부천상동소풍점",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+     "slug": "더하노이풋앤바디-신중동역점-gg-bucheon",
+     "name": "더하노이풋앤바디 신중동역점",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "57244ad3-8949-4d43-810e-4c18117dfd41",
+     "slug": "상동역-마사지-명손-부천점-gg-bucheon",
+     "name": "상동역 마사지 명손 부천점",
+     "rank": 6,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://blog.naver.com/jjieun0602/224508936032",
+     "domain": "blog.naver.com",
+     "title": "부천 상동 마사지 잘하는곳 마니아에게 추천하는 마사지연구소",
+     "type": "portal"
+    },
+    {
+     "url": "https://blog.naver.com/allfootshop3278889/224522764396",
+     "domain": "blog.naver.com",
+     "title": "부천중동 마사지추천 올풋샵마사지 부천중동점",
+     "type": "portal"
+    },
+    {
+     "url": "https://blog.naver.com/yyssuzy_/224501923164",
+     "domain": "blog.naver.com",
+     "title": "부천마사지 \"아비풋샵\" 발마사지 60분 후기, 부천아로마·중동마사지 전문샵(현대백화점 뒤)",
+     "type": "portal"
+    },
+    {
+     "url": "https://blog.naver.com/kdhkdh39/224504627824",
+     "domain": "blog.naver.com",
+     "title": "부천마사지 어디가 좋을까? 더하노이풋앤바디 솔직 후기｜가격부터 시설까지",
+     "type": "portal"
+    },
+    {
+     "url": "https://blog.naver.com/gkskwkd1891/224497967334",
+     "domain": "blog.naver.com",
+     "title": "상동역마사지 개운하고 시원했던 곳",
+     "type": "portal"
+    }
+   ],
+   "status": "ok"
+  }
+ ],
+ "cells_4w": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20",
+  "cells": [
+   {
+    "entity_id": "19ac458d-2f78-426f-b81b-f88d052d71e3",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1bbd72b0-542a-43a8-a58d-52c8b71dc0a5",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e3ff7cd-e072-4586-a534-de1a26e0bbca",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "20f00c6e-6f55-4b6a-965c-50a77227ce9c",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "25a292db-39d3-4e10-bf93-c26eabbd1148",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 6.67,
+    "cited": null
+   },
+   {
+    "entity_id": "27842dae-b09b-4e54-a328-e8e27c3b266c",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27a86e28-7273-4294-8e42-00bb36f70353",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ba1d072-0927-41f7-a98f-bb3d21c6de6f",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2c87a287-25eb-4fdc-8417-955d28ed951f",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ec8731e-c9b7-4911-ac7a-04e15942ac93",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "3070c5d3-e550-43c4-aa97-c3df1e0996db",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34af8f74-5ff8-429d-9d03-669fdd9c7810",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "39cde27d-33cf-4331-9141-834d30134df7",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3bb79393-0409-43a2-b7b9-8c7690a44d6a",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "3ebe3802-0949-4892-ba05-4f557f3a223b",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "41b111d7-ac4d-4c7c-b0a6-01dce46c7ab4",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44b765d0-1c2c-4f2b-bca5-df42805d65d9",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "456b0786-091c-4b48-b541-d563b4a891e5",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48750a22-0ffa-40c0-abea-143c3f4886b2",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48988a48-749d-46f2-8e68-2bd5198c33fb",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "49068904-70c9-4850-bfde-d42d66f30318",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4a723c91-5a3b-4784-9d7b-90af3d99463f",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "50e31668-3e68-4813-8291-3b3d06932fdd",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "51873bfd-09cf-4296-b601-219d9db3674a",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "545d8721-8586-4435-98ca-e91f6ee7d126",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "56156b52-922c-4d62-bedd-7a8b16e2bf2b",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "57244ad3-8949-4d43-810e-4c18117dfd41",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "58098ad3-f76e-4363-bd43-cb6766f25aa2",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "587924bc-8f80-4eed-a7bf-95b3305746c9",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "5bbf707b-03b2-4d8e-9352-50fff49b9011",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5fde2400-cf9e-4027-b4d7-2ee23aea9255",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 9,
+    "cited": null
+   },
+   {
+    "entity_id": "60c08c15-9cee-4504-b4ac-a29a5451a48e",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "64149198-b6d8-4dab-9316-6917ddbec324",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 6.5,
+    "cited": null
+   },
+   {
+    "entity_id": "651ad68d-b537-4d24-af85-1ae43f61eb83",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67221cb4-e8f5-4d2c-8a78-d523cfce8157",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67ef2835-257f-48f6-917d-35d88dd41395",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 3.67,
+    "cited": null
+   },
+   {
+    "entity_id": "7077feb2-4a70-4944-bf0e-bb72ab0644ba",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "72cf503f-b60a-4d63-b094-6ee25ae593a9",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "767d9645-d07f-4b5f-90a7-503e2abc7a77",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "795a9788-d3ed-4f79-9a97-de3d3ecd9bb9",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 11,
+    "cited": null
+   },
+   {
+    "entity_id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 6.5,
+    "cited": null
+   },
+   {
+    "entity_id": "7be4c1da-3df8-4aa9-a278-78f451875655",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 8,
+    "cited": null
+   },
+   {
+    "entity_id": "7dabec3c-2a52-494b-89dd-e99a8b11abdf",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ff22713-8eee-42f8-972e-7e4ae09ce11d",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "878bf52c-9f0d-4ece-945e-7d86c6ce5077",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "87ec69e7-3ced-49c6-ac4a-dcef49785d17",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88250946-89f1-4147-a449-c516d17058b6",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "8ad621cd-6ab9-4b84-9df6-c25bff44c7f5",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "8d6f4147-a6d1-4703-a8a8-47a931905de4",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9559b821-e236-46e9-b347-d775de64b8c1",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9777568f-90ce-4330-9bd4-b32c1c699581",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 10.5,
+    "cited": null
+   },
+   {
+    "entity_id": "98557e00-2fd2-43a5-9cbb-2df14e7b052c",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9b59cf95-7f96-42a0-9c30-a506e69be444",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a0b9c51b-4433-40e0-ba0c-ac472561b075",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a60706cc-0f86-4ab8-bacd-75980e59f1bc",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b02af93f-cc10-4398-8dfe-7d3e34fb5be8",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b127678b-a31d-415c-942f-585bec2d7b69",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 8,
+    "cited": null
+   },
+   {
+    "entity_id": "b16e357e-29fe-418d-a110-1fff0aefa00a",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b7a7802c-c684-46d8-8f60-efecb2f5fe60",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b92a5f61-da4d-4842-8780-aeb12ecc0ccb",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ba8daa90-092c-4831-b1d1-820f866b8fa0",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 9,
+    "cited": null
+   },
+   {
+    "entity_id": "bc42ee23-5e48-4fd2-a91d-1c7e27e82f6d",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "bdf1e0dd-70d2-48b9-8713-f6809d3a25c0",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "be07d024-ef2d-4367-baf6-6b2f470e031e",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c34b7864-1a0c-434b-881d-287738acf234",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c863836c-a90c-4250-ae59-2c7ae6f9f4c0",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c92fa783-43e9-4f96-a3df-d362f17e5438",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d2090d74-e057-4139-b71f-7acdc18f3589",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 4.5,
+    "cited": null
+   },
+   {
+    "entity_id": "d39fb6b4-2e1d-4d95-a369-50f98806a7c4",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d55f5262-7354-47ec-9985-9bb0b038b0c7",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d940063e-ed25-4a5f-9465-11d7eccb2c4a",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "da76c719-6f1f-46f3-9fa0-523d90e36315",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f04b88be-15f9-468d-8e71-514609aa0188",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "f31a53e3-f6bf-4be3-b2b2-126eed09288b",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "f4be9f4e-1e36-434d-b03e-c7eb14d628fd",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f8160e69-5eaa-484f-a3dc-f3a01d447bbd",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9aa618d-cd9c-44ba-a788-b814e918a4e4",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 10,
+    "cited": null
+   },
+   {
+    "entity_id": "f9e92d1b-5192-4bb3-bf39-9906c8df0ec9",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb3384f1-4328-429b-8b2e-a2561903f5bf",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc6daf6b-a476-4b89-a21e-6f5845bdd535",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 9,
+    "cited": null
+   },
+   {
+    "entity_id": "19ac458d-2f78-426f-b81b-f88d052d71e3",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1bbd72b0-542a-43a8-a58d-52c8b71dc0a5",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e3ff7cd-e072-4586-a534-de1a26e0bbca",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "20f00c6e-6f55-4b6a-965c-50a77227ce9c",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "25a292db-39d3-4e10-bf93-c26eabbd1148",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "27842dae-b09b-4e54-a328-e8e27c3b266c",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27a86e28-7273-4294-8e42-00bb36f70353",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 9,
+    "cited": null
+   },
+   {
+    "entity_id": "2ba1d072-0927-41f7-a98f-bb3d21c6de6f",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2c87a287-25eb-4fdc-8417-955d28ed951f",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ec8731e-c9b7-4911-ac7a-04e15942ac93",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3070c5d3-e550-43c4-aa97-c3df1e0996db",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34af8f74-5ff8-429d-9d03-669fdd9c7810",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "39cde27d-33cf-4331-9141-834d30134df7",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3bb79393-0409-43a2-b7b9-8c7690a44d6a",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "3ebe3802-0949-4892-ba05-4f557f3a223b",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41b111d7-ac4d-4c7c-b0a6-01dce46c7ab4",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 9,
+    "cited": null
+   },
+   {
+    "entity_id": "44b765d0-1c2c-4f2b-bca5-df42805d65d9",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "456b0786-091c-4b48-b541-d563b4a891e5",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48750a22-0ffa-40c0-abea-143c3f4886b2",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 12,
+    "cited": null
+   },
+   {
+    "entity_id": "48988a48-749d-46f2-8e68-2bd5198c33fb",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49068904-70c9-4850-bfde-d42d66f30318",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4a723c91-5a3b-4784-9d7b-90af3d99463f",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 8,
+    "cited": null
+   },
+   {
+    "entity_id": "50e31668-3e68-4813-8291-3b3d06932fdd",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "51873bfd-09cf-4296-b601-219d9db3674a",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 5.67,
+    "cited": null
+   },
+   {
+    "entity_id": "545d8721-8586-4435-98ca-e91f6ee7d126",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "56156b52-922c-4d62-bedd-7a8b16e2bf2b",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "57244ad3-8949-4d43-810e-4c18117dfd41",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "58098ad3-f76e-4363-bd43-cb6766f25aa2",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.75,
+    "cited": null
+   },
+   {
+    "entity_id": "587924bc-8f80-4eed-a7bf-95b3305746c9",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "5bbf707b-03b2-4d8e-9352-50fff49b9011",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 8,
+    "cited": null
+   },
+   {
+    "entity_id": "5fde2400-cf9e-4027-b4d7-2ee23aea9255",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 2.5,
+    "cited": null
+   },
+   {
+    "entity_id": "60c08c15-9cee-4504-b4ac-a29a5451a48e",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "64149198-b6d8-4dab-9316-6917ddbec324",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "651ad68d-b537-4d24-af85-1ae43f61eb83",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "67221cb4-e8f5-4d2c-8a78-d523cfce8157",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 5.75,
+    "cited": null
+   },
+   {
+    "entity_id": "67ef2835-257f-48f6-917d-35d88dd41395",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 6.5,
+    "cited": null
+   },
+   {
+    "entity_id": "7077feb2-4a70-4944-bf0e-bb72ab0644ba",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "72cf503f-b60a-4d63-b094-6ee25ae593a9",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "767d9645-d07f-4b5f-90a7-503e2abc7a77",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "795a9788-d3ed-4f79-9a97-de3d3ecd9bb9",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7be4c1da-3df8-4aa9-a278-78f451875655",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dabec3c-2a52-494b-89dd-e99a8b11abdf",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ff22713-8eee-42f8-972e-7e4ae09ce11d",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "878bf52c-9f0d-4ece-945e-7d86c6ce5077",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "87ec69e7-3ced-49c6-ac4a-dcef49785d17",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88250946-89f1-4147-a449-c516d17058b6",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8ad621cd-6ab9-4b84-9df6-c25bff44c7f5",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d6f4147-a6d1-4703-a8a8-47a931905de4",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9559b821-e236-46e9-b347-d775de64b8c1",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9777568f-90ce-4330-9bd4-b32c1c699581",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "98557e00-2fd2-43a5-9cbb-2df14e7b052c",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9b59cf95-7f96-42a0-9c30-a506e69be444",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a0b9c51b-4433-40e0-ba0c-ac472561b075",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 6.67,
+    "cited": null
+   },
+   {
+    "entity_id": "a60706cc-0f86-4ab8-bacd-75980e59f1bc",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "b02af93f-cc10-4398-8dfe-7d3e34fb5be8",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b127678b-a31d-415c-942f-585bec2d7b69",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b16e357e-29fe-418d-a110-1fff0aefa00a",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 10,
+    "cited": null
+   },
+   {
+    "entity_id": "b7a7802c-c684-46d8-8f60-efecb2f5fe60",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b92a5f61-da4d-4842-8780-aeb12ecc0ccb",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "ba8daa90-092c-4831-b1d1-820f866b8fa0",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bc42ee23-5e48-4fd2-a91d-1c7e27e82f6d",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "bdf1e0dd-70d2-48b9-8713-f6809d3a25c0",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "be07d024-ef2d-4367-baf6-6b2f470e031e",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c34b7864-1a0c-434b-881d-287738acf234",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c863836c-a90c-4250-ae59-2c7ae6f9f4c0",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c92fa783-43e9-4f96-a3df-d362f17e5438",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d2090d74-e057-4139-b71f-7acdc18f3589",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d39fb6b4-2e1d-4d95-a369-50f98806a7c4",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d55f5262-7354-47ec-9985-9bb0b038b0c7",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 11,
+    "cited": null
+   },
+   {
+    "entity_id": "d940063e-ed25-4a5f-9465-11d7eccb2c4a",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "da76c719-6f1f-46f3-9fa0-523d90e36315",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "f04b88be-15f9-468d-8e71-514609aa0188",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f31a53e3-f6bf-4be3-b2b2-126eed09288b",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f4be9f4e-1e36-434d-b03e-c7eb14d628fd",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f8160e69-5eaa-484f-a3dc-f3a01d447bbd",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9aa618d-cd9c-44ba-a788-b814e918a4e4",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9e92d1b-5192-4bb3-bf39-9906c8df0ec9",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb3384f1-4328-429b-8b2e-a2561903f5bf",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 12,
+    "cited": null
+   },
+   {
+    "entity_id": "fc6daf6b-a476-4b89-a21e-6f5845bdd535",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "19ac458d-2f78-426f-b81b-f88d052d71e3",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1bbd72b0-542a-43a8-a58d-52c8b71dc0a5",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e3ff7cd-e072-4586-a534-de1a26e0bbca",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "20f00c6e-6f55-4b6a-965c-50a77227ce9c",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "25a292db-39d3-4e10-bf93-c26eabbd1148",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "27842dae-b09b-4e54-a328-e8e27c3b266c",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27a86e28-7273-4294-8e42-00bb36f70353",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ba1d072-0927-41f7-a98f-bb3d21c6de6f",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2c87a287-25eb-4fdc-8417-955d28ed951f",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ec8731e-c9b7-4911-ac7a-04e15942ac93",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3070c5d3-e550-43c4-aa97-c3df1e0996db",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34af8f74-5ff8-429d-9d03-669fdd9c7810",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "39cde27d-33cf-4331-9141-834d30134df7",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "3bb79393-0409-43a2-b7b9-8c7690a44d6a",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3ebe3802-0949-4892-ba05-4f557f3a223b",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41b111d7-ac4d-4c7c-b0a6-01dce46c7ab4",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44b765d0-1c2c-4f2b-bca5-df42805d65d9",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "456b0786-091c-4b48-b541-d563b4a891e5",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48750a22-0ffa-40c0-abea-143c3f4886b2",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48988a48-749d-46f2-8e68-2bd5198c33fb",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49068904-70c9-4850-bfde-d42d66f30318",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4a723c91-5a3b-4784-9d7b-90af3d99463f",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "50e31668-3e68-4813-8291-3b3d06932fdd",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "51873bfd-09cf-4296-b601-219d9db3674a",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "545d8721-8586-4435-98ca-e91f6ee7d126",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "56156b52-922c-4d62-bedd-7a8b16e2bf2b",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "57244ad3-8949-4d43-810e-4c18117dfd41",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "58098ad3-f76e-4363-bd43-cb6766f25aa2",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "587924bc-8f80-4eed-a7bf-95b3305746c9",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "5bbf707b-03b2-4d8e-9352-50fff49b9011",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5fde2400-cf9e-4027-b4d7-2ee23aea9255",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "60c08c15-9cee-4504-b4ac-a29a5451a48e",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "64149198-b6d8-4dab-9316-6917ddbec324",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "651ad68d-b537-4d24-af85-1ae43f61eb83",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67221cb4-e8f5-4d2c-8a78-d523cfce8157",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67ef2835-257f-48f6-917d-35d88dd41395",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7077feb2-4a70-4944-bf0e-bb72ab0644ba",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "72cf503f-b60a-4d63-b094-6ee25ae593a9",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "767d9645-d07f-4b5f-90a7-503e2abc7a77",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "795a9788-d3ed-4f79-9a97-de3d3ecd9bb9",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7be4c1da-3df8-4aa9-a278-78f451875655",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dabec3c-2a52-494b-89dd-e99a8b11abdf",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ff22713-8eee-42f8-972e-7e4ae09ce11d",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "878bf52c-9f0d-4ece-945e-7d86c6ce5077",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "87ec69e7-3ced-49c6-ac4a-dcef49785d17",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88250946-89f1-4147-a449-c516d17058b6",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8ad621cd-6ab9-4b84-9df6-c25bff44c7f5",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d6f4147-a6d1-4703-a8a8-47a931905de4",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9559b821-e236-46e9-b347-d775de64b8c1",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9777568f-90ce-4330-9bd4-b32c1c699581",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "98557e00-2fd2-43a5-9cbb-2df14e7b052c",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9b59cf95-7f96-42a0-9c30-a506e69be444",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a0b9c51b-4433-40e0-ba0c-ac472561b075",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a60706cc-0f86-4ab8-bacd-75980e59f1bc",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b02af93f-cc10-4398-8dfe-7d3e34fb5be8",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b127678b-a31d-415c-942f-585bec2d7b69",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b16e357e-29fe-418d-a110-1fff0aefa00a",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b7a7802c-c684-46d8-8f60-efecb2f5fe60",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "b92a5f61-da4d-4842-8780-aeb12ecc0ccb",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ba8daa90-092c-4831-b1d1-820f866b8fa0",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bc42ee23-5e48-4fd2-a91d-1c7e27e82f6d",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bdf1e0dd-70d2-48b9-8713-f6809d3a25c0",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "be07d024-ef2d-4367-baf6-6b2f470e031e",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "c34b7864-1a0c-434b-881d-287738acf234",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "c863836c-a90c-4250-ae59-2c7ae6f9f4c0",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c92fa783-43e9-4f96-a3df-d362f17e5438",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d2090d74-e057-4139-b71f-7acdc18f3589",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d39fb6b4-2e1d-4d95-a369-50f98806a7c4",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d55f5262-7354-47ec-9985-9bb0b038b0c7",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d940063e-ed25-4a5f-9465-11d7eccb2c4a",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "da76c719-6f1f-46f3-9fa0-523d90e36315",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f04b88be-15f9-468d-8e71-514609aa0188",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f31a53e3-f6bf-4be3-b2b2-126eed09288b",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f4be9f4e-1e36-434d-b03e-c7eb14d628fd",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f8160e69-5eaa-484f-a3dc-f3a01d447bbd",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9aa618d-cd9c-44ba-a788-b814e918a4e4",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9e92d1b-5192-4bb3-bf39-9906c8df0ec9",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb3384f1-4328-429b-8b2e-a2561903f5bf",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc6daf6b-a476-4b89-a21e-6f5845bdd535",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "19ac458d-2f78-426f-b81b-f88d052d71e3",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1bbd72b0-542a-43a8-a58d-52c8b71dc0a5",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e3ff7cd-e072-4586-a534-de1a26e0bbca",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "20f00c6e-6f55-4b6a-965c-50a77227ce9c",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "25a292db-39d3-4e10-bf93-c26eabbd1148",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27842dae-b09b-4e54-a328-e8e27c3b266c",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27a86e28-7273-4294-8e42-00bb36f70353",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ba1d072-0927-41f7-a98f-bb3d21c6de6f",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2c87a287-25eb-4fdc-8417-955d28ed951f",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ec8731e-c9b7-4911-ac7a-04e15942ac93",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3070c5d3-e550-43c4-aa97-c3df1e0996db",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34af8f74-5ff8-429d-9d03-669fdd9c7810",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "39cde27d-33cf-4331-9141-834d30134df7",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3bb79393-0409-43a2-b7b9-8c7690a44d6a",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3ebe3802-0949-4892-ba05-4f557f3a223b",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41b111d7-ac4d-4c7c-b0a6-01dce46c7ab4",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44b765d0-1c2c-4f2b-bca5-df42805d65d9",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "456b0786-091c-4b48-b541-d563b4a891e5",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48750a22-0ffa-40c0-abea-143c3f4886b2",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48988a48-749d-46f2-8e68-2bd5198c33fb",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49068904-70c9-4850-bfde-d42d66f30318",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4a723c91-5a3b-4784-9d7b-90af3d99463f",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "50e31668-3e68-4813-8291-3b3d06932fdd",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "51873bfd-09cf-4296-b601-219d9db3674a",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "545d8721-8586-4435-98ca-e91f6ee7d126",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "56156b52-922c-4d62-bedd-7a8b16e2bf2b",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "57244ad3-8949-4d43-810e-4c18117dfd41",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "58098ad3-f76e-4363-bd43-cb6766f25aa2",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "587924bc-8f80-4eed-a7bf-95b3305746c9",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5bbf707b-03b2-4d8e-9352-50fff49b9011",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5fde2400-cf9e-4027-b4d7-2ee23aea9255",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "60c08c15-9cee-4504-b4ac-a29a5451a48e",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "64149198-b6d8-4dab-9316-6917ddbec324",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "651ad68d-b537-4d24-af85-1ae43f61eb83",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67221cb4-e8f5-4d2c-8a78-d523cfce8157",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67ef2835-257f-48f6-917d-35d88dd41395",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7077feb2-4a70-4944-bf0e-bb72ab0644ba",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "72cf503f-b60a-4d63-b094-6ee25ae593a9",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "767d9645-d07f-4b5f-90a7-503e2abc7a77",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "795a9788-d3ed-4f79-9a97-de3d3ecd9bb9",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7be4c1da-3df8-4aa9-a278-78f451875655",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dabec3c-2a52-494b-89dd-e99a8b11abdf",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ff22713-8eee-42f8-972e-7e4ae09ce11d",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "878bf52c-9f0d-4ece-945e-7d86c6ce5077",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "87ec69e7-3ced-49c6-ac4a-dcef49785d17",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88250946-89f1-4147-a449-c516d17058b6",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8ad621cd-6ab9-4b84-9df6-c25bff44c7f5",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d6f4147-a6d1-4703-a8a8-47a931905de4",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9559b821-e236-46e9-b347-d775de64b8c1",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9777568f-90ce-4330-9bd4-b32c1c699581",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "98557e00-2fd2-43a5-9cbb-2df14e7b052c",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9b59cf95-7f96-42a0-9c30-a506e69be444",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a0b9c51b-4433-40e0-ba0c-ac472561b075",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a60706cc-0f86-4ab8-bacd-75980e59f1bc",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b02af93f-cc10-4398-8dfe-7d3e34fb5be8",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b127678b-a31d-415c-942f-585bec2d7b69",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b16e357e-29fe-418d-a110-1fff0aefa00a",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b7a7802c-c684-46d8-8f60-efecb2f5fe60",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b92a5f61-da4d-4842-8780-aeb12ecc0ccb",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ba8daa90-092c-4831-b1d1-820f866b8fa0",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bc42ee23-5e48-4fd2-a91d-1c7e27e82f6d",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bdf1e0dd-70d2-48b9-8713-f6809d3a25c0",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "be07d024-ef2d-4367-baf6-6b2f470e031e",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c34b7864-1a0c-434b-881d-287738acf234",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c863836c-a90c-4250-ae59-2c7ae6f9f4c0",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c92fa783-43e9-4f96-a3df-d362f17e5438",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d2090d74-e057-4139-b71f-7acdc18f3589",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d39fb6b4-2e1d-4d95-a369-50f98806a7c4",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d55f5262-7354-47ec-9985-9bb0b038b0c7",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d940063e-ed25-4a5f-9465-11d7eccb2c4a",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "da76c719-6f1f-46f3-9fa0-523d90e36315",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f04b88be-15f9-468d-8e71-514609aa0188",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f31a53e3-f6bf-4be3-b2b2-126eed09288b",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f4be9f4e-1e36-434d-b03e-c7eb14d628fd",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f8160e69-5eaa-484f-a3dc-f3a01d447bbd",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9aa618d-cd9c-44ba-a788-b814e918a4e4",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9e92d1b-5192-4bb3-bf39-9906c8df0ec9",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb3384f1-4328-429b-8b2e-a2561903f5bf",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc6daf6b-a476-4b89-a21e-6f5845bdd535",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "19ac458d-2f78-426f-b81b-f88d052d71e3",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1bbd72b0-542a-43a8-a58d-52c8b71dc0a5",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e3ff7cd-e072-4586-a534-de1a26e0bbca",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "20f00c6e-6f55-4b6a-965c-50a77227ce9c",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "25a292db-39d3-4e10-bf93-c26eabbd1148",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27842dae-b09b-4e54-a328-e8e27c3b266c",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27a86e28-7273-4294-8e42-00bb36f70353",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ba1d072-0927-41f7-a98f-bb3d21c6de6f",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2c87a287-25eb-4fdc-8417-955d28ed951f",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ec8731e-c9b7-4911-ac7a-04e15942ac93",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3070c5d3-e550-43c4-aa97-c3df1e0996db",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34af8f74-5ff8-429d-9d03-669fdd9c7810",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "39cde27d-33cf-4331-9141-834d30134df7",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3bb79393-0409-43a2-b7b9-8c7690a44d6a",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3ebe3802-0949-4892-ba05-4f557f3a223b",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41b111d7-ac4d-4c7c-b0a6-01dce46c7ab4",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44b765d0-1c2c-4f2b-bca5-df42805d65d9",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "456b0786-091c-4b48-b541-d563b4a891e5",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48750a22-0ffa-40c0-abea-143c3f4886b2",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48988a48-749d-46f2-8e68-2bd5198c33fb",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "49068904-70c9-4850-bfde-d42d66f30318",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "4a723c91-5a3b-4784-9d7b-90af3d99463f",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "50e31668-3e68-4813-8291-3b3d06932fdd",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "51873bfd-09cf-4296-b601-219d9db3674a",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "545d8721-8586-4435-98ca-e91f6ee7d126",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "56156b52-922c-4d62-bedd-7a8b16e2bf2b",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "57244ad3-8949-4d43-810e-4c18117dfd41",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "58098ad3-f76e-4363-bd43-cb6766f25aa2",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "587924bc-8f80-4eed-a7bf-95b3305746c9",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5bbf707b-03b2-4d8e-9352-50fff49b9011",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5fde2400-cf9e-4027-b4d7-2ee23aea9255",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "60c08c15-9cee-4504-b4ac-a29a5451a48e",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "64149198-b6d8-4dab-9316-6917ddbec324",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "651ad68d-b537-4d24-af85-1ae43f61eb83",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67221cb4-e8f5-4d2c-8a78-d523cfce8157",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67ef2835-257f-48f6-917d-35d88dd41395",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7077feb2-4a70-4944-bf0e-bb72ab0644ba",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "72cf503f-b60a-4d63-b094-6ee25ae593a9",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "767d9645-d07f-4b5f-90a7-503e2abc7a77",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "795a9788-d3ed-4f79-9a97-de3d3ecd9bb9",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7be4c1da-3df8-4aa9-a278-78f451875655",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dabec3c-2a52-494b-89dd-e99a8b11abdf",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ff22713-8eee-42f8-972e-7e4ae09ce11d",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "878bf52c-9f0d-4ece-945e-7d86c6ce5077",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "87ec69e7-3ced-49c6-ac4a-dcef49785d17",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "88250946-89f1-4147-a449-c516d17058b6",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8ad621cd-6ab9-4b84-9df6-c25bff44c7f5",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d6f4147-a6d1-4703-a8a8-47a931905de4",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9559b821-e236-46e9-b347-d775de64b8c1",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9777568f-90ce-4330-9bd4-b32c1c699581",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "98557e00-2fd2-43a5-9cbb-2df14e7b052c",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9b59cf95-7f96-42a0-9c30-a506e69be444",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a0b9c51b-4433-40e0-ba0c-ac472561b075",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a60706cc-0f86-4ab8-bacd-75980e59f1bc",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b02af93f-cc10-4398-8dfe-7d3e34fb5be8",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b127678b-a31d-415c-942f-585bec2d7b69",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b16e357e-29fe-418d-a110-1fff0aefa00a",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b7a7802c-c684-46d8-8f60-efecb2f5fe60",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b92a5f61-da4d-4842-8780-aeb12ecc0ccb",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ba8daa90-092c-4831-b1d1-820f866b8fa0",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bc42ee23-5e48-4fd2-a91d-1c7e27e82f6d",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bdf1e0dd-70d2-48b9-8713-f6809d3a25c0",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "be07d024-ef2d-4367-baf6-6b2f470e031e",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c34b7864-1a0c-434b-881d-287738acf234",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c863836c-a90c-4250-ae59-2c7ae6f9f4c0",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c92fa783-43e9-4f96-a3df-d362f17e5438",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d2090d74-e057-4139-b71f-7acdc18f3589",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d39fb6b4-2e1d-4d95-a369-50f98806a7c4",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d55f5262-7354-47ec-9985-9bb0b038b0c7",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d940063e-ed25-4a5f-9465-11d7eccb2c4a",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "da76c719-6f1f-46f3-9fa0-523d90e36315",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "f04b88be-15f9-468d-8e71-514609aa0188",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f31a53e3-f6bf-4be3-b2b2-126eed09288b",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f4be9f4e-1e36-434d-b03e-c7eb14d628fd",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f8160e69-5eaa-484f-a3dc-f3a01d447bbd",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9aa618d-cd9c-44ba-a788-b814e918a4e4",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9e92d1b-5192-4bb3-bf39-9906c8df0ec9",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "fb3384f1-4328-429b-8b2e-a2561903f5bf",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc6daf6b-a476-4b89-a21e-6f5845bdd535",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "19ac458d-2f78-426f-b81b-f88d052d71e3",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1bbd72b0-542a-43a8-a58d-52c8b71dc0a5",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e3ff7cd-e072-4586-a534-de1a26e0bbca",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "20f00c6e-6f55-4b6a-965c-50a77227ce9c",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "25a292db-39d3-4e10-bf93-c26eabbd1148",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27842dae-b09b-4e54-a328-e8e27c3b266c",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27a86e28-7273-4294-8e42-00bb36f70353",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ba1d072-0927-41f7-a98f-bb3d21c6de6f",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2c87a287-25eb-4fdc-8417-955d28ed951f",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 8,
+    "cited": null
+   },
+   {
+    "entity_id": "2ec8731e-c9b7-4911-ac7a-04e15942ac93",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3070c5d3-e550-43c4-aa97-c3df1e0996db",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34af8f74-5ff8-429d-9d03-669fdd9c7810",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "39cde27d-33cf-4331-9141-834d30134df7",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3bb79393-0409-43a2-b7b9-8c7690a44d6a",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3ebe3802-0949-4892-ba05-4f557f3a223b",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41b111d7-ac4d-4c7c-b0a6-01dce46c7ab4",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44b765d0-1c2c-4f2b-bca5-df42805d65d9",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "456b0786-091c-4b48-b541-d563b4a891e5",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48750a22-0ffa-40c0-abea-143c3f4886b2",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48988a48-749d-46f2-8e68-2bd5198c33fb",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 6.33,
+    "cited": null
+   },
+   {
+    "entity_id": "49068904-70c9-4850-bfde-d42d66f30318",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4a723c91-5a3b-4784-9d7b-90af3d99463f",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "50e31668-3e68-4813-8291-3b3d06932fdd",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "51873bfd-09cf-4296-b601-219d9db3674a",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "545d8721-8586-4435-98ca-e91f6ee7d126",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "56156b52-922c-4d62-bedd-7a8b16e2bf2b",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "57244ad3-8949-4d43-810e-4c18117dfd41",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "58098ad3-f76e-4363-bd43-cb6766f25aa2",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "587924bc-8f80-4eed-a7bf-95b3305746c9",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "5bbf707b-03b2-4d8e-9352-50fff49b9011",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5fde2400-cf9e-4027-b4d7-2ee23aea9255",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "60c08c15-9cee-4504-b4ac-a29a5451a48e",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "64149198-b6d8-4dab-9316-6917ddbec324",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "651ad68d-b537-4d24-af85-1ae43f61eb83",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67221cb4-e8f5-4d2c-8a78-d523cfce8157",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67ef2835-257f-48f6-917d-35d88dd41395",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7077feb2-4a70-4944-bf0e-bb72ab0644ba",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "72cf503f-b60a-4d63-b094-6ee25ae593a9",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "767d9645-d07f-4b5f-90a7-503e2abc7a77",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "795a9788-d3ed-4f79-9a97-de3d3ecd9bb9",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "7be4c1da-3df8-4aa9-a278-78f451875655",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dabec3c-2a52-494b-89dd-e99a8b11abdf",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ff22713-8eee-42f8-972e-7e4ae09ce11d",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "878bf52c-9f0d-4ece-945e-7d86c6ce5077",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "87ec69e7-3ced-49c6-ac4a-dcef49785d17",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4.75,
+    "cited": null
+   },
+   {
+    "entity_id": "88250946-89f1-4147-a449-c516d17058b6",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8ad621cd-6ab9-4b84-9df6-c25bff44c7f5",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d6f4147-a6d1-4703-a8a8-47a931905de4",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "9559b821-e236-46e9-b347-d775de64b8c1",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9777568f-90ce-4330-9bd4-b32c1c699581",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "98557e00-2fd2-43a5-9cbb-2df14e7b052c",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9b59cf95-7f96-42a0-9c30-a506e69be444",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "a0b9c51b-4433-40e0-ba0c-ac472561b075",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a60706cc-0f86-4ab8-bacd-75980e59f1bc",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b02af93f-cc10-4398-8dfe-7d3e34fb5be8",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b127678b-a31d-415c-942f-585bec2d7b69",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b16e357e-29fe-418d-a110-1fff0aefa00a",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b7a7802c-c684-46d8-8f60-efecb2f5fe60",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b92a5f61-da4d-4842-8780-aeb12ecc0ccb",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ba8daa90-092c-4831-b1d1-820f866b8fa0",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bc42ee23-5e48-4fd2-a91d-1c7e27e82f6d",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bdf1e0dd-70d2-48b9-8713-f6809d3a25c0",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "be07d024-ef2d-4367-baf6-6b2f470e031e",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c34b7864-1a0c-434b-881d-287738acf234",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c863836c-a90c-4250-ae59-2c7ae6f9f4c0",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c92fa783-43e9-4f96-a3df-d362f17e5438",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "d2090d74-e057-4139-b71f-7acdc18f3589",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d39fb6b4-2e1d-4d95-a369-50f98806a7c4",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "d55f5262-7354-47ec-9985-9bb0b038b0c7",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d940063e-ed25-4a5f-9465-11d7eccb2c4a",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 8,
+    "cited": null
+   },
+   {
+    "entity_id": "da76c719-6f1f-46f3-9fa0-523d90e36315",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "f04b88be-15f9-468d-8e71-514609aa0188",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f31a53e3-f6bf-4be3-b2b2-126eed09288b",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f4be9f4e-1e36-434d-b03e-c7eb14d628fd",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f8160e69-5eaa-484f-a3dc-f3a01d447bbd",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 4.5,
+    "cited": null
+   },
+   {
+    "entity_id": "f9aa618d-cd9c-44ba-a788-b814e918a4e4",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9e92d1b-5192-4bb3-bf39-9906c8df0ec9",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb3384f1-4328-429b-8b2e-a2561903f5bf",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc6daf6b-a476-4b89-a21e-6f5845bdd535",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "19ac458d-2f78-426f-b81b-f88d052d71e3",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1bbd72b0-542a-43a8-a58d-52c8b71dc0a5",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "1e3ff7cd-e072-4586-a534-de1a26e0bbca",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "20f00c6e-6f55-4b6a-965c-50a77227ce9c",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "25a292db-39d3-4e10-bf93-c26eabbd1148",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27842dae-b09b-4e54-a328-e8e27c3b266c",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 8,
+    "cited": null
+   },
+   {
+    "entity_id": "27a86e28-7273-4294-8e42-00bb36f70353",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ba1d072-0927-41f7-a98f-bb3d21c6de6f",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 5.25,
+    "cited": null
+   },
+   {
+    "entity_id": "2c87a287-25eb-4fdc-8417-955d28ed951f",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 11,
+    "cited": null
+   },
+   {
+    "entity_id": "2ec8731e-c9b7-4911-ac7a-04e15942ac93",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3070c5d3-e550-43c4-aa97-c3df1e0996db",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "34af8f74-5ff8-429d-9d03-669fdd9c7810",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "39cde27d-33cf-4331-9141-834d30134df7",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3bb79393-0409-43a2-b7b9-8c7690a44d6a",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3ebe3802-0949-4892-ba05-4f557f3a223b",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41b111d7-ac4d-4c7c-b0a6-01dce46c7ab4",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44b765d0-1c2c-4f2b-bca5-df42805d65d9",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 10,
+    "cited": null
+   },
+   {
+    "entity_id": "456b0786-091c-4b48-b541-d563b4a891e5",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 10,
+    "cited": null
+   },
+   {
+    "entity_id": "48750a22-0ffa-40c0-abea-143c3f4886b2",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48988a48-749d-46f2-8e68-2bd5198c33fb",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49068904-70c9-4850-bfde-d42d66f30318",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4a723c91-5a3b-4784-9d7b-90af3d99463f",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "50e31668-3e68-4813-8291-3b3d06932fdd",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "51873bfd-09cf-4296-b601-219d9db3674a",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "545d8721-8586-4435-98ca-e91f6ee7d126",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "56156b52-922c-4d62-bedd-7a8b16e2bf2b",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "57244ad3-8949-4d43-810e-4c18117dfd41",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "58098ad3-f76e-4363-bd43-cb6766f25aa2",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "587924bc-8f80-4eed-a7bf-95b3305746c9",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 7.67,
+    "cited": null
+   },
+   {
+    "entity_id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.5,
+    "cited": null
+   },
+   {
+    "entity_id": "5bbf707b-03b2-4d8e-9352-50fff49b9011",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5fde2400-cf9e-4027-b4d7-2ee23aea9255",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "60c08c15-9cee-4504-b4ac-a29a5451a48e",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "64149198-b6d8-4dab-9316-6917ddbec324",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4.5,
+    "cited": null
+   },
+   {
+    "entity_id": "651ad68d-b537-4d24-af85-1ae43f61eb83",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67221cb4-e8f5-4d2c-8a78-d523cfce8157",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67ef2835-257f-48f6-917d-35d88dd41395",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7077feb2-4a70-4944-bf0e-bb72ab0644ba",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "72cf503f-b60a-4d63-b094-6ee25ae593a9",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "767d9645-d07f-4b5f-90a7-503e2abc7a77",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 10,
+    "cited": null
+   },
+   {
+    "entity_id": "795a9788-d3ed-4f79-9a97-de3d3ecd9bb9",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7be4c1da-3df8-4aa9-a278-78f451875655",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dabec3c-2a52-494b-89dd-e99a8b11abdf",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7ff22713-8eee-42f8-972e-7e4ae09ce11d",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4.75,
+    "cited": null
+   },
+   {
+    "entity_id": "878bf52c-9f0d-4ece-945e-7d86c6ce5077",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "87ec69e7-3ced-49c6-ac4a-dcef49785d17",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88250946-89f1-4147-a449-c516d17058b6",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8ad621cd-6ab9-4b84-9df6-c25bff44c7f5",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d6f4147-a6d1-4703-a8a8-47a931905de4",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 7.25,
+    "cited": null
+   },
+   {
+    "entity_id": "9559b821-e236-46e9-b347-d775de64b8c1",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9777568f-90ce-4330-9bd4-b32c1c699581",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "98557e00-2fd2-43a5-9cbb-2df14e7b052c",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.75,
+    "cited": null
+   },
+   {
+    "entity_id": "9b59cf95-7f96-42a0-9c30-a506e69be444",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a0b9c51b-4433-40e0-ba0c-ac472561b075",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a60706cc-0f86-4ab8-bacd-75980e59f1bc",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b02af93f-cc10-4398-8dfe-7d3e34fb5be8",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b127678b-a31d-415c-942f-585bec2d7b69",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b16e357e-29fe-418d-a110-1fff0aefa00a",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b7a7802c-c684-46d8-8f60-efecb2f5fe60",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b92a5f61-da4d-4842-8780-aeb12ecc0ccb",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ba8daa90-092c-4831-b1d1-820f866b8fa0",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bc42ee23-5e48-4fd2-a91d-1c7e27e82f6d",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bdf1e0dd-70d2-48b9-8713-f6809d3a25c0",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "be07d024-ef2d-4367-baf6-6b2f470e031e",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c34b7864-1a0c-434b-881d-287738acf234",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c863836c-a90c-4250-ae59-2c7ae6f9f4c0",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c92fa783-43e9-4f96-a3df-d362f17e5438",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d2090d74-e057-4139-b71f-7acdc18f3589",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d39fb6b4-2e1d-4d95-a369-50f98806a7c4",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d55f5262-7354-47ec-9985-9bb0b038b0c7",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d940063e-ed25-4a5f-9465-11d7eccb2c4a",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "da76c719-6f1f-46f3-9fa0-523d90e36315",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f04b88be-15f9-468d-8e71-514609aa0188",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f31a53e3-f6bf-4be3-b2b2-126eed09288b",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f4be9f4e-1e36-434d-b03e-c7eb14d628fd",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f8160e69-5eaa-484f-a3dc-f3a01d447bbd",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9aa618d-cd9c-44ba-a788-b814e918a4e4",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9e92d1b-5192-4bb3-bf39-9906c8df0ec9",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb3384f1-4328-429b-8b2e-a2561903f5bf",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc6daf6b-a476-4b89-a21e-6f5845bdd535",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "19ac458d-2f78-426f-b81b-f88d052d71e3",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "1bbd72b0-542a-43a8-a58d-52c8b71dc0a5",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1e3ff7cd-e072-4586-a534-de1a26e0bbca",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "20f00c6e-6f55-4b6a-965c-50a77227ce9c",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "25a292db-39d3-4e10-bf93-c26eabbd1148",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27842dae-b09b-4e54-a328-e8e27c3b266c",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27a86e28-7273-4294-8e42-00bb36f70353",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ba1d072-0927-41f7-a98f-bb3d21c6de6f",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2c87a287-25eb-4fdc-8417-955d28ed951f",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "2ec8731e-c9b7-4911-ac7a-04e15942ac93",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3070c5d3-e550-43c4-aa97-c3df1e0996db",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "34af8f74-5ff8-429d-9d03-669fdd9c7810",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "39cde27d-33cf-4331-9141-834d30134df7",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3bb79393-0409-43a2-b7b9-8c7690a44d6a",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3ebe3802-0949-4892-ba05-4f557f3a223b",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "41b111d7-ac4d-4c7c-b0a6-01dce46c7ab4",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "44b765d0-1c2c-4f2b-bca5-df42805d65d9",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "456b0786-091c-4b48-b541-d563b4a891e5",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "48750a22-0ffa-40c0-abea-143c3f4886b2",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "48988a48-749d-46f2-8e68-2bd5198c33fb",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49068904-70c9-4850-bfde-d42d66f30318",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4a723c91-5a3b-4784-9d7b-90af3d99463f",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "50e31668-3e68-4813-8291-3b3d06932fdd",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "51873bfd-09cf-4296-b601-219d9db3674a",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "545d8721-8586-4435-98ca-e91f6ee7d126",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "56156b52-922c-4d62-bedd-7a8b16e2bf2b",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "57244ad3-8949-4d43-810e-4c18117dfd41",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 4.5,
+    "cited": null
+   },
+   {
+    "entity_id": "58098ad3-f76e-4363-bd43-cb6766f25aa2",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "587924bc-8f80-4eed-a7bf-95b3305746c9",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "5bbf707b-03b2-4d8e-9352-50fff49b9011",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5fde2400-cf9e-4027-b4d7-2ee23aea9255",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "60c08c15-9cee-4504-b4ac-a29a5451a48e",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "64149198-b6d8-4dab-9316-6917ddbec324",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "651ad68d-b537-4d24-af85-1ae43f61eb83",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67221cb4-e8f5-4d2c-8a78-d523cfce8157",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "67ef2835-257f-48f6-917d-35d88dd41395",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7077feb2-4a70-4944-bf0e-bb72ab0644ba",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "72cf503f-b60a-4d63-b094-6ee25ae593a9",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "767d9645-d07f-4b5f-90a7-503e2abc7a77",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "795a9788-d3ed-4f79-9a97-de3d3ecd9bb9",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7be4c1da-3df8-4aa9-a278-78f451875655",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7dabec3c-2a52-494b-89dd-e99a8b11abdf",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "7ff22713-8eee-42f8-972e-7e4ae09ce11d",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "878bf52c-9f0d-4ece-945e-7d86c6ce5077",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "87ec69e7-3ced-49c6-ac4a-dcef49785d17",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "88250946-89f1-4147-a449-c516d17058b6",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8ad621cd-6ab9-4b84-9df6-c25bff44c7f5",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8d6f4147-a6d1-4703-a8a8-47a931905de4",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9559b821-e236-46e9-b347-d775de64b8c1",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "9777568f-90ce-4330-9bd4-b32c1c699581",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "98557e00-2fd2-43a5-9cbb-2df14e7b052c",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "9b59cf95-7f96-42a0-9c30-a506e69be444",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a0b9c51b-4433-40e0-ba0c-ac472561b075",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a60706cc-0f86-4ab8-bacd-75980e59f1bc",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b02af93f-cc10-4398-8dfe-7d3e34fb5be8",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "b127678b-a31d-415c-942f-585bec2d7b69",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b16e357e-29fe-418d-a110-1fff0aefa00a",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b7a7802c-c684-46d8-8f60-efecb2f5fe60",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "b92a5f61-da4d-4842-8780-aeb12ecc0ccb",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ba8daa90-092c-4831-b1d1-820f866b8fa0",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bc42ee23-5e48-4fd2-a91d-1c7e27e82f6d",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "bdf1e0dd-70d2-48b9-8713-f6809d3a25c0",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "be07d024-ef2d-4367-baf6-6b2f470e031e",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c34b7864-1a0c-434b-881d-287738acf234",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c863836c-a90c-4250-ae59-2c7ae6f9f4c0",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "c92fa783-43e9-4f96-a3df-d362f17e5438",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d2090d74-e057-4139-b71f-7acdc18f3589",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d39fb6b4-2e1d-4d95-a369-50f98806a7c4",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d55f5262-7354-47ec-9985-9bb0b038b0c7",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d940063e-ed25-4a5f-9465-11d7eccb2c4a",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "da76c719-6f1f-46f3-9fa0-523d90e36315",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f04b88be-15f9-468d-8e71-514609aa0188",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f31a53e3-f6bf-4be3-b2b2-126eed09288b",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f4be9f4e-1e36-434d-b03e-c7eb14d628fd",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 2.33,
+    "cited": null
+   },
+   {
+    "entity_id": "f8160e69-5eaa-484f-a3dc-f3a01d447bbd",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9aa618d-cd9c-44ba-a788-b814e918a4e4",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f9e92d1b-5192-4bb3-bf39-9906c8df0ec9",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fb3384f1-4328-429b-8b2e-a2561903f5bf",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc6daf6b-a476-4b89-a21e-6f5845bdd535",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   }
+  ]
+ },
+ "entities": [
+  {
+   "id": "1bbd72b0-542a-43a8-a58d-52c8b71dc0a5",
+   "slug": "국가대표안마센터-부천점-gg-bucheon",
+   "name": "국가대표안마센터 부천점"
+  },
+  {
+   "id": "25a292db-39d3-4e10-bf93-c26eabbd1148",
+   "slug": "타이락-gg-bucheon",
+   "name": "타이락"
+  },
+  {
+   "id": "27842dae-b09b-4e54-a328-e8e27c3b266c",
+   "slug": "더풋샵마사지-부천송내역점-gg-bucheon",
+   "name": "더풋샵마사지 부천송내역점"
+  },
+  {
+   "id": "2ba1d072-0927-41f7-a98f-bb3d21c6de6f",
+   "slug": "가인미가-부천상동역점-gg-bucheon",
+   "name": "가인미가 부천상동역점"
+  },
+  {
+   "id": "2c87a287-25eb-4fdc-8417-955d28ed951f",
+   "slug": "네이버-예약-gg-bucheon",
+   "name": "네이버 예약"
+  },
+  {
+   "id": "2ec8731e-c9b7-4911-ac7a-04e15942ac93",
+   "slug": "토이앤아로마-gg-bucheon",
+   "name": "토이앤아로마"
+  },
+  {
+   "id": "34af8f74-5ff8-429d-9d03-669fdd9c7810",
+   "slug": "힐리-gg-bucheon",
+   "name": "힐리"
+  },
+  {
+   "id": "3bb79393-0409-43a2-b7b9-8c7690a44d6a",
+   "slug": "스타벅스-스파-gg-bucheon",
+   "name": "스타벅스 스파"
+  },
+  {
+   "id": "41b111d7-ac4d-4c7c-b0a6-01dce46c7ab4",
+   "slug": "마짱-gg-bucheon",
+   "name": "마짱"
+  },
+  {
+   "id": "456b0786-091c-4b48-b541-d563b4a891e5",
+   "slug": "황족마사지-gg-bucheon",
+   "name": "황족마사지"
+  },
+  {
+   "id": "48988a48-749d-46f2-8e68-2bd5198c33fb",
+   "slug": "탑시크릿-gg-bucheon",
+   "name": "탑시크릿"
+  },
+  {
+   "id": "544ae8d3-19e6-4c9f-a905-06d008476f40",
+   "slug": "더하노이풋앤바디-신중동역점-gg-bucheon",
+   "name": "더하노이풋앤바디 신중동역점"
+  },
+  {
+   "id": "56156b52-922c-4d62-bedd-7a8b16e2bf2b",
+   "slug": "마사지연구소-gg-bucheon",
+   "name": "마사지연구소"
+  },
+  {
+   "id": "57244ad3-8949-4d43-810e-4c18117dfd41",
+   "slug": "상동역-마사지-명손-부천점-gg-bucheon",
+   "name": "상동역 마사지 명손 부천점"
+  },
+  {
+   "id": "58098ad3-f76e-4363-bd43-cb6766f25aa2",
+   "slug": "드엘르테라피-gg-bucheon",
+   "name": "드엘르테라피"
+  },
+  {
+   "id": "587924bc-8f80-4eed-a7bf-95b3305746c9",
+   "slug": "결이고은-부천상동점-gg-bucheon",
+   "name": "결이고은 부천상동점"
+  },
+  {
+   "id": "5bb28579-af35-42de-8c0c-7ce0b4cf2f81",
+   "slug": "참손길지압마사지힐링센터-부천점-gg-bucheon",
+   "name": "참손길지압마사지힐링센터 부천점"
+  },
+  {
+   "id": "5fde2400-cf9e-4027-b4d7-2ee23aea9255",
+   "slug": "엄지손-gg-bucheon",
+   "name": "엄지손"
+  },
+  {
+   "id": "64149198-b6d8-4dab-9316-6917ddbec324",
+   "slug": "더풋샵-부천시청점-gg-bucheon",
+   "name": "더풋샵 부천시청점"
+  },
+  {
+   "id": "67221cb4-e8f5-4d2c-8a78-d523cfce8157",
+   "slug": "순수테라피-gg-bucheon",
+   "name": "순수테라피"
+  },
+  {
+   "id": "67ef2835-257f-48f6-917d-35d88dd41395",
+   "slug": "블랑테라피-왁싱-gg-bucheon",
+   "name": "블랑테라피 & 왁싱"
+  },
+  {
+   "id": "7a0a4548-718c-4137-831c-5b04f92b7ca8",
+   "slug": "영스테라피-gg-bucheon",
+   "name": "영스테라피"
+  },
+  {
+   "id": "7be4c1da-3df8-4aa9-a278-78f451875655",
+   "slug": "파타야-gg-bucheon",
+   "name": "파타야"
+  },
+  {
+   "id": "7dabec3c-2a52-494b-89dd-e99a8b11abdf",
+   "slug": "올풋샵마사지-gg-bucheon",
+   "name": "올풋샵마사지"
+  },
+  {
+   "id": "7ff22713-8eee-42f8-972e-7e4ae09ce11d",
+   "slug": "올풋샵-마사지-부천중동점-gg-bucheon",
+   "name": "올풋샵 마사지 부천중동점"
+  },
+  {
+   "id": "87ec69e7-3ced-49c6-ac4a-dcef49785d17",
+   "slug": "블랑스웨디시-왁싱-gg-bucheon",
+   "name": "블랑스웨디시&왁싱"
+  },
+  {
+   "id": "8d6f4147-a6d1-4703-a8a8-47a931905de4",
+   "slug": "더풋샵마사지-부천상동역점-gg-bucheon",
+   "name": "더풋샵마사지 부천상동역점"
+  },
+  {
+   "id": "9777568f-90ce-4330-9bd4-b32c1c699581",
+   "slug": "제이테라피-gg-bucheon",
+   "name": "제이테라피"
+  },
+  {
+   "id": "98557e00-2fd2-43a5-9cbb-2df14e7b052c",
+   "slug": "진심을다한-마사지-스파-부천중동점-gg-bucheon",
+   "name": "진심을다한 마사지&스파 부천중동점"
+  },
+  {
+   "id": "a0b9c51b-4433-40e0-ba0c-ac472561b075",
+   "slug": "말캉스웨디시-gg-bucheon",
+   "name": "말캉스웨디시"
+  },
+  {
+   "id": "a60706cc-0f86-4ab8-bacd-75980e59f1bc",
+   "slug": "구름스웨디시-부천-gg-bucheon",
+   "name": "구름스웨디시(부천)"
+  },
+  {
+   "id": "b16e357e-29fe-418d-a110-1fff0aefa00a",
+   "slug": "마사지가이드-gg-bucheon",
+   "name": "마사지가이드"
+  },
+  {
+   "id": "ba8daa90-092c-4831-b1d1-820f866b8fa0",
+   "slug": "더풋샵-송내점-gg-bucheon",
+   "name": "더풋샵 송내점"
+  },
+  {
+   "id": "bdf1e0dd-70d2-48b9-8713-f6809d3a25c0",
+   "slug": "오디풋샵-gg-bucheon",
+   "name": "오디풋샵"
+  },
+  {
+   "id": "be07d024-ef2d-4367-baf6-6b2f470e031e",
+   "slug": "수기명가-gg-bucheon",
+   "name": "수기명가"
+  },
+  {
+   "id": "c863836c-a90c-4250-ae59-2c7ae6f9f4c0",
+   "slug": "미플-부천상동소풍점-gg-bucheon",
+   "name": "미플 부천상동소풍점"
+  },
+  {
+   "id": "da76c719-6f1f-46f3-9fa0-523d90e36315",
+   "slug": "건마시티-gg-bucheon",
+   "name": "건마시티"
+  },
+  {
+   "id": "e363b5d3-0a4c-47a7-9fbe-fce673d709c4",
+   "slug": "약손부천-gg-bucheon",
+   "name": "약손부천"
+  },
+  {
+   "id": "f4be9f4e-1e36-434d-b03e-c7eb14d628fd",
+   "slug": "아비풋샵-gg-bucheon",
+   "name": "아비풋샵"
+  },
+  {
+   "id": "f8160e69-5eaa-484f-a3dc-f3a01d447bbd",
+   "slug": "힐링휴마사지-gg-bucheon",
+   "name": "힐링휴마사지"
+  },
+  {
+   "id": "fb3384f1-4328-429b-8b2e-a2561903f5bf",
+   "slug": "마맵-gg-bucheon",
+   "name": "마맵"
+  },
+  {
+   "id": "19ac458d-2f78-426f-b81b-f88d052d71e3",
+   "slug": "약손바디케어-gg-bucheon",
+   "name": "약손바디케어"
+  },
+  {
+   "id": "1e3ff7cd-e072-4586-a534-de1a26e0bbca",
+   "slug": "부천황실마사지-gg-bucheon",
+   "name": "부천황실마사지"
+  },
+  {
+   "id": "20f00c6e-6f55-4b6a-965c-50a77227ce9c",
+   "slug": "손지희수기테라피-gg-bucheon",
+   "name": "손지희수기테라피"
+  },
+  {
+   "id": "27a86e28-7273-4294-8e42-00bb36f70353",
+   "slug": "마마프-gg-bucheon",
+   "name": "마마프"
+  },
+  {
+   "id": "3070c5d3-e550-43c4-aa97-c3df1e0996db",
+   "slug": "foot샵-gg-bucheon",
+   "name": "Foot샵"
+  },
+  {
+   "id": "39cde27d-33cf-4331-9141-834d30134df7",
+   "slug": "미소-체형관리-gg-bucheon",
+   "name": "미소 체형관리"
+  },
+  {
+   "id": "3ebe3802-0949-4892-ba05-4f557f3a223b",
+   "slug": "1인샵-채원-gg-bucheon",
+   "name": "1인샵 채원"
+  },
+  {
+   "id": "44b765d0-1c2c-4f2b-bca5-df42805d65d9",
+   "slug": "힐링휴마사지-부천역점-gg-bucheon",
+   "name": "힐링휴마사지 부천역점"
+  },
+  {
+   "id": "48750a22-0ffa-40c0-abea-143c3f4886b2",
+   "slug": "건마에반하다-gg-bucheon",
+   "name": "건마에반하다"
+  },
+  {
+   "id": "49068904-70c9-4850-bfde-d42d66f30318",
+   "slug": "스파바움-gg-bucheon",
+   "name": "스파바움"
+  },
+  {
+   "id": "4a723c91-5a3b-4784-9d7b-90af3d99463f",
+   "slug": "콘타이-gg-bucheon",
+   "name": "콘타이"
+  },
+  {
+   "id": "50e31668-3e68-4813-8291-3b3d06932fdd",
+   "slug": "청담더데이-부천-gg-bucheon",
+   "name": "청담더데이(부천)"
+  },
+  {
+   "id": "51873bfd-09cf-4296-b601-219d9db3674a",
+   "slug": "웨이브-gg-bucheon",
+   "name": "웨이브"
+  },
+  {
+   "id": "545d8721-8586-4435-98ca-e91f6ee7d126",
+   "slug": "더풋샵-gg-bucheon",
+   "name": "더풋샵"
+  },
+  {
+   "id": "5bbf707b-03b2-4d8e-9352-50fff49b9011",
+   "slug": "아트스웨디시-gg-bucheon",
+   "name": "아트스웨디시"
+  },
+  {
+   "id": "60c08c15-9cee-4504-b4ac-a29a5451a48e",
+   "slug": "b1수테라피-gg-bucheon",
+   "name": "B1수테라피"
+  },
+  {
+   "id": "651ad68d-b537-4d24-af85-1ae43f61eb83",
+   "slug": "뷰스웨디시-gg-bucheon",
+   "name": "뷰스웨디시"
+  },
+  {
+   "id": "7077feb2-4a70-4944-bf0e-bb72ab0644ba",
+   "slug": "온에스테틱-부천점-gg-bucheon",
+   "name": "온에스테틱 부천점"
+  },
+  {
+   "id": "72cf503f-b60a-4d63-b094-6ee25ae593a9",
+   "slug": "오힐링테라피-gg-bucheon",
+   "name": "오힐링테라피"
+  },
+  {
+   "id": "767d9645-d07f-4b5f-90a7-503e2abc7a77",
+   "slug": "황제풋샵마사지-gg-bucheon",
+   "name": "황제풋샵마사지"
+  },
+  {
+   "id": "795a9788-d3ed-4f79-9a97-de3d3ecd9bb9",
+   "slug": "도원마사지-gg-bucheon",
+   "name": "도원마사지"
+  },
+  {
+   "id": "878bf52c-9f0d-4ece-945e-7d86c6ce5077",
+   "slug": "1인샵-조이-gg-bucheon",
+   "name": "1인샵 조이"
+  },
+  {
+   "id": "88250946-89f1-4147-a449-c516d17058b6",
+   "slug": "말캉테라피-gg-bucheon",
+   "name": "말캉테라피"
+  },
+  {
+   "id": "8ad621cd-6ab9-4b84-9df6-c25bff44c7f5",
+   "slug": "청담테라피-gg-bucheon",
+   "name": "청담테라피"
+  },
+  {
+   "id": "9559b821-e236-46e9-b347-d775de64b8c1",
+   "slug": "데이지-테라피-gg-bucheon",
+   "name": "데이지 테라피"
+  },
+  {
+   "id": "9b59cf95-7f96-42a0-9c30-a506e69be444",
+   "slug": "약손명가-부천점-gg-bucheon",
+   "name": "약손명가 부천점"
+  },
+  {
+   "id": "b02af93f-cc10-4398-8dfe-7d3e34fb5be8",
+   "slug": "아로마힐링-gg-bucheon",
+   "name": "아로마힐링"
+  },
+  {
+   "id": "b127678b-a31d-415c-942f-585bec2d7b69",
+   "slug": "땡스테라피-gg-bucheon",
+   "name": "땡스테라피"
+  },
+  {
+   "id": "b7a7802c-c684-46d8-8f60-efecb2f5fe60",
+   "slug": "바른케어-부천점-gg-bucheon",
+   "name": "바른케어 부천점"
+  },
+  {
+   "id": "b92a5f61-da4d-4842-8780-aeb12ecc0ccb",
+   "slug": "상동-심쿵스웨디시-gg-bucheon",
+   "name": "상동 심쿵스웨디시"
+  },
+  {
+   "id": "bc42ee23-5e48-4fd2-a91d-1c7e27e82f6d",
+   "slug": "킹타이-gg-bucheon",
+   "name": "킹타이"
+  },
+  {
+   "id": "c34b7864-1a0c-434b-881d-287738acf234",
+   "slug": "네이버안마원-중동-gg-bucheon",
+   "name": "네이버안마원(중동)"
+  },
+  {
+   "id": "c92fa783-43e9-4f96-a3df-d362f17e5438",
+   "slug": "부천-마사지-전문점-탑시크릿-gg-bucheon",
+   "name": "부천 마사지 전문점 : 탑시크릿"
+  },
+  {
+   "id": "d2090d74-e057-4139-b71f-7acdc18f3589",
+   "slug": "오후의힐링-gg-bucheon",
+   "name": "오후의힐링"
+  },
+  {
+   "id": "d39fb6b4-2e1d-4d95-a369-50f98806a7c4",
+   "slug": "파타야태국마사지-gg-bucheon",
+   "name": "파타야태국마사지"
+  },
+  {
+   "id": "d55f5262-7354-47ec-9985-9bb0b038b0c7",
+   "slug": "마캉스-gg-bucheon",
+   "name": "마캉스"
+  },
+  {
+   "id": "d940063e-ed25-4a5f-9465-11d7eccb2c4a",
+   "slug": "로얄스파-gg-bucheon",
+   "name": "로얄스파"
+  },
+  {
+   "id": "f04b88be-15f9-468d-8e71-514609aa0188",
+   "slug": "네이버안마원-부천-마사지-업체-gg-bucheon",
+   "name": "네이버안마원 (부천 마사지 업체)"
+  },
+  {
+   "id": "f31a53e3-f6bf-4be3-b2b2-126eed09288b",
+   "slug": "캄타이마사지-gg-bucheon",
+   "name": "캄타이마사지"
+  },
+  {
+   "id": "f9aa618d-cd9c-44ba-a788-b814e918a4e4",
+   "slug": "해피안마원-gg-bucheon",
+   "name": "해피안마원"
+  },
+  {
+   "id": "f9e92d1b-5192-4bb3-bf39-9906c8df0ec9",
+   "slug": "부천자생한방병원-gg-bucheon",
+   "name": "부천자생한방병원"
+  },
+  {
+   "id": "fc6daf6b-a476-4b89-a21e-6f5845bdd535",
+   "slug": "달콤타이-gg-bucheon",
+   "name": "달콤타이"
+  }
+ ]
+}

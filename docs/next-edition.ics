@@ -1,12 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//bucheon-nae-1wi//KO
+PRODID:-//ai-verify-bucheon//KO
 BEGIN:VEVENT
-UID:genrank-bucheon-next-edition-20261227@bucheon-nae-1wi
+UID:genrank-bucheon-next-edition-20261227@ai-verify-bucheon
 DTSTAMP:20261225T000000Z
 DTSTART:20261226T150000Z
 DTEND:20261226T153000Z
 SUMMARY:GenRank 부천 새 판 나오는 날 (2026-53주)
-DESCRIPTION:GenRank.com 한국어 지수 새 판이 일요일 00:00 KST에 나옵니다. 부천 내 순위 https://www.genrank.com/ko-kr/r/gg-bucheon
+DESCRIPTION:GenRank.com 한국어 지수 새 판이 일요일 00:00 KST에 나옵니다. AI 추천 검증실 부천 https://www.genrank.com/ko-kr/r/gg-bucheon
 END:VEVENT
 END:VCALENDAR

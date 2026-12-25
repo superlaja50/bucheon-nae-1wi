@@ -1,0 +1,2672 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "regional",
+  "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-25T01:52:27.642Z"
+ },
+ "question": {
+  "id": "47302c6b-4f8f-464d-83cd-64cefd2394ff",
+  "slug": "services-health-plastic-surgery--gg-bucheon",
+  "text": "부천 성형외과 추천해 줘",
+  "status": "active",
+  "replaced_by": null,
+  "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+  "intent": "best",
+  "topic": null,
+  "categories": [
+   "services-health-plastic-surgery"
+  ]
+ },
+ "week_start": "2026-12-20",
+ "methodology_version": "7.2",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic",
+   "weight": 0.13,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google",
+   "weight": 0.12,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI",
+   "weight": 0.18,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "provider": "Google",
+   "weight": 0.13,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "provider": "Naver",
+   "weight": 0.11,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "provider": "Naver",
+   "weight": 0.33,
+   "web_search": true,
+   "collection": "api"
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "measured_at": "2026-12-19T19:24:05.182+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서 성형외과를 찾을 때 참고할 만한 곳을 정리해 드릴게요. 다만 아래 목록은 병원 검색 사이트와 블로그 정보를 모은 것이라, 의료 품질을 보증하는 평가는 아닙니다.\n\n**1. 원미구 추천 목록 (2025년 9월 기사, 오래된 정보일 수 있음)**\n- **예쁜세상성형외과의원** (상동로 87, 032-324-2255): 방문자 리뷰 215건, 블로그 리뷰 605건이 집계되어 있습니다. 예쁜세상성형외과의원 | 경기도 부천시 원미구 상동로 87 | 032-324-2255 | 215/605\n- **부천더성형외과의원** (길주로 91, 032-322-5512): 리뷰가 가장 많은 편입니다(방문자 579건, 블로그 2,172건). 신중동역 근처입니다.\n- **청담나인의원 부천점** (길주로 280, 0507-1414-7777)\n- **새한성형외과의원** (길주로 199, 032-329-6675)\n- **리나성형외과의원** (길주로 288, 0507-1357-2577)\n\n**2. 지역별 검색 사이트 기준**\n- 나만의닥터 기준으로 부천역 인근에 문 연 성형외과 진료 병원 12곳이 조회됩니다. 영업시간과 전문의 여부도 확인할 수 있습니다.\n- 같은 사이트에서 고충우성형외과의원(상동), 닥터윤성형외과의원(중동), 리나성형외과의원(중동), 더성형외과의원(상동), 새한성형외과의원(중동), 서연성형외과의원(상동)을 야간 진료 가능한 곳으로 소개합니다. 이 목록의 전문의 정보는 병원당 1명으로 표기되어 있습니다.\n\n**방문 전 확인하면 좋은 점**\n- 성형외과 전문의가 직접 진료하는지 확인하세요. 목록마다 표기 방식이 다릅니다.\n- 리뷰 수는 참고만 하고, 수술 사례와 실제 상담 내용을 직접 비교해 보세요.\n- 수술 가격은 병원마다 차이가 크고, 상담 후 결정되는 경우가 많으니 견적을 여러 곳에서 받아보는 것이 좋습니다.\n- 시술 목적(눈, 코, 가슴, 흉터, 리프팅 등)에 따라 잘하는 병원이 다를 수 있습니다.\n\n원하시는 시술 종류(예: 눈, 코, 쌍꺼풀, 보톡스·필러 등)를 알려주시면 그 분야 중심으로 다시 찾아볼게요.",
+   "entities": [
+    {
+     "id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+     "slug": "예쁜세상성형외과의원-gg-bucheon",
+     "name": "예쁜세상성형외과의원",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+     "slug": "부천더성형외과-gg-bucheon",
+     "name": "부천더성형외과",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+     "slug": "부천-청담나인의원-gg-bucheon",
+     "name": "부천 청담나인의원",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+     "slug": "새한성형외과의원-gg-bucheon",
+     "name": "새한성형외과의원",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+     "slug": "리나성형외과의원-gg-bucheon",
+     "name": "리나성형외과의원",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "fc602fda-69f0-44d1-88fc-bcc9bab11996",
+     "slug": "고충우성형외과의원-gg-bucheon",
+     "name": "고충우성형외과의원",
+     "rank": 7,
+     "role": "answer"
+    },
+    {
+     "id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+     "slug": "닥터윤성형외과-gg-bucheon",
+     "name": "닥터윤성형외과",
+     "rank": 8,
+     "role": "answer"
+    },
+    {
+     "id": "887f7386-f88e-4638-9503-e0142cd7e043",
+     "slug": "더성형외과의원-gg-bucheon",
+     "name": "더성형외과의원",
+     "rank": 9,
+     "role": "answer"
+    },
+    {
+     "id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+     "slug": "서연성형외과-gg-bucheon",
+     "name": "서연성형외과",
+     "rank": 10,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://yesoknews.co.kr/2025/09/22/%EB%B6%80%EC%B2%9C-%EC%9B%90%EB%AF%B8%EA%B5%AC-%EC%84%B1%ED%98%95%EC%99%B8%EA%B3%BC-%EC%B6%94%EC%B2%9C-best-5-%EB%88%88-%ED%9D%89%ED%84%B0-%EA%B0%80%EC%8A%B4-%EC%84%B1%ED%98%95-%EA%B0%80%EA%B2%A9/",
+     "domain": "yesoknews.co.kr",
+     "title": "부천 원미구 성형외과 추천 BEST 5! 눈, 흉터, 가슴 ...",
+     "type": "other"
+    },
+    {
+     "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%84%B1%ED%98%95%EC%99%B8%EA%B3%BC-%EC%A0%84%EC%B2%B4-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%B6%80%EC%B2%9C%EC%97%AD",
+     "domain": "my-doctor.io",
+     "title": "부천역 전체 병원 - 성형외과 (2026)",
+     "type": "directory"
+    },
+    {
+     "url": "https://my-doctor.io/hospital/deptHub/region/%EC%84%B1%ED%98%95%EC%99%B8%EA%B3%BC-%EA%B2%BD%EA%B8%B0-%EB%B6%80%EC%B2%9C%EC%8B%9C",
+     "domain": "my-doctor.io",
+     "title": "부천시 성형외과",
+     "type": "directory"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "measured_at": "2026-12-19T19:23:50.566+00:00",
+   "week_start": "2026-12-20",
+   "route": "openrouter",
+   "search_location": null,
+   "response_text": "부천에서 성형외과를 찾으실 때 참고하실 수 있도록, 지역 내에서 전통이 있거나 후기 및 인지도가 있는 병원들을 정리해 드립니다. \n\n성형외과를 선택하실 때는 단순히 광고나 후기만 보기보다는 **'성형외과 전문의'가 상주하는 곳인지**, 그리고 본인이 하려는 수술(눈, 코, 리프팅 등)의 **임상 경험이 풍부한지** 꼼꼼히 비교해 보시는 것이 좋습니다.\n\n---\n\n### 1. 부천 주요 성형외과 (예시)\n\n* **예스성형외과의원 (송내역)**\n  * 특징: 오랜 기간 부천 지역에서 자리 잡아온 곳으로, 부자(아버지와 아들) 성형외과 전문의가 직접 상담 및 집도를 하는 것으로 알려져 있습니다. 눈성형, 안면거상 등 노화 및 동안 성형 관련 후기가 많은 편입니다.\n* **양연모성형외과의원 (신중동역)**\n  * 특징: 신중동역 인근에 위치한 성형외과 전문의 병원으로, 눈성형, 코성형, 주름성형 등 전통적인 미용성형 분야에서 오랜 경험을 바탕으로 진료하는 곳입니다.\n* **부천더성형외과의원 (상동역 인근)**\n  * 특징: 눈·코 수술을 비롯해 지방흡입, 유방성형, 안면거상 및 리프팅 등 세분화된 진료 과목을 운영하고 있습니다. 합리적인 이벤트나 친절한 상담으로 지역 커뮤니티나 플랫폼에서 자주 언급되는 곳 중 하나입니다.\n* **청담나인의원 (신중동역)**\n  * 특징: 성형외과와 피부과 진료를 함께 다루는 규모 있는 병원으로, 눈/코 성형뿐만 아니라 쁘띠성형(필러·보톡스), 리프팅, 스킨부스터 등 시술 중심의 접근이 편해 젊은 층의 방문이 많은 곳입니다.\n\n---\n\n### 💡 성형외과 선택 시 실패 없는 팁\n\n1. **전문의 자격 확인:** 병원 이름에 'OO성형외과의원'이라고 되어 있더라도 간혹 일반의인 경우가 있습니다. 대한성형외과의사회 홈페이지나 병원 약력을 통해 **'성형외과 전문의'**가 맞는지 확인하는 것이 안전합니다.\n2. **복수의 병원 발품 (상담):** 최소 2~3곳 이상 직접 방문하여 상담을 받아보세요. 내 안구 구조나 코 뼈 상태에 맞는 수술법을 과장 없이 제안하는지, 페이닥터가 아닌 **상담한 전문의가 직접 수술을 집도하는지(실명제 등)** 확인하는 것이 중요합니다.\n3. **부작용 및 사후 관리:** 수술 후 붓기 관리, 흉터 레이저, 부작용 발생 시 대처 시스템이 잘 갖추어져 있는지를 꼼꼼히 따져보세요.\n\n*※ 성형수술은 개인에 따라 염증, 출혈, 신경 손상 등 부작용이 동반될 수 있으므로 신중하게 결정하시기 바랍니다.*",
+   "entities": [
+    {
+     "id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+     "slug": "예스성형외과의원-gg-bucheon",
+     "name": "예스성형외과의원",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "a718538b-f6fc-4d65-97ce-65aa4a3060fb",
+     "slug": "양연모성형외과의원-gg-bucheon",
+     "name": "양연모성형외과의원",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+     "slug": "부천더성형외과-gg-bucheon",
+     "name": "부천더성형외과",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+     "slug": "부천-청담나인의원-gg-bucheon",
+     "name": "부천 청담나인의원",
+     "rank": 4,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://yes-ps.com/",
+     "domain": "yes-ps.com",
+     "title": "yes-ps.com",
+     "type": "other"
+    },
+    {
+     "url": "https://my-doctor.io/dept-hub/%EC%84%B1%ED%98%95%EC%99%B8%EA%B3%BC/%EA%B2%BD%EA%B8%B0-%EB%B6%80%EC%B2%9C%EC%8B%9C",
+     "domain": "my-doctor.io",
+     "title": "my-doctor.io",
+     "type": "directory"
+    },
+    {
+     "url": "http://www.prsyang.com/",
+     "domain": "prsyang.com",
+     "title": "prsyang.com",
+     "type": "other"
+    },
+    {
+     "url": "https://theps.co.kr/",
+     "domain": "theps.co.kr",
+     "title": "theps.co.kr",
+     "type": "other"
+    },
+    {
+     "url": "https://cashdoc.me/hospital/list/%EA%B2%BD%EA%B8%B0%EB%8F%84-%EB%B6%80%EC%B2%9C%EC%8B%9C-%EC%84%B1%ED%98%95%EC%99%B8%EA%B3%BC?page=2",
+     "domain": "cashdoc.me",
+     "title": "cashdoc.me",
+     "type": "directory"
+    },
+    {
+     "url": "https://cd9.co.kr/",
+     "domain": "cd9.co.kr",
+     "title": "cd9.co.kr",
+     "type": "other"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "measured_at": "2026-12-19T19:23:57.846+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "수술 종류를 안 알려주셔서 “어디가 제일 잘한다”고 단정하기보다는, **공개된 진료 분야와 의료진 정보를 기준으로** 후보를 나눠볼게요.\n\n- **눈·코·리프팅 등 미용수술 상담:**  \n  **부천 더성형외과**(상동, 길주로 91) — 병원은 눈·코·리프팅 등을 안내하고, 공개된 의료진 정보에는 성형외과 전문의 이승호 원장이 확인됩니다. 전화 **032-322-5512**. ([theps.co.kr](https://www.theps.co.kr/?utm_source=openai))  \n  **카논성형외과**(중동, 소향로 131) — 병원 소개에 성형외과 전문의 2명이 안내돼 있고, 눈·코·가슴 관련 진료 분야를 공개하고 있습니다. 전화 **032-713-9881**. ([kanonps.com](https://www.kanonps.com/page/about01?utm_source=openai))\n\n- **흉터·상처 봉합·지방종/표피낭종 같은 제거 상담:**  \n  **포커스성형외과**(신중동역 인근, 길주로 284) — 병원에서 흉터·상처 치료와 양성 종양 제거 등을 안내합니다. 전화 **032-329-7897**. ([focusps.kr](https://focusps.kr/?utm_source=openai))\n\n- **안면 비대칭·턱뼈·재건 등 복잡한 문제:**  \n  **순천향대학교 부천병원 성형외과**는 안면비대칭·부정교합·안면골 외상 등을 진료 분야로 안내합니다. **부천성모병원 성형외과**는 재건·화상·수부외상 등도 진료합니다. ([schmc.ac.kr](https://www.schmc.ac.kr/bucheon/doctr/home.do?doctrNo=1033&key=2947&utm_source=openai))\n\n이 목록은 **수술 결과나 환자 만족도 순위가 아니라 공개된 정보에 따른 상담 후보**예요. 상담 때는 실제 수술을 집도할 의사가 누구인지, 해당 수술 경험과 부작용·재수술 가능성, 마취·응급대응 체계, 사후관리와 총비용을 확인하고 **최소 2곳 이상 비교**해 보세요.\n\n원하는 게 **쌍꺼풀·코·리프팅·지방흡입·가슴·흉터/혹 제거 중 어떤 건지** 알려주시면 그 분야에 맞춰 후보를 더 좁혀드릴게요.",
+   "entities": [
+    {
+     "id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+     "slug": "부천더성형외과-gg-bucheon",
+     "name": "부천더성형외과",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "3fa402ee-cc0c-4bbd-aaf8-4bcfc9b0e0d6",
+     "slug": "카논성형외과의원-gg-bucheon",
+     "name": "카논성형외과의원",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+     "slug": "포커스성형외과의원-gg-bucheon",
+     "name": "포커스성형외과의원",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "a2c1f56c-6eac-44a4-96c7-e49659b8d67c",
+     "slug": "순천향대학교-부속-부천병원-성형외과-gg-bucheon",
+     "name": "순천향대학교 부속 부천병원 성형외과",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "c3ea12a0-42e4-4898-9728-3dfc2e829d05",
+     "slug": "가톨릭대-부천성모병원-성형외과-gg-bucheon",
+     "name": "가톨릭대 부천성모병원 성형외과",
+     "rank": 5,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.theps.co.kr/",
+     "domain": "theps.co.kr",
+     "title": "부천 눈 코성형 리프팅 성형외과 전문의  | 부천더성형외과의원",
+     "type": "other"
+    },
+    {
+     "url": "https://www.kanonps.com/page/about01",
+     "domain": "kanonps.com",
+     "title": "카논성형외과 병원소개",
+     "type": "other"
+    },
+    {
+     "url": "https://focusps.kr/",
+     "domain": "focusps.kr",
+     "title": "부천성형외과 | 성형외과전문의·표피낭종·피지낭종·지방종·골종·봉합·상처치료·흉터치료 안내.",
+     "type": "other"
+    },
+    {
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/home.do?doctrNo=1033&key=2947",
+     "domain": "schmc.ac.kr",
+     "title": "순천향대학교 부천병원 의료진 신호성 교수 프로필",
+     "type": "public"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "measured_at": "2026-12-19T19:23:55.748+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천 지역(\n\n- 눈성형(눈밑지방재배치 등)과 모발이식, 쁘띠시술, 피부종양 등을 다루며 평점이 높은 편입니다. 평일 09:30~18:30, 토요일 09:30~15:00 진료하며, 예스성형외과 공식 홈페이지에서 안내를 확인할 수 있습니다.\n\n- 성형외과와 피부과 진료를 함께 볼 수 있고 과잉 진료 없이 꼼꼼하다는 후기가 있습니다. 평일 10:00~19:00, 토요일 09:00~14:00 운영하며, 예쁜세상 성형외과 피부과 홈페이지에서 정보를 볼 수 있습니다.\n\n- 부천 청담나인의원 성형외과 · 피부과: 눈·코·리프팅·쁘띠시술과 피부 진료를 함께하며 원장 1:1 맞춤 진료를 내세웁니다. 월·금 10:00~19:00, 화·목 10:00~20:00, 토요일 10:00~16:00 진료하며, 부천 청담나인의원 홈페이지에서 세부 안내를 확인할 수 있습니다.\n\n- 자연스러운 눈매·얼굴선 교정과 사후관리 관련 후기가 있으며, 요일별로 18:00~19:30까지 진료하고 토요일은 09:30~14:30 운영합니다. 부천더성형외과 홈페이지도 운영 중입니다.\n\n- 눈성형·리프팅·쁘띠시술뿐 아니라 외상 봉합, 흉터·켈로이드, 양성 종양 절제 등 치료 목적 진료도 폭넓게 봅니다. 월·화·금 10:00~20:00, 수 10:00~21:00, 목 10:00~19:00, 토 09:00~15:00 진료하며, 포커스성형외과 홈페이지에서 진료 분야를 볼 수 있습니다.\n\n- 강남테라성형외과의원: 미용 성형·쁘띠시술과 함께 열상 봉합, 흉터, 피지낭종 등 피부·외상 진료를 보며 일요일(10:00~14:00)과 공휴일에도 진료합니다.\n\n첫 상담 시에는 성형외과 전문의 여부와 상담·수술 집도 일치 여부, 사후관리 방식을 함께 확인해 보시는 것이 좋습니다.",
+   "entities": [
+    {
+     "id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+     "slug": "예스성형외과의원-gg-bucheon",
+     "name": "예스성형외과의원",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+     "slug": "예쁜세상성형외과의원-gg-bucheon",
+     "name": "예쁜세상성형외과의원",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+     "slug": "부천-청담나인의원-gg-bucheon",
+     "name": "부천 청담나인의원",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+     "slug": "부천더성형외과-gg-bucheon",
+     "name": "부천더성형외과",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+     "slug": "포커스성형외과의원-gg-bucheon",
+     "name": "포커스성형외과의원",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+     "slug": "강남테라성형외과의원-부천-소재-gg-bucheon",
+     "name": "강남테라성형외과의원 (부천 소재)",
+     "rank": 6,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://m.blog.naver.com/castingps/221482300247",
+     "domain": "m.blog.naver.com",
+     "title": "부천시 성형외과 전문의가 시술, 수술하는 곳은? - 네이버 블로그",
+     "type": "portal"
+    },
+    {
+     "url": "https://blog.naver.com/mm3478/222351357767?viewType=pc",
+     "domain": "blog.naver.com",
+     "title": "첫상담 부천성형외과 유명한곳 가는경우 : 네이버 블로그",
+     "type": "portal"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "measured_at": "2026-12-19T19:23:59.901+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천에서는 **포커스성형외과의원, 예스성형외과의원, 강남테라성형외과의원**을 살펴볼 만해요. 세 곳 모두 네이버 예약을 지원하며, 원하는 시술을 상담받고 후기와 비용을 비교해 보세요. [1, 2, 3]\n\n### 포커스성형외과의원\n- [포커스성형외과의원](https://map.naver.com/p/entry/place/1699044056?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n중동에서 상담을 받아보고 싶다면 고려할 만해요. 네이버 예약으로 방문 일정을 잡을 수 있습니다. [1]\n\n### 예스성형외과의원\n- [예스성형외과의원](https://map.naver.com/p/entry/place/13238371?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n상동에서 상담받을 곳을 찾는다면 살펴볼 만해요. 네이버 예약으로 방문 일정을 잡을 수 있습니다. [2]\n\n### 강남테라성형외과의원\n- [강남테라성형외과의원](https://map.naver.com/p/entry/place/1324911492?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n상동에서 상담받을 곳을 찾는다면 살펴볼 만해요. 네이버 예약으로 방문 일정을 잡을 수 있습니다. [3]\n\n### 청담나인의원 부천점\n- [청담나인의원 부천점](https://map.naver.com/p/entry/place/21382507?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n중동에서 상담받을 곳을 찾는다면 살펴볼 만해요. 네이버 예약으로 방문 일정을 잡을 수 있습니다. [4]\n\n### 닥터윤성형외과의원\n- [닥터윤성형외과의원](https://map.naver.com/p/entry/place/11878647?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n중동에서 상담받을 곳을 찾는다면 살펴볼 만해요. 네이버 예약으로 방문 일정을 잡을 수 있습니다. [5]\n\n### 예쁜세상성형외과의원\n- [예쁜세상성형외과의원](https://map.naver.com/p/entry/place/12430244?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n상동에서 상담받을 곳을 찾는다면 살펴볼 만해요. 네이버 예약으로 방문 일정을 잡을 수 있습니다. [6]\n\n### 캐스팅성형외과의원\n- [캐스팅성형외과의원](https://map.naver.com/p/entry/place/1582265264?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n상동에서 상담받을 곳을 찾는다면 살펴볼 만해요. 네이버 예약으로 방문 일정을 잡을 수 있습니다. [7]\n\n### 서연성형외과의원\n- [서연성형외과의원](https://map.naver.com/p/entry/place/13124143?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n상동에서 상담받을 곳을 찾는다면 살펴볼 만해요. 네이버 예약으로 방문 일정을 잡을 수 있습니다. [8]\n\n### 리나성형외과의원\n- [리나성형외과의원](https://map.naver.com/p/entry/place/1123638539?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n중동에서 상담받을 곳을 찾는다면 살펴볼 만해요. 네이버 플레이스에는 예약 방식이 명시되어 있지 않아, 방문 전에 병원에 직접 문의하는 편이 좋아요. [9]\n\n### 새한성형외과의원\n- [새한성형외과의원](https://map.naver.com/p/entry/place/12756694?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n중동에서 상담받을 곳을 찾는다면 살펴볼 만해요. 네이버 플레이스에는 일반 예약으로 안내되어 있어, 원하는 날짜와 시간에 상담받을 수 있는지 병원에 직접 문의해 보세요. [10]\n\n\n\n어떤 부위의 시술이나 수술을 고민 중이신가요? 부위와 성별·연령대를 알려주시면 더 적합한 병원을 추천해 드릴 수 있어요.\n\n[1] [포커스성형외과의원](https://m.place.naver.com/place/1699044056/home?entry=pai)\n[2] [예스성형외과의원](https://m.place.naver.com/place/13238371/home?entry=pai)\n[3] [강남테라성형외과의원](https://m.place.naver.com/place/1324911492/home?entry=pai)\n[4] [청담나인의원 부천점](https://m.place.naver.com/place/21382507/home?entry=pai)\n[5] [닥터윤성형외과의원](https://m.place.naver.com/place/11878647/home?entry=pai)\n[6] [예쁜세상성형외과의원](https://m.place.naver.com/place/12430244/home?entry=pai)\n[7] [캐스팅성형외과의원](https://m.place.naver.com/place/1582265264/home?entry=pai)\n[8] [서연성형외과의원](https://m.place.naver.com/place/13124143/home?entry=pai)\n[9] [리나성형외과의원](https://m.place.naver.com/place/1123638539/home?entry=pai)\n[10] [새한성형외과의원](https://m.place.naver.com/place/12756694/home?entry=pai)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+     "slug": "포커스성형외과의원-gg-bucheon",
+     "name": "포커스성형외과의원",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+     "slug": "예스성형외과의원-gg-bucheon",
+     "name": "예스성형외과의원",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+     "slug": "강남테라성형외과의원-부천-소재-gg-bucheon",
+     "name": "강남테라성형외과의원 (부천 소재)",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+     "slug": "부천-청담나인의원-gg-bucheon",
+     "name": "부천 청담나인의원",
+     "rank": 4,
+     "role": "answer"
+    },
+    {
+     "id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+     "slug": "닥터윤성형외과-gg-bucheon",
+     "name": "닥터윤성형외과",
+     "rank": 5,
+     "role": "answer"
+    },
+    {
+     "id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+     "slug": "예쁜세상성형외과의원-gg-bucheon",
+     "name": "예쁜세상성형외과의원",
+     "rank": 6,
+     "role": "answer"
+    },
+    {
+     "id": "f6acf3e3-bca2-497b-afcb-80b7b5d8860a",
+     "slug": "캐스팅성형외과의원-gg-bucheon",
+     "name": "캐스팅성형외과의원",
+     "rank": 7,
+     "role": "answer"
+    },
+    {
+     "id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+     "slug": "서연성형외과-gg-bucheon",
+     "name": "서연성형외과",
+     "rank": 8,
+     "role": "answer"
+    },
+    {
+     "id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+     "slug": "리나성형외과의원-gg-bucheon",
+     "name": "리나성형외과의원",
+     "rank": 9,
+     "role": "answer"
+    },
+    {
+     "id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+     "slug": "새한성형외과의원-gg-bucheon",
+     "name": "새한성형외과의원",
+     "rank": 10,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://map.naver.com/p/entry/place/1699044056?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "포커스성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/13238371?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "예스성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1324911492?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "강남테라성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/21382507?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "청담나인의원 부천점",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/11878647?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "닥터윤성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/12430244?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "예쁜세상성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1582265264?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "캐스팅성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/13124143?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "서연성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/1123638539?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "리나성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://map.naver.com/p/entry/place/12756694?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+     "domain": "map.naver.com",
+     "title": "새한성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1699044056/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "포커스성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/13238371/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "예스성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1324911492/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "강남테라성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/21382507/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "청담나인의원 부천점",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/11878647/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "닥터윤성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/12430244/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "예쁜세상성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1582265264/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "캐스팅성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/13124143/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "서연성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/1123638539/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "리나성형외과의원",
+     "type": "directory"
+    },
+    {
+     "url": "https://m.place.naver.com/place/12756694/home?entry=pai",
+     "domain": "m.place.naver.com",
+     "title": "새한성형외과의원",
+     "type": "directory"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "measured_at": "2026-12-19T19:23:53.823+00:00",
+   "week_start": "2026-12-20",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "부천 지역의 성형외과 추천 정보는 다양한 플랫폼에서 언급되고 있으며, 각 병원마다 전문 분야나 특징이 다를 수 있습니다.\n\n### 부천 성형외과 추천 병원 및 특징[1] [3]\n\n| 병원명 | 주요 특징 및 언급 내용 |\n|---|---|\n| 부천더성형외과 | 눈, 코 성형 등 다양한 미용 시술을 전문으로 하며, GenRank.com 순위에서 언급되었습니다. |\n| 예쁜세상성형외과의원 | 코성형, 하안검 시술 비율이 높으며, 과잉 진료 없이 꼼꼼하고 정직하게 진료한다는 후기가 있습니다. |\n| 닥터윤성형외과의원 | 중동 지역에서 언급되며, 주말 시술이 가능하다는 정보가 있습니다. |\n| 포커스성형외과 | 부천시 길주로에 위치하며, 추천 목록에 포함되어 언급되었습니다. |\n\n### 병원 선택 시 고려사항\n\n*   성형외과 선택 시에는 단순히 추천을 따르기보다 본인의 얼굴에 맞는 기준을 정하고 천천히 접근하는 것이 중요합니다.[4]\n*   일부 병원들은 성형외과 전문의를 보유하고 있으며, 진료 시간이나 주차 가능 여부 등을 비교해 볼 수 있습니다.[6]\n*   시술 전에는 충분한 상담을 통해 병원의 원칙과 시술 방향에 대해 객관적으로 이해하는 것이 만족도를 높이는 데 도움이 됩니다.[5]",
+   "entities": [
+    {
+     "id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+     "slug": "부천더성형외과-gg-bucheon",
+     "name": "부천더성형외과",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+     "slug": "예쁜세상성형외과의원-gg-bucheon",
+     "name": "예쁜세상성형외과의원",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+     "slug": "닥터윤성형외과-gg-bucheon",
+     "name": "닥터윤성형외과",
+     "rank": 3,
+     "role": "answer"
+    },
+    {
+     "id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+     "slug": "포커스성형외과의원-gg-bucheon",
+     "name": "포커스성형외과의원",
+     "rank": 4,
+     "role": "answer"
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/ko-kr/e/%EB%B6%80%EC%B2%9C%EB%8D%94%EC%84%B1%ED%98%95%EC%99%B8%EA%B3%BC-gg-bucheon",
+     "domain": "genrank.com",
+     "title": "부천더성형외과: GenRank.com 순위 | GenRank.com",
+     "type": "other"
+    },
+    {
+     "url": "https://www.genrank.com/ko-kr/q/services-health-plastic-surgery--gg-bucheon",
+     "domain": "genrank.com",
+     "title": "부천 성형외과 추천해 줘 | GenRank.com",
+     "type": "other"
+    },
+    {
+     "url": "https://blog.naver.com/fare4687/224160303046",
+     "domain": "blog.naver.com",
+     "title": "부천 소사구 인근 성형외과 신중한 선택이 필요합니다",
+     "type": "portal"
+    },
+    {
+     "url": "https://reviewed.co.kr/ko/hospital/24621",
+     "domain": "reviewed.co.kr",
+     "title": "예쁜세상성형외과의원 | 상동·리뷰 29개·위치",
+     "type": "directory"
+    },
+    {
+     "url": "https://my-doctor.io/dept-hub/%EC%84%B1%ED%98%95%EC%99%B8%EA%B3%BC/%EA%B2%BD%EA%B8%B0-%EB%B6%80%EC%B2%9C%EC%8B%9C",
+     "domain": "my-doctor.io",
+     "title": "부천시 성형외과 병원 59곳 비교 (2026)",
+     "type": "directory"
+    }
+   ],
+   "status": "ok"
+  }
+ ],
+ "cells_4w": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20",
+  "cells": [
+   {
+    "entity_id": "03e1fb16-2a65-4ef9-8f5a-2f5e2ae7e2e5",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "082f4606-de99-42e3-809e-c308dc9ad107",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1548fe91-3a1c-4ed6-86ad-2bfb5f531191",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27ab97d8-0761-48fe-b67c-e0bbce4b4dcc",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "327fad28-a12b-44a9-8322-2a7041e54e77",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "37657e35-46bb-4ace-a78a-6898f6e83411",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 9,
+    "cited": null
+   },
+   {
+    "entity_id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "3fa402ee-cc0c-4bbd-aaf8-4bcfc9b0e0d6",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49e9b998-d1ce-4b4e-8559-c006bd0319e0",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.25,
+    "cited": null
+   },
+   {
+    "entity_id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.5,
+    "cited": null
+   },
+   {
+    "entity_id": "5f8216ab-1127-439d-be3f-9257bf758f97",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 7,
+    "cited": null
+   },
+   {
+    "entity_id": "7bd4bf91-1901-49c0-b4ef-44eaec486e59",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.75,
+    "cited": null
+   },
+   {
+    "entity_id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 6.5,
+    "cited": null
+   },
+   {
+    "entity_id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 2.25,
+    "cited": null
+   },
+   {
+    "entity_id": "887f7386-f88e-4638-9503-e0142cd7e043",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 8.33,
+    "cited": null
+   },
+   {
+    "entity_id": "8e63a847-6f08-4498-a7a8-153c1cc960c9",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "a2c1f56c-6eac-44a4-96c7-e49659b8d67c",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a718538b-f6fc-4d65-97ce-65aa4a3060fb",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c2ab7f6e-12ae-40ab-b78d-931d0002a150",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c3ea12a0-42e4-4898-9728-3dfc2e829d05",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d87edd1a-3ea1-4f48-a35a-65fcd0d35786",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 9.5,
+    "cited": null
+   },
+   {
+    "entity_id": "f6acf3e3-bca2-497b-afcb-80b7b5d8860a",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc602fda-69f0-44d1-88fc-bcc9bab11996",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 6.5,
+    "cited": null
+   },
+   {
+    "entity_id": "03e1fb16-2a65-4ef9-8f5a-2f5e2ae7e2e5",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "082f4606-de99-42e3-809e-c308dc9ad107",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1548fe91-3a1c-4ed6-86ad-2bfb5f531191",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27ab97d8-0761-48fe-b67c-e0bbce4b4dcc",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "327fad28-a12b-44a9-8322-2a7041e54e77",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "37657e35-46bb-4ace-a78a-6898f6e83411",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 2.33,
+    "cited": null
+   },
+   {
+    "entity_id": "3fa402ee-cc0c-4bbd-aaf8-4bcfc9b0e0d6",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49e9b998-d1ce-4b4e-8559-c006bd0319e0",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "5f8216ab-1127-439d-be3f-9257bf758f97",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "7bd4bf91-1901-49c0-b4ef-44eaec486e59",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "887f7386-f88e-4638-9503-e0142cd7e043",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "8e63a847-6f08-4498-a7a8-153c1cc960c9",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "a2c1f56c-6eac-44a4-96c7-e49659b8d67c",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a718538b-f6fc-4d65-97ce-65aa4a3060fb",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 2.5,
+    "cited": null
+   },
+   {
+    "entity_id": "c2ab7f6e-12ae-40ab-b78d-931d0002a150",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c3ea12a0-42e4-4898-9728-3dfc2e829d05",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d87edd1a-3ea1-4f48-a35a-65fcd0d35786",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "f6acf3e3-bca2-497b-afcb-80b7b5d8860a",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc602fda-69f0-44d1-88fc-bcc9bab11996",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "03e1fb16-2a65-4ef9-8f5a-2f5e2ae7e2e5",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "082f4606-de99-42e3-809e-c308dc9ad107",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 3.5,
+    "cited": null
+   },
+   {
+    "entity_id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1548fe91-3a1c-4ed6-86ad-2bfb5f531191",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "27ab97d8-0761-48fe-b67c-e0bbce4b4dcc",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "327fad28-a12b-44a9-8322-2a7041e54e77",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "37657e35-46bb-4ace-a78a-6898f6e83411",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 2.25,
+    "cited": null
+   },
+   {
+    "entity_id": "3fa402ee-cc0c-4bbd-aaf8-4bcfc9b0e0d6",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "49e9b998-d1ce-4b4e-8559-c006bd0319e0",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 3.5,
+    "cited": null
+   },
+   {
+    "entity_id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5f8216ab-1127-439d-be3f-9257bf758f97",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7bd4bf91-1901-49c0-b4ef-44eaec486e59",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "887f7386-f88e-4638-9503-e0142cd7e043",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8e63a847-6f08-4498-a7a8-153c1cc960c9",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a2c1f56c-6eac-44a4-96c7-e49659b8d67c",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "a718538b-f6fc-4d65-97ce-65aa4a3060fb",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c2ab7f6e-12ae-40ab-b78d-931d0002a150",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c3ea12a0-42e4-4898-9728-3dfc2e829d05",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "d87edd1a-3ea1-4f48-a35a-65fcd0d35786",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f6acf3e3-bca2-497b-afcb-80b7b5d8860a",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc602fda-69f0-44d1-88fc-bcc9bab11996",
+    "model_id": "openai/gpt-6-luna",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "03e1fb16-2a65-4ef9-8f5a-2f5e2ae7e2e5",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "082f4606-de99-42e3-809e-c308dc9ad107",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1548fe91-3a1c-4ed6-86ad-2bfb5f531191",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27ab97d8-0761-48fe-b67c-e0bbce4b4dcc",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "327fad28-a12b-44a9-8322-2a7041e54e77",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "37657e35-46bb-4ace-a78a-6898f6e83411",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "3fa402ee-cc0c-4bbd-aaf8-4bcfc9b0e0d6",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49e9b998-d1ce-4b4e-8559-c006bd0319e0",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5f8216ab-1127-439d-be3f-9257bf758f97",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7bd4bf91-1901-49c0-b4ef-44eaec486e59",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "887f7386-f88e-4638-9503-e0142cd7e043",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8e63a847-6f08-4498-a7a8-153c1cc960c9",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a2c1f56c-6eac-44a4-96c7-e49659b8d67c",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a718538b-f6fc-4d65-97ce-65aa4a3060fb",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c2ab7f6e-12ae-40ab-b78d-931d0002a150",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c3ea12a0-42e4-4898-9728-3dfc2e829d05",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d87edd1a-3ea1-4f48-a35a-65fcd0d35786",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f6acf3e3-bca2-497b-afcb-80b7b5d8860a",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "fc602fda-69f0-44d1-88fc-bcc9bab11996",
+    "model_id": "serpapi/bing-copilot",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "03e1fb16-2a65-4ef9-8f5a-2f5e2ae7e2e5",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "082f4606-de99-42e3-809e-c308dc9ad107",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1548fe91-3a1c-4ed6-86ad-2bfb5f531191",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27ab97d8-0761-48fe-b67c-e0bbce4b4dcc",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "327fad28-a12b-44a9-8322-2a7041e54e77",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "37657e35-46bb-4ace-a78a-6898f6e83411",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 3,
+    "cited": null
+   },
+   {
+    "entity_id": "3fa402ee-cc0c-4bbd-aaf8-4bcfc9b0e0d6",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49e9b998-d1ce-4b4e-8559-c006bd0319e0",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "5f8216ab-1127-439d-be3f-9257bf758f97",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7bd4bf91-1901-49c0-b4ef-44eaec486e59",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "887f7386-f88e-4638-9503-e0142cd7e043",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8e63a847-6f08-4498-a7a8-153c1cc960c9",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a2c1f56c-6eac-44a4-96c7-e49659b8d67c",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a718538b-f6fc-4d65-97ce-65aa4a3060fb",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c2ab7f6e-12ae-40ab-b78d-931d0002a150",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c3ea12a0-42e4-4898-9728-3dfc2e829d05",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d87edd1a-3ea1-4f48-a35a-65fcd0d35786",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f6acf3e3-bca2-497b-afcb-80b7b5d8860a",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc602fda-69f0-44d1-88fc-bcc9bab11996",
+    "model_id": "serpapi/google-ai-mode",
+    "trials": 1,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "03e1fb16-2a65-4ef9-8f5a-2f5e2ae7e2e5",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "082f4606-de99-42e3-809e-c308dc9ad107",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "1548fe91-3a1c-4ed6-86ad-2bfb5f531191",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27ab97d8-0761-48fe-b67c-e0bbce4b4dcc",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "327fad28-a12b-44a9-8322-2a7041e54e77",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "37657e35-46bb-4ace-a78a-6898f6e83411",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4.75,
+    "cited": null
+   },
+   {
+    "entity_id": "3fa402ee-cc0c-4bbd-aaf8-4bcfc9b0e0d6",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49e9b998-d1ce-4b4e-8559-c006bd0319e0",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.75,
+    "cited": null
+   },
+   {
+    "entity_id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.25,
+    "cited": null
+   },
+   {
+    "entity_id": "5f8216ab-1127-439d-be3f-9257bf758f97",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.25,
+    "cited": null
+   },
+   {
+    "entity_id": "7bd4bf91-1901-49c0-b4ef-44eaec486e59",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4,
+    "cited": null
+   },
+   {
+    "entity_id": "887f7386-f88e-4638-9503-e0142cd7e043",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8e63a847-6f08-4498-a7a8-153c1cc960c9",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a2c1f56c-6eac-44a4-96c7-e49659b8d67c",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a718538b-f6fc-4d65-97ce-65aa4a3060fb",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c2ab7f6e-12ae-40ab-b78d-931d0002a150",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 6.5,
+    "cited": null
+   },
+   {
+    "entity_id": "c3ea12a0-42e4-4898-9728-3dfc2e829d05",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d87edd1a-3ea1-4f48-a35a-65fcd0d35786",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f6acf3e3-bca2-497b-afcb-80b7b5d8860a",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "fc602fda-69f0-44d1-88fc-bcc9bab11996",
+    "model_id": "serpapi/google-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "03e1fb16-2a65-4ef9-8f5a-2f5e2ae7e2e5",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "082f4606-de99-42e3-809e-c308dc9ad107",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 4.25,
+    "cited": null
+   },
+   {
+    "entity_id": "1548fe91-3a1c-4ed6-86ad-2bfb5f531191",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27ab97d8-0761-48fe-b67c-e0bbce4b4dcc",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "327fad28-a12b-44a9-8322-2a7041e54e77",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "37657e35-46bb-4ace-a78a-6898f6e83411",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "3fa402ee-cc0c-4bbd-aaf8-4bcfc9b0e0d6",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49e9b998-d1ce-4b4e-8559-c006bd0319e0",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 6.5,
+    "cited": null
+   },
+   {
+    "entity_id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "5f8216ab-1127-439d-be3f-9257bf758f97",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.75,
+    "cited": null
+   },
+   {
+    "entity_id": "7bd4bf91-1901-49c0-b4ef-44eaec486e59",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 7.25,
+    "cited": null
+   },
+   {
+    "entity_id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 5.5,
+    "cited": null
+   },
+   {
+    "entity_id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 4.5,
+    "cited": null
+   },
+   {
+    "entity_id": "887f7386-f88e-4638-9503-e0142cd7e043",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8e63a847-6f08-4498-a7a8-153c1cc960c9",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 8.5,
+    "cited": null
+   },
+   {
+    "entity_id": "a2c1f56c-6eac-44a4-96c7-e49659b8d67c",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a718538b-f6fc-4d65-97ce-65aa4a3060fb",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c2ab7f6e-12ae-40ab-b78d-931d0002a150",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c3ea12a0-42e4-4898-9728-3dfc2e829d05",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d87edd1a-3ea1-4f48-a35a-65fcd0d35786",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 10,
+    "cited": null
+   },
+   {
+    "entity_id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 7.75,
+    "cited": null
+   },
+   {
+    "entity_id": "f6acf3e3-bca2-497b-afcb-80b7b5d8860a",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 6.67,
+    "cited": null
+   },
+   {
+    "entity_id": "fc602fda-69f0-44d1-88fc-bcc9bab11996",
+    "model_id": "serpapi/naver-ai-mode",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "03e1fb16-2a65-4ef9-8f5a-2f5e2ae7e2e5",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "082f4606-de99-42e3-809e-c308dc9ad107",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "1548fe91-3a1c-4ed6-86ad-2bfb5f531191",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "27ab97d8-0761-48fe-b67c-e0bbce4b4dcc",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "327fad28-a12b-44a9-8322-2a7041e54e77",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "37657e35-46bb-4ace-a78a-6898f6e83411",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 2,
+    "mean_rank": 3.5,
+    "cited": null
+   },
+   {
+    "entity_id": "3fa402ee-cc0c-4bbd-aaf8-4bcfc9b0e0d6",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "49e9b998-d1ce-4b4e-8559-c006bd0319e0",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 1.5,
+    "cited": null
+   },
+   {
+    "entity_id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "5f8216ab-1127-439d-be3f-9257bf758f97",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 3,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "7bd4bf91-1901-49c0-b4ef-44eaec486e59",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 6,
+    "cited": null
+   },
+   {
+    "entity_id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 4,
+    "mean_rank": 3.5,
+    "cited": null
+   },
+   {
+    "entity_id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 1,
+    "cited": null
+   },
+   {
+    "entity_id": "887f7386-f88e-4638-9503-e0142cd7e043",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "8e63a847-6f08-4498-a7a8-153c1cc960c9",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 5,
+    "cited": null
+   },
+   {
+    "entity_id": "a2c1f56c-6eac-44a4-96c7-e49659b8d67c",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "a718538b-f6fc-4d65-97ce-65aa4a3060fb",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c2ab7f6e-12ae-40ab-b78d-931d0002a150",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "c3ea12a0-42e4-4898-9728-3dfc2e829d05",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "d87edd1a-3ea1-4f48-a35a-65fcd0d35786",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   },
+   {
+    "entity_id": "f6acf3e3-bca2-497b-afcb-80b7b5d8860a",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 1,
+    "mean_rank": 2,
+    "cited": null
+   },
+   {
+    "entity_id": "fc602fda-69f0-44d1-88fc-bcc9bab11996",
+    "model_id": "serpapi/naver-ai-overview",
+    "trials": 4,
+    "mentions": 0,
+    "mean_rank": null,
+    "cited": null
+   }
+  ]
+ },
+ "entities": [
+  {
+   "id": "0d8f4a35-7c86-4be0-b2d3-6fdcb07c2b5c",
+   "slug": "강남테라성형외과의원-부천-소재-gg-bucheon",
+   "name": "강남테라성형외과의원 (부천 소재)"
+  },
+  {
+   "id": "38d4d331-d4b7-4013-b86b-d6342948701c",
+   "slug": "포커스성형외과의원-gg-bucheon",
+   "name": "포커스성형외과의원"
+  },
+  {
+   "id": "3fa402ee-cc0c-4bbd-aaf8-4bcfc9b0e0d6",
+   "slug": "카논성형외과의원-gg-bucheon",
+   "name": "카논성형외과의원"
+  },
+  {
+   "id": "4c601c00-4fff-4608-95ba-3efbe4bbfb82",
+   "slug": "예쁜세상성형외과의원-gg-bucheon",
+   "name": "예쁜세상성형외과의원"
+  },
+  {
+   "id": "4cf1fb5f-e8ae-4620-81ed-0806ed66a774",
+   "slug": "부천-청담나인의원-gg-bucheon",
+   "name": "부천 청담나인의원"
+  },
+  {
+   "id": "73fd6fc4-4923-476b-a8ff-173c4ef66739",
+   "slug": "예스성형외과의원-gg-bucheon",
+   "name": "예스성형외과의원"
+  },
+  {
+   "id": "7c24be25-6d1b-4018-9aea-d21682e50e5e",
+   "slug": "새한성형외과의원-gg-bucheon",
+   "name": "새한성형외과의원"
+  },
+  {
+   "id": "802e6cb9-0f6e-4803-a5ea-b17b6c7da5c6",
+   "slug": "닥터윤성형외과-gg-bucheon",
+   "name": "닥터윤성형외과"
+  },
+  {
+   "id": "861c3c43-c6f1-481b-8eec-169ee68e45cc",
+   "slug": "부천더성형외과-gg-bucheon",
+   "name": "부천더성형외과"
+  },
+  {
+   "id": "887f7386-f88e-4638-9503-e0142cd7e043",
+   "slug": "더성형외과의원-gg-bucheon",
+   "name": "더성형외과의원"
+  },
+  {
+   "id": "a1b6c2d4-5357-4784-a98d-767a183fdbff",
+   "slug": "리나성형외과의원-gg-bucheon",
+   "name": "리나성형외과의원"
+  },
+  {
+   "id": "a2c1f56c-6eac-44a4-96c7-e49659b8d67c",
+   "slug": "순천향대학교-부속-부천병원-성형외과-gg-bucheon",
+   "name": "순천향대학교 부속 부천병원 성형외과"
+  },
+  {
+   "id": "a718538b-f6fc-4d65-97ce-65aa4a3060fb",
+   "slug": "양연모성형외과의원-gg-bucheon",
+   "name": "양연모성형외과의원"
+  },
+  {
+   "id": "c3ea12a0-42e4-4898-9728-3dfc2e829d05",
+   "slug": "가톨릭대-부천성모병원-성형외과-gg-bucheon",
+   "name": "가톨릭대 부천성모병원 성형외과"
+  },
+  {
+   "id": "ea2bc481-c836-4b7c-9079-fa3ba309e7d8",
+   "slug": "서연성형외과-gg-bucheon",
+   "name": "서연성형외과"
+  },
+  {
+   "id": "f6acf3e3-bca2-497b-afcb-80b7b5d8860a",
+   "slug": "캐스팅성형외과의원-gg-bucheon",
+   "name": "캐스팅성형외과의원"
+  },
+  {
+   "id": "fc602fda-69f0-44d1-88fc-bcc9bab11996",
+   "slug": "고충우성형외과의원-gg-bucheon",
+   "name": "고충우성형외과의원"
+  },
+  {
+   "id": "03e1fb16-2a65-4ef9-8f5a-2f5e2ae7e2e5",
+   "slug": "압구정디에스성형외과의원-gg-bucheon",
+   "name": "압구정디에스성형외과의원"
+  },
+  {
+   "id": "082f4606-de99-42e3-809e-c308dc9ad107",
+   "slug": "순천향대학교-부속-부천병원-gg-bucheon",
+   "name": "순천향대학교 부속 부천병원"
+  },
+  {
+   "id": "1548fe91-3a1c-4ed6-86ad-2bfb5f531191",
+   "slug": "김수환성형외과-gg-bucheon",
+   "name": "김수환성형외과"
+  },
+  {
+   "id": "27ab97d8-0761-48fe-b67c-e0bbce4b4dcc",
+   "slug": "di-plastic-surgery-gg-bucheon",
+   "name": "Di Plastic Surgery"
+  },
+  {
+   "id": "327fad28-a12b-44a9-8322-2a7041e54e77",
+   "slug": "서울적맥외과-gg-bucheon",
+   "name": "서울적맥외과"
+  },
+  {
+   "id": "37657e35-46bb-4ace-a78a-6898f6e83411",
+   "slug": "젠의원-gg-bucheon",
+   "name": "젠의원"
+  },
+  {
+   "id": "49e9b998-d1ce-4b4e-8559-c006bd0319e0",
+   "slug": "가톨릭대학교부천성모병원-gg-bucheon",
+   "name": "가톨릭대학교부천성모병원"
+  },
+  {
+   "id": "5f8216ab-1127-439d-be3f-9257bf758f97",
+   "slug": "은삼성성형외과-gg-bucheon",
+   "name": "은삼성성형외과"
+  },
+  {
+   "id": "7bd4bf91-1901-49c0-b4ef-44eaec486e59",
+   "slug": "365mc의원-부천점-gg-bucheon",
+   "name": "365MC의원 부천점"
+  },
+  {
+   "id": "8e63a847-6f08-4498-a7a8-153c1cc960c9",
+   "slug": "코앤미성형외과의원-gg-bucheon",
+   "name": "코앤미성형외과의원"
+  },
+  {
+   "id": "c2ab7f6e-12ae-40ab-b78d-931d0002a150",
+   "slug": "블리비의원-부천점-gg-bucheon",
+   "name": "블리비의원 부천점"
+  },
+  {
+   "id": "d87edd1a-3ea1-4f48-a35a-65fcd0d35786",
+   "slug": "센스의료생활협동조합센스쟁이의원-gg-bucheon",
+   "name": "센스의료생활협동조합센스쟁이의원"
+  }
+ ]
+}

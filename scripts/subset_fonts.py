@@ -4,7 +4,7 @@ import pathlib, subprocess, sys, tempfile, os
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 APP = pathlib.Path(os.environ.get("APP_DIR", str(ROOT / "app")))
 chars = set(" 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,:;·…—–-()[]{}<>\"'“”‘’%/\\+~=*?!@#&$^_|")
-for f in list(APP.rglob("*.html")) + [APP/"assets"/"app.js", APP/"data"/"bucheon.json"]:
+for f in list(APP.rglob("*.html")) + [p for p in (APP/"assets"/"app.js", APP/"data"/"bucheon.json") if p.exists()]:
     chars |= set(f.read_text(encoding="utf-8"))
 txt = "".join(sorted(chars))
 with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as t:
