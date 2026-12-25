@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-더몰입관리형스터디카페-신중동점-gg-bucheon@ai-verify
+ -bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 더몰입관리형스터디카페 신중동점
+DESCRIPTION:부천 스터디카페 및 독서실 · 더몰입관리형스
+ 터디카페 신중동점 · AI 주장: 안심\n전화로 물어볼 것:\n
+ 1) 시간권·기간권 요금은 얼마인가요?\n2) 예약 없이 이
+ 용할 수 있나요?\n3) 콘센트·개인 좌석이 있는지 알려 주
+ 세요.\n검증 페이지: https://superlaja50.github.io/bucheon-nae-1wi/e
+ /더몰입관리형스터디카페-신중동점-gg-bucheon/\n자료: GenRa
+ nk.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 더몰입관리형스터디카
+ 페 신중동점
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

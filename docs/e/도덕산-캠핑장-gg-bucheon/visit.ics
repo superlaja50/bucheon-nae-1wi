@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-도덕산-캠핑장-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 도덕산 캠핑장
+DESCRIPTION:부천 캠핑장 및 글램핑 · 도덕산 캠핑장 · AI 주
+ 장: 안심\n전화로 물어볼 것:\n1) 지금(12월) 운영 중인가
+ 요? 겨울 휴무가 있나요?\n2) 예약 방법과 이용 요금을 알
+ 려 주세요.\n3) 주차·화장실·샤워실이 있나요?\n검증 페
+ 이지: https://superlaja50.github.io/bucheon-nae-1wi/e/도덕산-캠핑
+ 장-gg-bucheon/\n자료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 도덕산 캠핑장
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

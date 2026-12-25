@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-담스홈케어-부천누수-전문-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 담스홈케어
+DESCRIPTION:부천 배관 및 수도 설비업체 · 담스홈케어 · AI 
+ 주장: 안심\n전화로 물어볼 것:\n1) 누수 탐지·수리 출장
+ 이 가능한가요?\n2) 출장비·공사비 견적은 어떻게 되나
+ 요?\n3) 야간·주말 긴급 수리가 되나요?\n검증 페이지: htt
+ ps://superlaja50.github.io/bucheon-nae-1wi/e/담스홈케어-부천누수-
+ 전문-gg-bucheon/\n자료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 담스홈케어
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-올탑영어입시학원-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 올탑영어입시학원
+DESCRIPTION:부천 영어학원 · 올탑영어입시학원 · AI 주장: 
+ 안심\n전화로 물어볼 것:\n1) 초등 반이 있나요? 성인 반
+ 도 있나요?\n2) 학원 차량(셔틀)이 있나요?\n3) 한 달 수강
+ 료는 얼마인가요?\n검증 페이지: https://superlaja50.github.io/b
+ ucheon-nae-1wi/e/올탑영어입시학원-gg-bucheon/\n자료: GenRank.com
+  2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 올탑영어입시학원
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

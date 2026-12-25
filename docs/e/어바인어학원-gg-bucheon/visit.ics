@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-어바인어학원-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 어바인어학원
+DESCRIPTION:부천 영어학원 · 어바인어학원 · AI 주장: 안심\
+ n전화로 물어볼 것:\n1) 초등 반이 있나요? 성인 반도 있
+ 나요?\n2) 학원 차량(셔틀)이 있나요?\n3) 한 달 수강료는 
+ 얼마인가요?\n검증 페이지: https://superlaja50.github.io/bucheon-
+ nae-1wi/e/어바인어학원-gg-bucheon/\n자료: GenRank.com 2026-12-20 
+ 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 어바인어학원
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

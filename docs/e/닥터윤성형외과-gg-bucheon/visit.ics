@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-닥터윤성형외과-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 닥터윤성형외과
+DESCRIPTION:부천 성형외과 · 닥터윤성형외과 · AI 주장: 안
+ 심\n전화로 물어볼 것:\n1) 첫 상담 예약이 필요한가요?\n2
+ ) 수술 전후 사진 상담이 가능한가요?\n3) 토요일 상담이 
+ 되나요?\n검증 페이지: https://superlaja50.github.io/bucheon-nae-1w
+ i/e/닥터윤성형외과-gg-bucheon/\n자료: GenRank.com 2026-12-20 측
+ 정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 닥터윤성형외과
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

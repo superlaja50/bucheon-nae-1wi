@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-봄홈클린-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 봄홈클린
+DESCRIPTION:부천 청소업체 · 봄홈클린 · AI 주장: 안심\n전
+ 화로 물어볼 것:\n1) 이사·입주 청소 견적은 어떻게 하나
+ 요?\n2) 예약 가능한 날짜와 소요 시간을 알려 주세요.\n3)
+  세제·장비·인원이 포함되나요?\n검증 페이지: https://sup
+ erlaja50.github.io/bucheon-nae-1wi/e/봄홈클린-gg-bucheon/\n자료: Gen
+ Rank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 봄홈클린
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

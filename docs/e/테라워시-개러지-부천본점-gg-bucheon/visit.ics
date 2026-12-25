@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-테라워시-개러지-부천본점-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 테라워시 개러지 부천본점
+DESCRIPTION:부천 세차 및 디테일링 · 테라워시 개러지 부천
+ 본점 · AI 주장: 예약제\n전화로 물어볼 것:\n1) 예약제로 
+ 운영하나요?\n2) 소요 시간과 요금을 알려 주세요.\n3) 실
+ 내·실외 세차 모두 가능한가요?\n검증 페이지: https://supe
+ rlaja50.github.io/bucheon-nae-1wi/e/테라워시-개러지-부천본점-gg
+ -bucheon/\n자료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 테라워시 개러지 부천
+ 본점
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

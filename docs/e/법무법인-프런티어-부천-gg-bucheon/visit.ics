@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-법무법인-프런티어-부천-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 법무법인 프런티어 부천
+DESCRIPTION:부천 형사 전문 변호사 · 법무법인 프런티어 부
+ 천 · AI 주장: 안심\n전화로 물어볼 것:\n1) 형사 사건 첫 
+ 상담이 되나요?\n2) 선임 비용과 진행 기간을 알려 주세
+ 요.\n3) 경찰 조사 동석이 가능한가요?\n검증 페이지: https
+ ://superlaja50.github.io/bucheon-nae-1wi/e/법무법인-프런티어-부
+ 천-gg-bucheon/\n자료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 법무법인 프런티어 부
+ 천
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

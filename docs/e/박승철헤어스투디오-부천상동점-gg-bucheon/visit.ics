@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-박승철헤어스투디오-부천상동점-gg-bucheon@ai-verify-bu
+ cheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 박승철헤어스투디오 부천상동점
+DESCRIPTION:부천 미용실 · 박승철헤어스투디오 부천상동점
+  · AI 주장: 안심\n전화로 물어볼 것:\n1) 예약 없이 갈 수 
+ 있나요?\n2) 주차가 되나요?\n3) 남성 커트·기장별 가격을
+  알려 주세요.\n검증 페이지: https://superlaja50.github.io/bucheo
+ n-nae-1wi/e/박승철헤어스투디오-부천상동점-gg-bucheon/\n자
+ 료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 박승철헤어스투디오 
+ 부천상동점
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

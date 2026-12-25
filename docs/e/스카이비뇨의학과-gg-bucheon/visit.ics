@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-스카이비뇨의학과-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 스카이비뇨의학과
+DESCRIPTION:부천 비뇨의학과 · 스카이비뇨의학과 · AI 주장
+ : 안심\n전화로 물어볼 것:\n1) 토요일 진료를 하나요?\n2) 
+ 검사 당일 결과를 알 수 있나요?\n3) 예약 없이 방문해도 
+ 되나요?\n검증 페이지: https://superlaja50.github.io/bucheon-nae-1w
+ i/e/스카이비뇨의학과-gg-bucheon/\n자료: GenRank.com 2026-12-20 
+ 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 스카이비뇨의학과
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

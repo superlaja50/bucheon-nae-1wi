@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-아트앤하트-부천소사-원-미술학원-gg-bucheon@ai-verify-
+ bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 아트앤하트 부천소사 원 미술학원
+DESCRIPTION:부천 미술학원 · 아트앤하트 부천소사 원 미술
+ 학원 · AI 주장: 안심\n전화로 물어볼 것:\n1) 초등 저학년
+  반이 있나요? 성인 수업도 있나요?\n2) 한 달 수강료와 
+ 재료비는 얼마인가요?\n3) 체험 수업이 있나요? 차량 운
+ 행을 하나요?\n검증 페이지: https://superlaja50.github.io/bucheon
+ -nae-1wi/e/아트앤하트-부천소사-원-미술학원-gg-bucheon/\n자
+ 료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 아트앤하트 부천소사 
+ 원 미술학원
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cat-services-beauty-spa@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 참손길지압마사지힐링센터 부천점
+DESCRIPTION:부천 스파 및 마사지 · 참손길지압마사지힐링
+ 센터 부천점 · AI 주장: 안심\n전화로 물어볼 것:\n1) 예약
+ 이 필수인가요?\n2) 주말·야간 예약이 되나요?\n3) 요금과
+  코스 시간을 알려 주세요.\n검증 페이지: https://superlaja50
+ .github.io/bucheon-nae-1wi/c/services-beauty-spa/\n자료: GenRank.com 202
+ 6-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 참손길지압마사지힐링
+ 센터 부천점
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-로앤산부인과의원-부천-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 로앤산부인과의원 부천
+DESCRIPTION:부천 산부인과 · 로앤산부인과의원 부천 · AI 
+ 주장: 안심\n전화로 물어볼 것:\n1) 산전 검사·출산 예약
+ 을 받고 있나요?\n2) 토요일에도 진료하나요?\n3) 여성 전
+ 문의 선생님이 계신가요?\n검증 페이지: https://superlaja50.g
+ ithub.io/bucheon-nae-1wi/e/로앤산부인과의원-부천-gg-bucheon/\n
+ 자료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 로앤산부인과의원 부
+ 천
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

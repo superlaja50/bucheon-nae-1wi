@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-슬림업의원-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 슬림업의원
+DESCRIPTION:부천 비만 및 다이어트 클리닉 · 슬림업의원 · 
+ AI 주장: 안심\n전화로 물어볼 것:\n1) 비만 관련 보험 진
+ 료가 되나요?\n2) 첫 상담에 필요한 검사가 있나요?\n3) 주
+ 사·처방 비용은 어떻게 되나요?\n검증 페이지: https://supe
+ rlaja50.github.io/bucheon-nae-1wi/e/슬림업의원-gg-bucheon/\n자료: G
+ enRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 슬림업의원
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-메가플란트치과의원-부천-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 메가플란트치과의원 부천
+DESCRIPTION:부천 치과 · 메가플란트치과의원 부천 · AI 주
+ 장: 안심\n전화로 물어볼 것:\n1) 야간·토요일 진료를 하
+ 나요?\n2) 임플란트·교정 상담이 가능한가요?\n3) 예약 없
+ 이 방문해도 되나요?\n검증 페이지: https://superlaja50.github.
+ io/bucheon-nae-1wi/e/메가플란트치과의원-부천-gg-bucheon/\n자
+ 료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 메가플란트치과의원 
+ 부천
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

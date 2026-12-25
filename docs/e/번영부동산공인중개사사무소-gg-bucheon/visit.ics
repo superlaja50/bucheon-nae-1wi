@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-번영부동산공인중개사사무소-gg-bucheon@ai-verify-bucheo
+ n
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 번영부동산공인중개사사무소
+DESCRIPTION:부천 부동산 중개업소 · 번영부동산공인중개사
+ 사무소 · AI 주장: 안심\n전화로 물어볼 것:\n1) 중개보수 
+ 요율은 어떻게 되나요?\n2) 매물 확인 전 예약이 필요한
+ 가요?\n3) 전세·월세 매물이 있나요?\n검증 페이지: https:/
+ /superlaja50.github.io/bucheon-nae-1wi/e/번영부동산공인중개사사
+ 무소-gg-bucheon/\n자료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 번영부동산공인중개사
+ 사무소
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

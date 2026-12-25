@@ -226,6 +226,63 @@ STATUS_DESC = {
 CONSENSUS_LABEL = {6: "만장일치", "major": "다수 합의", "split": "의견 분열"}
 
 
+# ───────────────────────── v4: 경량 색인·실행 카드(.ics) ─────────────────────────
+STATUS_CODE = {"ok": 0, "note": 1, "warn": 2, "danger": 3}
+KST_TZ = datetime.timezone(datetime.timedelta(hours=9))
+# 미리 만들어 두는 .ics 알림 시각(JS가 없거나 링크를 바로 열 때). 다음 영업일(월) 09:00 KST.
+VISIT_SLOT_KST = datetime.datetime(2026, 12, 28, 9, 0)
+
+
+def ics_escape(s):
+    return (str(s).replace("\\", "\\\\").replace("\r\n", "\n").replace("\n", "\\n")
+            .replace(";", "\\;").replace(",", "\\,"))
+
+
+def ics_fold(line):
+    """RFC 5545 줄 접기 — UTF-8 바이트 기준 75옥텟(이어지는 줄은 74)씩."""
+    line = str(line)
+    out, cur, first = [], line, True
+    while cur:
+        limit = 75 if first else 74
+        b = 0
+        i = 0
+        while i < len(cur):
+            w = len(cur[i].encode("utf-8"))
+            if b + w > limit:
+                break
+            b += w
+            i += 1
+        if i == 0:
+            i = 1
+        out.append(("" if first else " ") + cur[:i])
+        cur = cur[i:]
+        first = False
+    return "\r\n".join(out)
+
+
+def visit_ics(uid, name, cat, label, qs, url, start_kst=None):
+    """전화 확인 알림 .ics — 요약(업체·업종), 메모에 전화 질문 3개·페이지 주소·출처."""
+    start = start_kst or VISIT_SLOT_KST
+    su = start.replace(tzinfo=KST_TZ).astimezone(datetime.timezone.utc)
+    eu = su + datetime.timedelta(minutes=30)
+    z = lambda d: d.strftime("%Y%m%dT%H%M%SZ")
+    desc = ["부천 " + cat + (" · " + name if name else "") + (" · AI 주장: " + label if label else ""), "전화로 물어볼 것:"]
+    for i, q in enumerate(qs, 1):
+        desc.append(f"{i}) {q}")
+    desc.append("검증 페이지: " + url)
+    desc.append("자료: GenRank.com " + WEEK_START + " 측정")
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ai-verify-bucheon//v4 KO", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+             "BEGIN:VEVENT", "UID:" + uid + "@ai-verify-bucheon",
+             "DTSTAMP:" + z(datetime.datetime(2026, 12, 26, 3, 0, tzinfo=datetime.timezone.utc)),
+             "DTSTART:" + z(su), "DTEND:" + z(eu),
+             "SUMMARY:" + ics_escape("전화 확인 — " + (name or ("부천 " + cat))),
+             "DESCRIPTION:" + ics_escape("\n".join(desc)),
+             "BEGIN:VALARM", "ACTION:DISPLAY",
+             "DESCRIPTION:" + ics_escape("전화로 물어볼 것 3개 — " + (name or cat)),
+             "TRIGGER:PT0M", "END:VALARM", "END:VEVENT", "END:VCALENDAR"]
+    return "\r\n".join(ics_fold(l) for l in lines) + "\r\n"
+
+
 # ───────────────────────── 유틸 ─────────────────────────
 def load(p):
     return json.loads(pathlib.Path(p).read_text(encoding="utf-8"))
@@ -709,7 +766,7 @@ CSS = r"""
 @font-face{font-family:"Plex";src:url("../assets/fonts/IBMPlexSansKR-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
 @font-face{font-family:"Myeongjo";src:url("../assets/fonts/NanumMyeongjo-ExtraBold.ttf") format("truetype");font-weight:800;font-display:swap}
 :root{
-  --paper:#f2ede1; --sheet:#faf7ee; --ink:#181612; --ink2:#4b463d; --ink3:#7a7366;
+  --paper:#f2ede1; --sheet:#faf7ee; --ink:#181612; --ink2:#4b463d; --ink3:#6e675a;
   --rule:#c4baa6; --rule2:#ddd5c4;
   --danger:#9b2317; --warn:#8a5606; --ok:#1e5a41; --note:#3a5a6b;
   --maxw:1240px;
@@ -931,7 +988,7 @@ aside .box h3{font-size:15px;margin:0 0 6px;font-weight:700;letter-spacing:.01em
 .hist-table th,.hist-table td{padding:4px 2px;text-align:center;border-bottom:1px solid var(--rule2);font-variant-numeric:tabular-nums;white-space:nowrap}
 .hist-table th:first-child,.hist-table td:first-child{text-align:left;max-width:104px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hist-table th{font-weight:600;color:var(--ink3);font-size:11px}
-.hist-table td.z{color:var(--rule)}
+.hist-table td.z{color:var(--ink3)}
 
 table.pm{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
 table.pm th,table.pm td{border-bottom:1px solid var(--rule2);padding:7px 6px;text-align:left}
@@ -1020,7 +1077,7 @@ pre.code{overflow:auto;padding:14px 16px;border:1.5px solid #c4baa6;background:#
   aside .box a,.callout .call-go a,main p.small a{display:inline-flex;align-items:center;min-height:44px}
   .foot-links a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
   .ics a,.crumb a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
-  .qf-next a{display:inline-flex;align-items:center;min-height:44px}
+  .qf-next a,.qf-more a{display:inline-flex;align-items:center;min-height:44px}
   .mast-strip{flex-wrap:wrap;row-gap:2px}
 }
 @media(max-width:390px){
@@ -1031,12 +1088,92 @@ pre.code{overflow:auto;padding:14px 16px;border:1.5px solid #c4baa6;background:#
   .kpi b{font-size:24px}
   .catrow .cgen{white-space:normal}
 }
+
+/* ── v4: 접근성 기본값 — 포커스 링·모션 최소화·스크린리더 전용 ── */
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+
+/* ── v4: 실행 카드 — 오늘 바로 전화·방문 확인 기록(.ics · localStorage) ── */
+.act{margin:22px 0 0;border:2px solid var(--ink);background:var(--sheet);padding:16px 18px 14px}
+.act h2{font-family:"Myeongjo",serif;font-weight:800;font-size:clamp(20px,2.2vw,25px);line-height:1.25;letter-spacing:-.01em;margin:0}
+.act h3{font-family:"Plex",system-ui,sans-serif;font-weight:700;font-size:14.5px;line-height:1.4;letter-spacing:.01em;margin:0 0 8px}
+.act-now{margin:6px 0 0;font-size:13.5px;font-weight:600;line-height:1.5;color:var(--ink)}
+.act-claim{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:10px 0 0;padding:8px 0 0;border-top:1px solid var(--rule);font-size:13.5px;color:var(--ink2)}
+.act-claim .act-k{font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--ink3)}
+.act-claim b{color:var(--ink)}
+.act-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 24px;margin:12px 0 0}
+@media(max-width:760px){.act-grid{grid-template-columns:1fr}}
+.act-box{border-top:1px solid var(--ink);padding:10px 0 0;min-width:0}
+.act-qs{list-style:none;margin:0;padding:0}
+.act-q{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:8px 0;border-bottom:1px solid var(--rule2);font-size:14.5px;line-height:1.45;cursor:pointer}
+.act-q:last-child{border-bottom:0}
+.act-q input{flex:0 0 auto;width:22px;height:22px;margin:1px 0 0;accent-color:var(--ink)}
+.act-q .qn{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--ink3)}
+.act-q input:checked + span{color:var(--ink2);text-decoration:line-through}
+.act-btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:600 14px/1.25 "Plex",system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer;-webkit-appearance:none;appearance:none}
+.btn:hover,.btn:focus{background:var(--ink);color:var(--paper)}
+.btn-ics{border-color:var(--ok);color:var(--ok)}
+.btn-ics:hover,.btn-ics:focus{background:var(--ok);border-color:var(--ok);color:var(--paper)}
+.act-res{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+@media(max-width:420px){.act-res{grid-template-columns:1fr}}
+.act-r{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 10px;border:1px solid var(--rule);background:#fffdf7;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer}
+.act-r:hover{border-color:var(--ink)}
+.act-r input{width:20px;height:20px;margin:0;flex:0 0 auto;accent-color:var(--ink)}
+.act-r:has(input:checked){background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.act-memo-l{display:block;margin:10px 0 4px;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink2)}
+.act-memo{display:block;width:100%;min-height:64px;padding:10px 12px;border:1.5px solid var(--ink2);background:#fffdf7;color:var(--ink);font:400 16px/1.5 "Plex",system-ui,sans-serif;resize:vertical}
+.act-memo:focus{outline:3px solid var(--ink);outline-offset:1px}
+.act-verdict{margin:10px 0 0;padding:8px 10px;border-left:4px solid var(--rule);background:var(--paper);font-size:13.5px;line-height:1.5;color:var(--ink2)}
+.act-verdict b{color:var(--ink)}
+.act-verdict.is-match{border-left-color:var(--ok)}
+.act-verdict.is-match b{color:var(--ok)}
+.act-verdict.is-mismatch{border-left-color:var(--danger)}
+.act-verdict.is-mismatch b{color:var(--danger)}
+.act-saved{margin:6px 0 0;color:var(--ink3)}
+.act-foot{margin:10px 0 0;color:var(--ink3)}
+.mybadge{display:inline-block;font-size:11.5px;font-weight:700;line-height:1.55;letter-spacing:.02em;padding:2px 7px;border:1px solid var(--ok);color:var(--ok);white-space:nowrap}
+.mybadge.is-mismatch{border-color:var(--danger);color:var(--danger)}
+.act-cat{margin:18px 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;align-items:center}
+@media(max-width:700px){.act-cat{grid-template-columns:1fr}}
+.act-cat h2{grid-column:1 / -1;font-size:clamp(19px,2vw,22px)}
+.act-cat .act-now,.act-cat .act-desc{grid-column:1 / -1}
+.act-cat .act-desc{margin:2px 0 0;font-size:13.5px;line-height:1.55;color:var(--ink2)}
+.act-cat .act-desc b{color:var(--ink)}
+.act-cat .act-btns{margin:6px 0 0}
+.act-cat .act-summary{grid-column:1 / -1;margin:8px 0 0;padding:8px 0 0;border-top:1px solid var(--rule);font-size:13.5px;line-height:1.55;color:var(--ink2)}
+.act-cat .act-summary b{color:var(--ink)}
+
+/* ── v4: 좁은 화면(≤560px) 표 → 카드 리플로우 ── */
+@media(max-width:560px){
+  table.pm,table.pm tbody,table.pm tr,table.pm td{display:block}
+  table.pm tr:first-child{display:none}
+  table.pm tr{border:1px solid var(--rule);background:var(--sheet);padding:8px 10px;margin:0 0 8px}
+  table.pm td{border:0;padding:2px 0;text-align:left}
+  table.pm td.n{text-align:left}
+  table.pm td:first-child{font-weight:700;font-size:15px}
+  table.pm td[data-label]::before{content:attr(data-label);display:block;margin-top:6px;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--ink3)}
+  table.pm td:first-child[data-label]::before{display:none}
+  table.pm a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+  table.hist-table,table.hist-table tbody,table.hist-table tr,table.hist-table td{display:block}
+  table.hist-table tr:first-child{display:none}
+  table.hist-table tr{border:1px solid var(--rule);background:var(--sheet);padding:8px 10px;margin:0 0 8px}
+  table.hist-table td{border:0;display:flex;justify-content:space-between;gap:12px;text-align:left;padding:3px 0;max-width:none;white-space:normal}
+  table.hist-table td:first-child{font-weight:700;font-size:15px;margin-bottom:4px}
+  table.hist-table td[data-label]::before{content:attr(data-label);flex:0 0 auto;font-size:12px;color:var(--ink3);order:-1}
+}
+
 """
 
 JS = r"""
 (function(){
   var $=function(s,c){return (c||document).querySelector(s)};
   var $$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+  var STATUS_KO={danger:'종료 의심',warn:'변동 주의',note:'예약제',ok:'안심'};
 
   /* ── 1. 업종 페이지 상태 필터 ── */
   var bar=$('[data-filterbar]');
@@ -1058,46 +1195,39 @@ JS = r"""
     apply('all');
   }
 
-  /* ── 2. 첫 화면 업종·업체 찾기 (히어로 최상단) ── */
+  /* ── 2. 첫 화면 업종·업체 찾기 (v4) ──
+     · 업종 60개 + 대표 업체 60곳(4주 1위)은 첫 HTML에서 즉시 검색
+     · 업체 3,030곳 전체 색인은 경량 형식(약 105KB)을 조용히 불러와 도착하면 자동으로 덧붙임
+     · 응답 지연 경고 문구를 띄우지 않는다 */
   var q=$('#catsearch');
   if(q){
     var crows=$$('#fields .catrow');
-    var ccnt=$('#catcount');
-    var st=$('#qfstatus');
-    var res=$('#qfresults');
-    var more=$('#qfmore');
-    var clear=$('#qfclear');
+    var ccnt=$('#catcount'), st=$('#qfstatus'), res=$('#qfresults'), more=$('#qfmore'), clear=$('#qfclear');
     var catsDom=crows.map(function(r){
-      var a=r.querySelector('.cname');
-      return {n:a?a.textContent:'', u:a?a.getAttribute('href'):''};
+      var a=r.querySelector('.cname'), tb=r.querySelector('.ctop b'), cn=r.querySelector('.ctop .cn');
+      return {n:a?a.textContent:'', u:a?a.getAttribute('href'):'',
+              top:tb?tb.textContent:'', tu:r.getAttribute('data-top-href')||'', ts:r.getAttribute('data-top-status')||'',
+              cn:cn?cn.textContent:''};
     });
-    var index=null, indexState='idle';
-    var SLOW_MS=1500, TIMEOUT_MS=5000;
     var norm=function(s){ return (s||'').toLowerCase().replace(/\s+/g,''); };
     var setStatus=function(txt,cls){ if(!st) return; st.textContent=txt||''; st.className='qf-status'+(cls?' '+cls:''); };
-    var loadIndex=function(){
-      if(indexState==='loading'||indexState==='slow'||indexState==='ready') return;
-      indexState='loading';
-      setStatus('업체 검색 색인을 불러오는 중… 잠시만 기다려 주세요.');
-      var slowT=setTimeout(function(){
-        if(indexState==='loading'){ indexState='slow'; setStatus('색인 응답이 느립니다 — 계속 기다리는 중입니다. 업종 이름은 아래 60개 업종 목록에서 지금 바로 걸러집니다.','is-slow'); }
-      }, SLOW_MS);
-      var ctrl=(typeof AbortController!=='undefined')?new AbortController():null;
-      var to=setTimeout(function(){ if(ctrl) ctrl.abort(); }, TIMEOUT_MS);
-      fetch(q.getAttribute('data-index')||'assets/search-index.json', ctrl?{signal:ctrl.signal}:undefined)
-        .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
-        .then(function(j){
-          clearTimeout(slowT); clearTimeout(to);
-          index=j; indexState='ready';
-          setStatus('업체 '+(j.n||0).toLocaleString()+'곳 검색 준비됨 — 이름을 넣으면 업종·업체가 바로 나옵니다.');
-          if((q.value||'').trim()) run();
-        })
-        .catch(function(e){
-          clearTimeout(slowT); clearTimeout(to);
-          indexState='error';
-          var why=(e&&e.name==='AbortError')?'응답 시간 초과':((e&&e.message)||'네트워크 오류');
-          setStatus('업체 색인을 불러오지 못했습니다('+why+') — 업종 이름은 아래 60개 업종 목록에서 걸러지고, 브라우저 찾기(Ctrl+F)도 그대로 됩니다.','is-warn');
-        });
+    var IDLE_HINT='업종 이름 60개는 지금 바로 거릅니다 — 대표 업체 60곳도 바로 나오고, 업체 3,030곳 전체 색인은 준비되는 대로 자동으로 붙습니다.';
+    var index=null, ents=null, indexState='idle';
+    var flat=function(j){
+      var arr=[], gs=(j&&j.g)||[];
+      for(var gi=0;gi<gs.length;gi++){
+        var g=gs[gi], key=g.k||'', rws=g.e||[];
+        for(var i=0;i<rws.length;i++){
+          var r=rws[i], nm=r[0], link=r[1]||'', code=r[2], url;
+          if(link==='e') url='e/'+nm.replace(/ /g,'-')+'-gg-bucheon/index.html';
+          else if(link.indexOf('e:')===0) url='e/'+link.slice(2)+'/index.html';
+          else if(link==='a') url='c/'+key+'/index.html#'+nm.replace(/ /g,'-')+'-gg-bucheon';
+          else if(link.indexOf('a:')===0) url='c/'+key+'/index.html#'+link.slice(2);
+          else url='c/'+key+'/index.html';
+          arr.push([nm, gi, url, (typeof code==='number')?code:0]);
+        }
+      }
+      return arr;
     };
     var li=function(href,title,meta){
       var el=document.createElement('li');
@@ -1106,7 +1236,33 @@ JS = r"""
       var m=document.createElement('span'); m.className='rmeta'; m.textContent=meta;
       a.appendChild(b); a.appendChild(m); el.appendChild(a); return el;
     };
-    var STATUS_KO={danger:'종료 의심',warn:'변동 주의',note:'예약제',ok:'안심'};
+    var slowT=null;
+    var startLoad=function(){
+      if(indexState!=='idle') return;
+      indexState='loading';
+      slowT=setTimeout(function(){
+        if(indexState==='loading'){
+          indexState='slow';
+          if((q.value||'').trim()) run();
+          else setStatus(IDLE_HINT);
+        }
+      }, 8000);
+      fetch(q.getAttribute('data-index')||'assets/search-index.json')
+        .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+        .then(function(j){
+          clearTimeout(slowT);
+          index=j; ents=flat(j); indexState='ready';
+          if((q.value||'').trim()) run();
+          else setStatus('업체 '+(j.n||ents.length).toLocaleString()+'곳 색인 준비됨 — 업종 60개와 함께 이름으로 바로 찾습니다.');
+        })
+        .catch(function(e){
+          clearTimeout(slowT);
+          indexState='error';
+          var why=(e&&e.name==='AbortError')?'응답 시간 초과':((e&&e.message)||'네트워크 오류');
+          if((q.value||'').trim()) run();
+          else setStatus('업체 색인을 불러오지 못했습니다('+why+') — 업종 이름 60개는 그대로 검색되고, 아래 목록에서 업체를 찾을 수 있습니다.','is-warn');
+        });
+    };
     var run=function(){
       var raw=(q.value||'').trim(), t=norm(raw);
       if(clear) clear.hidden=!raw;
@@ -1121,38 +1277,57 @@ JS = r"""
       if(!res) return;
       while(res.firstChild) res.removeChild(res.firstChild);
       if(more) more.textContent='';
-      if(!t){ res.hidden=true; return; }
+      if(!t){
+        res.hidden=true;
+        if(indexState==='ready') setStatus('업체 '+(index.n||0).toLocaleString()+'곳 색인 준비됨 — 업종 60개와 함께 이름으로 바로 찾습니다.');
+        else if(indexState==='error') setStatus('업체 색인을 불러오지 못했습니다 — 업종 이름 60개는 그대로 검색되고, 아래 목록에서 업체를 찾을 수 있습니다.','is-warn');
+        else setStatus(IDLE_HINT);
+        return;
+      }
       res.hidden=false;
       var shown=0;
       catsDom.forEach(function(c){ if(shown<6 && norm(c.n).indexOf(t)>-1){ res.appendChild(li(c.u,c.n,'업종')); shown++; } });
       var eShown=0;
-      if(index && index.entities){
-        for(var i=0;i<index.entities.length && eShown<12;i++){
-          var e=index.entities[i];
-          if(norm(e[0]).indexOf(t)>-1){ res.appendChild(li(e[2], e[0], e[1]+' · '+(STATUS_KO[e[3]]||''))); eShown++; }
+      if(ents){
+        for(var i=0;i<ents.length && eShown<12;i++){
+          var e=ents[i];
+          if(norm(e[0]).indexOf(t)>-1){
+            res.appendChild(li(e[2], e[0], (catsDom[e[1]]?catsDom[e[1]].n:'')+(STATUS_KO[e[3]]?(' · '+STATUS_KO[e[3]]):'')));
+            eShown++;
+          }
+        }
+      } else {
+        for(var k=0;k<catsDom.length && eShown<12;k++){
+          var c=catsDom[k];
+          if(c.top && norm(c.top).indexOf(t)>-1){
+            res.appendChild(li(c.tu||c.u, c.top, c.n+' · 대표 1위'+(STATUS_KO[c.ts]?(' · '+STATUS_KO[c.ts]):'')));
+            eShown++;
+          }
         }
       }
       if(more && n) more.innerHTML='<a href="#fields">아래 60개 업종 목록에서 '+n+'개 업종 보기 ↓</a>';
-      if(!shown && !eShown){
-        if(indexState==='ready') setStatus('‘'+raw+'’에 해당하는 업종·업체가 없습니다. 다른 낱말로 찾아보세요 (예: 캠핑장, 소아과, 꽃집).','is-warn');
-        else if(indexState==='error') setStatus('‘'+raw+'’에 해당하는 업종이 목록에 없습니다. 업체 검색 색인을 불러오지 못해 업체 이름은 찾지 못했습니다.','is-warn');
-        else setStatus('‘'+raw+'’에 해당하는 업종이 목록에 없습니다. 업체 색인을 기다리는 중…','is-slow');
-      } else if(indexState==='ready'){
-        setStatus('‘'+raw+'’ 검색 결과 — 업종 '+shown+'개 · 업체 '+eShown+'곳');
+      if(indexState==='ready'){
+        if(!shown && !eShown) setStatus('‘'+raw+'’에 해당하는 업종·업체가 없습니다. 다른 낱말로 찾아보세요 (예: 캠핑장, 소아과, 꽃집).','is-warn');
+        else setStatus('‘'+raw+'’ 검색 결과 — 업종 '+shown+'개 · 업체 '+eShown+'곳');
       } else if(indexState==='error'){
-        setStatus('‘'+raw+'’ 검색 결과 — 업종 '+shown+'개 (업체 색인은 불러오지 못했습니다)','is-warn');
+        if(!shown && !eShown) setStatus('‘'+raw+'’에 해당하는 업종·대표 업체가 없습니다. 업체 색인을 불러오지 못해 전체 업체 이름은 찾지 못했습니다.','is-warn');
+        else setStatus('‘'+raw+'’ 검색 결과 — 업종 '+shown+'개 · 대표 업체 '+eShown+'곳 (전체 색인은 불러오지 못했습니다)','is-warn');
+      } else if(indexState==='slow' || indexState==='loading'){
+        if(!shown && !eShown) setStatus('‘'+raw+'’에 해당하는 업종이 목록에 없습니다. 대표 업체 60곳에도 없습니다 — 전체 업체 색인이 붙으면 자동으로 다시 찾아 드립니다.');
+        else setStatus('‘'+raw+'’ 검색 결과 — 업종 '+shown+'개 · 대표 업체 '+eShown+'곳 (전체 3,030곳 색인이 붙으면 자동으로 더 찾아 드립니다)');
       } else {
-        setStatus('‘'+raw+'’ 검색 결과 — 업종 '+shown+'개 · 업체 색인을 불러오는 중…', indexState==='slow'?'is-slow':'');
+        if(!shown && !eShown) setStatus('‘'+raw+'’에 해당하는 업종·업체가 없습니다. 다른 낱말로 찾아보세요 (예: 캠핑장, 소아과, 꽃집).','is-warn');
+        else setStatus('‘'+raw+'’ 검색 결과 — 업종 '+shown+'개 · 업체 '+eShown+'곳');
       }
     };
-    q.addEventListener('input', function(){ loadIndex(); run(); });
-    q.addEventListener('focus', function(){ loadIndex(); });
+    q.addEventListener('input', function(){ startLoad(); run(); });
+    q.addEventListener('focus', function(){ startLoad(); });
     if(clear) clear.addEventListener('click', function(){ q.value=''; run(); q.focus(); });
-    if((q.value||'').trim()) run();
-    loadIndex();
+    if((q.value||'').trim()){ startLoad(); run(); } else { setStatus(IDLE_HINT); }
+    startLoad();
   }
 
-  /* ── 3. 자료 상태(fetch_status.json) — 로딩·느린 응답·실패 안내 ── */
+  /* ── 3. 자료 상태(fetch_status.json) — 조용한 확인·실패 안내 ── */
   var ds=$$('[data-fetchstatus]');
   if(ds.length && typeof fetch==='function'){
     var week=ds[0].getAttribute('data-week')||'';
@@ -1160,24 +1335,214 @@ JS = r"""
     var base='마지막으로 받은 판('+week+') 기준 화면을 그대로 보여 줍니다.';
     var fmt=function(s){ if(!s) return '기록 없음'; return String(s).replace('T',' ').replace(/\+\d\d:\d\d$|Z$/,'')+' UTC'; };
     var render=function(txt,cls){ ds.forEach(function(el){ el.textContent=txt; el.className='datastatus'+(cls?' '+cls:''); }); };
-    var sT=setTimeout(function(){ render('자료 상태 응답이 느립니다 — 확인 중입니다. '+base,'is-slow'); }, 4000);
+    var sT=setTimeout(function(){ render('자료 상태 확인이 늦어지고 있습니다. '+base,'is-slow'); }, 8000);
     var ctrl2=(typeof AbortController!=='undefined')?new AbortController():null;
-    var rT=setTimeout(function(){ if(ctrl2) ctrl2.abort(); }, 8000);
+    var rT=setTimeout(function(){ if(ctrl2) ctrl2.abort(); }, 12000);
     fetch(url, ctrl2?{signal:ctrl2.signal}:undefined)
       .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
       .then(function(j){
         clearTimeout(sT); clearTimeout(rT);
         if(j && j.ok===false){
-          render('⚠ GenRank.com API에서 새 자료를 받지 못해 '+base+' (오류: '+(j.error||'응답 없음')+')','is-warn');
+          render('주의 — GenRank.com API에서 새 자료를 받지 못해 '+base+' (오류: '+(j.error||'응답 없음')+')','is-warn');
         } else {
           render('자료 상태 정상 · '+(j.week_start||week)+' 판 · 마지막 갱신 '+fmt(j.last_success)+' (data/fetch_status.json)');
         }
       })
       .catch(function(e){
         clearTimeout(sT); clearTimeout(rT);
-        var why=(e&&e.name==='AbortError')?'응답 시간 초과(8초)':((e&&e.message)||'네트워크 오류');
-        render('자료 상태 파일(data/fetch_status.json)을 불러오지 못했습니다('+why+'). '+base,'is-warn');
+        var why=(e&&e.name==='AbortError')?'응답 시간 초과(12초)':((e&&e.message)||'네트워크 오류');
+        render('자료 상태 파일(data/fetch_status.json)을 확인하지 못했습니다('+why+'). '+base,'is-warn');
       });
+  }
+
+  /* ── 4. v4 실행 카드 — 직접 확인 기록(localStorage) · 캘린더(.ics) ── */
+  var actData=null;
+  var adEl=$('#actdata');
+  if(adEl){ try{ actData=JSON.parse(adEl.textContent); }catch(e){ actData=null; } }
+  var KSB='grb.v4.check.';
+  var storeOK=true;
+  var storeGet=function(k){ try{ var s=localStorage.getItem(k); return s?JSON.parse(s):null; }catch(e){ storeOK=false; return null; } };
+  var storeSet=function(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(e){ storeOK=false; return false; } };
+  var pad2=function(n){ return (n<10?'0':'')+n; };
+  var hhmm=function(d){ return pad2(d.getHours())+':'+pad2(d.getMinutes()); };
+  var nowHint=function(){
+    var d=new Date(), day=d.getDay(), h=d.getHours();
+    var t='지금 '+hhmm(d)+' · ';
+    if(day===0) return t+'일요일 — 오늘은 대부분 휴무입니다. 내일(월) 오전 9시 알림으로 받아 두세요.';
+    if(day===6){
+      if(h<9) return t+'토요일 오전 9시 전 — 토요일 진료·영업 여부를 먼저 확인하세요.';
+      if(h<18) return t+'토요일 — 주말 영업·진료 시간이 평일과 다를 수 있습니다. 첫 질문은 ‘토요일·일요일에 진료하나요?’입니다.';
+      return t+'토요일 저녁 6시 이후 — 영업이 끝났을 수 있습니다. 월요일 오전 9시 알림으로 받아 두세요.';
+    }
+    if(h<9) return t+'오전 9시 전 — 이른 시간이라 연결이 어려울 수 있습니다. 9시 이후에 다시 걸어 보세요.';
+    if(h>=18) return t+'저녁 6시 이후 — 영업시간이 끝났을 수 있습니다. 내일 오전 9시 알림으로 받아 두세요.';
+    return t+'전화하기 좋은 시간대입니다 — 질문 3개를 순서대로 물어보세요.';
+  };
+  var nextCallSlot=function(){
+    var d=new Date();
+    var c=new Date(d.getFullYear(), d.getMonth(), d.getDate(), 9, 0, 0, 0);
+    if(c.getDay()!==0 && d.getHours()<8) return c;
+    for(var i=0;i<7;i++){
+      c.setDate(c.getDate()+1);
+      if(c.getDay()!==0) return c;
+    }
+    return c;
+  };
+  var icsEsc=function(s){ return String(s==null?'':s).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,'); };
+  var icsFold=function(line){
+    var out=[], cur=String(line), first=true;
+    while(cur.length){
+      var limit=first?75:74, bytes=0, i=0;
+      for(; i<cur.length; i++){
+        var cc=cur.charCodeAt(i);
+        var b=cc<128?1:(cc<2048?2:3);
+        if(bytes+b>limit) break;
+        bytes+=b;
+      }
+      if(i===0) i=1;
+      out.push((first?'':' ')+cur.slice(0,i));
+      cur=cur.slice(i); first=false;
+    }
+    return out.join('\r\n');
+  };
+  var icsStamp=function(d){
+    return d.getUTCFullYear()+pad2(d.getUTCMonth()+1)+pad2(d.getUTCDate())+'T'+pad2(d.getUTCHours())+pad2(d.getUTCMinutes())+pad2(d.getUTCSeconds())+'Z';
+  };
+  var buildIcs=function(o, slot){
+    var end=new Date(slot.getTime()+30*60000);
+    var desc=['부천 '+o.cat+(o.name?(' · '+o.name):'')+(o.label?(' · AI 주장: '+o.label):''), '전화로 물어볼 것:'];
+    (o.qs||[]).forEach(function(x,i){ desc.push((i+1)+') '+x); });
+    if(o.url) desc.push('검증 페이지: '+o.url);
+    if(o.week) desc.push('자료: GenRank.com '+o.week+' 측정');
+    var lines=[
+      'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ai-verify-bucheon//v4 KO','CALSCALE:GREGORIAN','METHOD:PUBLISH',
+      'BEGIN:VEVENT',
+      'UID:'+(o.uid||('grb-'+Date.now()))+'@ai-verify-bucheon',
+      'DTSTAMP:'+icsStamp(new Date()),
+      'DTSTART:'+icsStamp(slot),
+      'DTEND:'+icsStamp(end),
+      'SUMMARY:'+icsEsc('전화 확인 — '+(o.name||('부천 '+o.cat))),
+      'DESCRIPTION:'+icsEsc(desc.join('\n')),
+      'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc('전화로 물어볼 것 3개 — '+(o.name||o.cat)),'TRIGGER:PT0M','END:VALARM',
+      'END:VEVENT','END:VCALENDAR'
+    ];
+    return lines.map(icsFold).join('\r\n')+'\r\n';
+  };
+  var downloadIcs=function(ics, filename){
+    try{
+      var blob=new Blob([ics],{type:'text/calendar;charset=utf-8'});
+      var url=URL.createObjectURL(blob);
+      var a=document.createElement('a');
+      a.href=url; a.download=filename; document.body.appendChild(a); a.click();
+      setTimeout(function(){ URL.revokeObjectURL(url); if(a.parentNode) a.parentNode.removeChild(a); }, 1500);
+      return true;
+    }catch(e){ return false; }
+  };
+  var act=$('[data-act="entity"]');
+  if(act && actData && actData.kind==='entity'){
+    var slug=actData.slug, key=KSB+slug;
+    var qBoxes=$$('[data-qc]', act), radios=$$('input[name="actres"]', act), memo=$('[data-act-memo]', act);
+    var verdict=$('[data-act-verdict]', act), saved=$('[data-act-saved]', act), nowEl=$('[data-act-now]', act);
+    if(nowEl) nowEl.textContent=nowHint();
+    var state=storeGet(key)||{};
+    var applyState=function(){
+      qBoxes.forEach(function(b,i){ b.checked=!!(state.c&&state.c[i]); });
+      radios.forEach(function(r){ r.checked=(state.r===r.value); });
+      if(memo) memo.value=state.m||'';
+    };
+    var verdictFor=function(){
+      var ai=actData.status, r=state.r, cls='is-wait', html='';
+      if(!r && !(state.c&&state.c.some(Boolean)) && !state.m){
+        if(verdict){ verdict.className='act-verdict is-wait'; verdict.innerHTML='<b>아직 기록 없음</b> — 통화 후 결과를 고르면 AI 주장과 나란히 비교해 드립니다.'; }
+        if(saved) saved.textContent='';
+        return;
+      }
+      if(!r){ cls='is-wait'; html='<b>질문 체크·메모만 저장됨</b> — 통화 결과(운영 중 / 휴무·변경 등)를 고르면 AI 주장과 비교합니다.'; }
+      else if(r==='changed'){
+        if(ai==='danger'||ai==='warn'){ cls='is-match'; html='<b>AI 의심과 일치</b> — AI 주장 ‘'+actData.label+'’ · 직접 확인 ‘휴무·종료·변경 확인’'; }
+        else { cls='is-mismatch'; html='<b>AI와 다름</b> — AI 주장은 ‘'+actData.label+'’이었지만 직접 확인 결과는 ‘휴무·종료·변경 확인’입니다.'; }
+      } else if(r==='open'){
+        if(ai==='danger'){ cls='is-mismatch'; html='<b>AI와 다름</b> — AI 답변은 ‘운영 종료’를 언급했지만 직접 확인 결과는 ‘운영 중’입니다.'; }
+        else if(ai==='warn'){ cls='is-match'; html='<b>직접 확인: 운영 중</b> — AI 주장 ‘변동 주의’. 지금은 열려 있으니 휴무·예약 조건은 그대로 확인하세요.'; }
+        else { cls='is-match'; html='<b>AI 주장과 일치</b> — AI ‘'+actData.label+'’ · 직접 확인 ‘운영 중’'; }
+      } else if(r==='booking'){
+        cls=(ai==='note')?'is-match':'is-wait';
+        html=(ai==='note')?'<b>AI 주장과 일치</b> — AI ‘예약제’ · 직접 확인 ‘예약 필요’':'<b>직접 확인: 예약 필요</b> — AI 주장 ‘'+actData.label+'’. 예약하고 방문하세요.';
+      } else if(r==='nocall'){
+        cls='is-wait'; html='<b>연결 안 됨</b> — 영업시간 안에 다시 걸어 보세요. ‘캘린더 알림 받기(.ics)’를 받아 두면 편합니다.';
+      }
+      if(verdict){ verdict.className='act-verdict '+cls; verdict.innerHTML=html; }
+      if(saved){
+        saved.textContent=state.t?('이 브라우저에 저장됨 · '+new Date(state.t).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})):'';
+        if(!storeOK) saved.textContent='브라우저 저장이 막혀 있어 이 화면을 닫으면 기록이 사라집니다.';
+      }
+    };
+    var save=function(){
+      state.c=qBoxes.map(function(b){ return b.checked?1:0; });
+      state.t=Date.now();
+      storeSet(key, state);
+      verdictFor();
+    };
+    qBoxes.forEach(function(b){ b.addEventListener('change', save); });
+    radios.forEach(function(r){ r.addEventListener('change', function(){ state.r=r.value; save(); }); });
+    var memoT=null;
+    if(memo) memo.addEventListener('input', function(){ state.m=memo.value; if(memoT) clearTimeout(memoT); memoT=setTimeout(save, 300); });
+    applyState(); verdictFor();
+    var copyBtn=$('[data-act-copy]', act);
+    if(copyBtn) copyBtn.addEventListener('click', function(){
+      var txt=(actData.name||('부천 '+actData.cat))+' — 부천 '+actData.cat+' 전화로 물어볼 것\n'
+        +(actData.qs||[]).map(function(s,i){ return (i+1)+') '+s; }).join('\n')
+        +(actData.week?('\n(AI 추천 검증실 · 부천 · GenRank.com '+actData.week+' 측정)'):'');
+      var done=function(ok){ copyBtn.textContent=ok?'복사됨':'복사 실패 — 질문을 길게 눌러 선택하세요'; setTimeout(function(){ copyBtn.textContent='질문 3개 복사'; }, 2200); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(function(){ done(true); }, function(){ done(false); });
+      } else { done(false); }
+    });
+    var icsBtn=$('[data-act-ics]', act);
+    if(icsBtn) icsBtn.addEventListener('click', function(ev){
+      var ics=buildIcs({uid:'grb-'+slug, name:actData.name, cat:actData.cat, label:actData.label, qs:actData.qs, url:actData.url, week:actData.week}, nextCallSlot());
+      var fn=('부천-'+actData.cat+'-'+(actData.name||'')+'-전화확인.ics').replace(/[\\\/:*?"<>|]/g,'').replace(/\s+/g,'-');
+      if(downloadIcs(ics, fn)) ev.preventDefault();
+    });
+  }
+  var catAct=$('[data-act="category"]');
+  if(catAct && actData && actData.kind==='category'){
+    var cnow=$('[data-act-now]', catAct);
+    if(cnow) cnow.textContent=nowHint();
+    var erows=$$('.ent[id]');
+    var labels={open:'운영 중',changed:'휴무·종료·변경',booking:'예약 필요',nocall:'연결 안 됨'};
+    var rsMap=actData.rowStatus||{};
+    var nChecked=0, nMismatch=0, names=[];
+    erows.forEach(function(row){
+      var s=storeGet(KSB+row.id);
+      if(!s || (!s.r && !(s.c&&s.c.some(Boolean)) && !s.m)) return;
+      nChecked++;
+      var txt=labels[s.r]||'기록 있음', ai=rsMap[row.id];
+      var mis=(s.r==='changed' && ai!=='danger' && ai!=='warn') || (s.r==='open' && ai==='danger');
+      if(mis) nMismatch++;
+      var h=row.querySelector('.ehead');
+      if(h){
+        var b=document.createElement('span');
+        b.className='mybadge'+(mis?' is-mismatch':'');
+        b.textContent='내 확인 · '+txt;
+        h.appendChild(b);
+      }
+      if(names.length<4){
+        var hn=row.querySelector('h3');
+        names.push((hn?hn.textContent:'')+'('+txt+(mis?', AI와 다름':'')+')');
+      }
+    });
+    var sum=$('[data-cat-summary]', catAct);
+    if(sum){
+      if(!nChecked) sum.innerHTML='<b>내 직접 확인 기록</b> — 아직 없습니다. 목록에서 업체를 열어 ‘전화로 확인한 결과’를 고르면 여기에 쌓이고, 각 줄에 표시됩니다.';
+      else sum.innerHTML='<b>내 직접 확인 기록</b> — 이 목록 '+erows.length+'곳 중 <b>'+nChecked+'곳</b> 확인'+(nMismatch?(' · AI와 다른 기록 <b>'+nMismatch+'곳</b>'):' · AI 주장과 다른 기록 없음')+' · '+names.join(' · ')+(nChecked>4?' 등':'');
+    }
+    var icsBtn2=$('[data-act-ics]', catAct);
+    if(icsBtn2) icsBtn2.addEventListener('click', function(ev){
+      var ics=buildIcs({uid:'grb-cat-'+actData.catKey, name:actData.top, cat:actData.cat, label:actData.label, qs:actData.qs, url:actData.url, week:actData.week}, nextCallSlot());
+      var fn=('부천-'+actData.cat+'-전화확인.ics').replace(/[\\\/:*?"<>|]/g,'').replace(/\s+/g,'-');
+      if(downloadIcs(ics, fn)) ev.preventDefault();
+    });
   }
 })();
 """
@@ -1364,7 +1729,7 @@ def build_home(site):
                 flag = f'<span class="badge b-major">다수 합의 {c["consensus"]["models"]}/6</span>'
             qhay = esc(f"{c['name']} {top['name']} {g['name']}")
             rows.append(
-                f'<li class="catrow" data-q="{qhay}"><span class="cnamecell"><a class="cname" href="c/{esc(c["key"])}/index.html">{esc(c["name"])}</a>'
+                f'<li class="catrow" data-q="{qhay}" data-top-href="e/{esc(top["slug"])}/index.html" data-top-status="{esc(top["status"])}"><span class="cnamecell"><a class="cname" href="c/{esc(c["key"])}/index.html">{esc(c["name"])}</a>'
                 f'<a class="cgen" href="{esc(c["genrank_category_url"])}" rel="noopener" target="_blank" title="GenRank.com 공식 부천 {esc(c["name"])} 순위 페이지">GenRank.com {esc(c["name"])} 순위 ↗</a></span>'
                 f'<span class="ctop"><b>{esc(top["name"])}</b><span class="cn">{top["mentions"]}/24</span></span>'
                 f'<span class="cvotes">{votes_html(top["models_named"], cls="split" if top["models_named"] <= 3 else "")}</span>'
@@ -1396,11 +1761,11 @@ def build_home(site):
 <button type="button" id="qfclear" class="qf-clear" hidden>지우기</button>
 </div>
 <div class="qf-chips" aria-label="빠른 업종"><span class="ql">빠른 업종</span>{chips_html}</div>
-<p class="qf-status" id="qfstatus" role="status" aria-live="polite">업체 검색 색인을 불러오는 중…</p>
+<p class="qf-status" id="qfstatus" role="status" aria-live="polite">업종 이름 60개는 지금 바로 거릅니다 — 대표 업체 60곳도 바로 나오고, 업체 {T['entities']:,}곳 전체 색인은 준비되는 대로 자동으로 붙습니다.</p>
 <ul class="qf-results" id="qfresults" aria-label="검색 결과" hidden></ul>
 <p class="qf-more" id="qfmore"></p>
 <p class="small qf-count" id="catcount">전체 60개 업종</p>
-<p class="qf-scene"><b>여는 순간</b> — 주말에 아이와 갈 캠핑장·소아과·학원을 고르는 부모가, 지도 앱에서 찾은 곳을 예약·방문하기 전날 밤. 업체를 누르면 AI 원문 근거와 <b>전화로 물어볼 것 3개</b>, <b>네이버 지도에서 찾기</b>가 이어집니다.</p>
+<p class="qf-scene"><b>여는 순간</b> — 주말에 아이와 갈 캠핑장·소아과·학원을 고르는 부모가, 지도 앱에서 찾은 곳을 예약·방문하기 전날 밤. 업체를 누르면 AI 원문 근거와 <b>전화로 물어볼 것 3개</b>, <b>직접 확인한 결과 기록·AI 주장과 비교</b>, <b>캘린더 알림(.ics)</b>, <b>네이버 지도에서 찾기</b>가 이어집니다.</p>
 <p class="qf-next">다음 판은 2026-12-27(일) 00:00 KST — <a href="next-edition.ics">새 판 나오면 다시 보기: 캘린더에 넣기 (.ics)</a> · <a href="#fields">60개 업종 목록으로 건너뛰기 ↓</a></p>
 <p class="datastatus" data-fetchstatus data-status-url="data/fetch_status.json" data-week="{WEEK_START}">자료 상태 확인 중… (마지막으로 받은 판 {WEEK_START})</p>
 <noscript><p class="qf-status">JavaScript를 꺼 두어도 아래 60개 업종 목록과 업종별 GenRank.com 링크·검증 내용은 그대로 보입니다. 검색 대신 브라우저 찾기(Ctrl+F)를 쓰세요.</p></noscript>
@@ -1412,7 +1777,7 @@ def build_home(site):
 <ol class="axes">
 <li><span class="ax-no">01</span><span><b>폐업·영업 변동 위험 탐지</b>“운영 종료”, “폐장”, “동절기 휴무” 같은 문장을 AI 답변에서 찾아 출처 AI와 함께 표시</span></li>
 <li><span class="ax-no">02</span><span><b>AI 합의 강도 진단</b>6곳 중 몇 곳이 같은 이름을 댔는지 — 만장일치 6/6부터 의견 분열 3/6 이하까지</span></li>
-<li><span class="ax-no">03</span><span><b>방문 전 체크리스트 · 인용 출처</b>업종마다 전화로 물어볼 3가지, AI가 실제로 참고한 출처 링크 공개</span></li>
+<li><span class="ax-no">03</span><span><b>전화 확인 → 직접 기록 비교 · 캘린더 알림</b>전화 질문 3개를 체크리스트로, 직접 확인한 결과를 기록해 AI 주장과 비교하고 .ics로 캘린더 알림</span></li>
 </ol>
 </div>
 <div class="kpi">{kpi_html}</div>
@@ -1553,7 +1918,7 @@ def build_category(site, c):
             s = e.get("history") or h["by_name"].get(e["name"])
             if not s:
                 continue
-            cells = "".join(f'<td class="{"" if s.get(w, 0) else "z"}">{s.get(w, 0) or "·"}</td>' for w in weeks)
+            cells = "".join(f'<td data-label="{w[5:7]}/{w[8:10]}" class="{"" if s.get(w, 0) else "z"}">{s.get(w, 0) or "·"}</td>' for w in weeks)
             hrows.append(f"<tr><td>{esc(e['name'])}</td>{cells}</tr>")
         hist_html = f'''<div class="box">
 <h3>주별 호명 추이 (6주)</h3>
@@ -1573,6 +1938,20 @@ def build_category(site, c):
 
     g = c["question"].get("gate")
     gate_note = ""
+    cat_act_json = json.dumps({
+        "kind": "category", "catKey": key, "cat": c["name"], "top": top["name"],
+        "label": STATUS_LABEL.get(top["status"], ""), "qs": c["phone_questions"],
+        "url": f"{SITE_URL}/c/{key}/", "week": WEEK_START,
+        "rowStatus": {e["slug"]: e["status"] for e in shown_all},
+    }, ensure_ascii=False).replace("</", "<\\/")
+    act_html = f'''<section class="act act-cat" data-act="category" aria-labelledby="acth-{esc(key)}">
+<h2 id="acth-{esc(key)}">오늘 바로 하기 — 전화 확인과 기록</h2>
+<p class="act-now" data-act-now>지금 시각 기준 안내를 불러오는 중…</p>
+<p class="act-desc">4주 1위 <b>{esc(top["name"])}</b> — 전화로 물어볼 것 3개를 확인하고, 목록에서 업체를 열어 직접 확인한 결과를 남기면 AI 주장과 비교해 드립니다.</p>
+<div class="act-btns"><a class="btn btn-ics" href="visit.ics" download data-act-ics>이 업종 전화 확인 알림 (.ics)</a><a class="btn" href="../../e/{esc(top["slug"])}/index.html">1위 업체 검증 카드 열기</a></div>
+<p class="act-summary" data-cat-summary>내 직접 확인 기록을 확인하는 중…</p>
+</section>
+<script type="application/json" id="actdata">{cat_act_json}</script>'''
     body = f"""{header('../../', '')}
 <main class="wrap">
 <p class="crumb"><a href="../../index.html">검증실</a> / <a href="../../index.html#g-{c['gcode']}">{esc(c['group'])}</a> / {esc(c['name'])}</p>
@@ -1588,6 +1967,7 @@ def build_category(site, c):
 </div>
 {callout}
 </section>
+{act_html}
 
 <div class="layout">
 <div>
@@ -1610,6 +1990,8 @@ def build_category(site, c):
 </div>
 </main>
 {footer('../../')}"""
+    (APP / "c" / key).mkdir(parents=True, exist_ok=True)
+    (APP / "c" / key / "visit.ics").write_text(visit_ics("cat-" + key, top["name"], c["name"], STATUS_LABEL.get(top["status"], ""), c["phone_questions"], f"{SITE_URL}/c/{key}/"), encoding="utf-8")
     out = APP / "c" / key / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     title = f"부천 {c['name']} — 가기 전 검증 | {SITE_NAME}"
@@ -1624,15 +2006,15 @@ def build_question(site, c):
     top = c["entities"][0]
     top5 = c["entities"][:5]
     rows = "".join(
-        f'<tr><td>{e["order"]}</td><td><a href="../../e/{esc(e["slug"])}/index.html">{esc(e["name"])}</a></td><td class="n">{e["mentions"]}/{e["trials"]}</td><td class="n">{e["models_named"]}/6</td><td>{badge_html(e["status"])}</td></tr>'
+        f'<tr><td data-label="#">{e["order"]}</td><td data-label="업체"><a href="../../e/{esc(e["slug"])}/index.html">{esc(e["name"])}</a></td><td class="n" data-label="4주 호명">{e["mentions"]}/{e["trials"]}</td><td class="n" data-label="AI 합의">{e["models_named"]}/6</td><td data-label="상태">{badge_html(e["status"])}</td></tr>'
         for e in top5)
     score_row = ""
     if q.get("score") is not None:
-        score_row = f"<tr><td>검색 점수(rank.score)</td><td><b>{q['score']}</b></td><td>GenRank가 질문에 매긴 검색 수요 점수(0~100, basis {esc(str(q.get('basis')))})</td></tr>"
+        score_row = f"<tr><td data-label=\"항목\">검색 점수(rank.score)</td><td data-label=\"값\"><b>{q['score']}</b></td><td data-label=\"뜻\">GenRank가 질문에 매긴 검색 수요 점수(0~100, basis {esc(str(q.get('basis')))})</td></tr>"
     gate_row = ""
     if q.get("gate"):
-        gate_row = (f"<tr><td>공개 게이트</td><td><b>{'열림' if q['gate'].get('published') else '닫힘'}</b></td><td>GenRank.com 공개 페이지에 이 지역·업종 쌍이 보이는지</td></tr>"
-                    f"<tr><td>언급 업체</td><td><b>{q['gate'].get('entities')}</b></td><td>이 질문의 답변에 나온 부천 업체 수 (GenRank 공개 게이트)</td></tr>")
+        gate_row = (f"<tr><td data-label=\"항목\">공개 게이트</td><td data-label=\"값\"><b>{'열림' if q['gate'].get('published') else '닫힘'}</b></td><td data-label=\"뜻\">GenRank.com 공개 페이지에 이 지역·업종 쌍이 보이는지</td></tr>"
+                    f"<tr><td data-label=\"항목\">언급 업체</td><td data-label=\"값\"><b>{q['gate'].get('entities')}</b></td><td data-label=\"뜻\">이 질문의 답변에 나온 부천 업체 수 (GenRank 공개 게이트)</td></tr>")
     body = f"""{header('../../', '')}
 <main class="wrap">
 <p class="crumb"><a href="../../index.html">검증실</a> / <a href="../../c/{esc(key)}/index.html">{esc(c['name'])}</a> / 질문</p>
@@ -1650,8 +2032,8 @@ def build_question(site, c):
 <tr><th>항목</th><th>값</th><th>뜻</th></tr>
 {score_row}
 {gate_row}
-<tr><td>4주 호명 업체</td><td><b>{len(c['entities'])}</b></td><td>4주(6곳×4주=24칸) 동안 한 번이라도 불린 업체 수</td></tr>
-<tr><td>측정 주 수</td><td><b>{esc(str(q.get('weeks_measured') or '—'))}</b></td><td>첫 측정 {esc(str(q.get('first_measured_week') or '—'))}</td></tr>
+<tr><td data-label="항목">4주 호명 업체</td><td data-label="값"><b>{len(c['entities'])}</b></td><td data-label="뜻">4주(6곳×4주=24칸) 동안 한 번이라도 불린 업체 수</td></tr>
+<tr><td data-label="항목">측정 주 수</td><td data-label="값"><b>{esc(str(q.get('weeks_measured') or '—'))}</b></td><td data-label="뜻">첫 측정 {esc(str(q.get('first_measured_week') or '—'))}</td></tr>
 </table></div>
 <h2 style="margin-top:36px">4주 호명 상위 5곳</h2>
 <div class="table-wrap"><table class="pm">
@@ -1716,14 +2098,14 @@ def build_entities(site):
                     '<h2 style="margin-top:22px">AI가 이 업체에 대해 한 말</h2><p class="small">이번 주 6곳의 답변에서 이 업체 이름과 함께 확인된 조건·위험 문장이 없습니다. AI가 말하지 않았다는 뜻이며, 조건이 없다는 뜻은 아닙니다.</p>')
 
         pm_rows = "".join(
-            f'<tr><td>{esc(m["short"])}</td><td class="n">{e["per_model"][m["id"]]["mentions"]} / {e["per_model"][m["id"]]["trials"]}</td><td class="n">{e["per_model"][m["id"]]["mean_rank"] if e["per_model"][m["id"]]["mean_rank"] is not None else "—"}</td><td class="n">{e["per_model"][m["id"]]["latest_rank"] if e["per_model"][m["id"]]["latest_rank"] else "—"}</td></tr>'
+            f'<tr><td data-label="AI">{esc(m["short"])}</td><td class="n" data-label="4주 호명/답변">{e["per_model"][m["id"]]["mentions"]} / {e["per_model"][m["id"]]["trials"]}</td><td class="n" data-label="평균 순위">{e["per_model"][m["id"]]["mean_rank"] if e["per_model"][m["id"]]["mean_rank"] is not None else "—"}</td><td class="n" data-label="이번 주 순위">{e["per_model"][m["id"]]["latest_rank"] if e["per_model"][m["id"]]["latest_rank"] else "—"}</td></tr>'
             for m in site["models"])
 
         hist_html = ""
         if e.get("history") or (c.get("history") and c["history"]["by_name"].get(e["name"])):
             s = e.get("history") or c["history"]["by_name"].get(e["name"])
             h = c["history"]; weeks = h["weeks"]
-            cells = "".join(f'<td class="{"" if s.get(w, 0) else "z"}">{s.get(w, 0) or "·"}</td>' for w in weeks)
+            cells = "".join(f'<td data-label="{w[5:7]}/{w[8:10]}" class="{"" if s.get(w, 0) else "z"}">{s.get(w, 0) or "·"}</td>' for w in weeks)
             hist_html = f'''<h2 style="margin-top:34px">주별 호명 (6주)</h2>
 <div class="table-wrap"><table class="hist-table"><thead><tr><th>업체</th>{''.join(f'<th>{w[5:]} (일)</th>' for w in weeks)}</tr></thead><tbody><tr><td>{esc(e["name"])}</td>{cells}</tr></tbody></table></div>
 <p class="small" style="margin-top:6px">그 주에 AI 6곳 중 몇 곳이 이 이름을 댔는지. GenRank.com history 응답(활성 6곳) 기준.</p>'''
@@ -1734,6 +2116,42 @@ def build_entities(site):
             f'<li><span class="sn">{s["count"]}</span><b>{esc(s["domain"])}</b><span class="st">{esc(TYPE_KO.get(s["type"], s["type"]))}</span><span class="sm">{esc(" · ".join(dict.fromkeys(s["models"])))}</span></li>'
             for s in c["sources"][:6])
 
+        ent_qs = c["phone_questions"]
+        ent_act_json = json.dumps({
+            "kind": "entity", "slug": slug, "name": e["name"], "cat": c["name"], "catKey": key,
+            "status": st, "label": STATUS_LABEL[st], "mentions": f"{e['mentions']}/{e['trials']}",
+            "models": e["models_named"], "qs": ent_qs, "url": f"{SITE_URL}/e/{slug}/", "week": WEEK_START,
+        }, ensure_ascii=False).replace("</", "<\\/")
+        ent_q_items = "".join(
+            f'<li><label class="act-q"><input type="checkbox" data-qc="{i}"><span><span class="qn">질문 {i+1}</span>{esc(q)}</span></label></li>'
+            for i, q in enumerate(ent_qs))
+        act_html = f'''<section class="act" data-act="entity" aria-labelledby="acth">
+<h2 id="acth">오늘 해볼 것 — 전화로 확인하고 기록하기</h2>
+<p class="act-now" data-act-now>지금 시각 기준 안내를 불러오는 중…</p>
+<div class="act-claim"><span class="act-k">AI 주장</span>{badge_html(st)}<span>4주 호명 <b>{e['mentions']}/{e['trials']}</b> · AI <b>{e['models_named']}곳</b>이 이 이름을 댔습니다</span></div>
+<div class="act-grid">
+<div class="act-box">
+<h3>① 전화로 물어볼 것 3개 — 물어본 것을 체크</h3>
+<ul class="act-qs">{ent_q_items}</ul>
+<div class="act-btns"><button type="button" class="btn" data-act-copy>질문 3개 복사</button><a class="btn btn-ics" href="visit.ics" download data-act-ics>캘린더 알림 받기 (.ics)</a></div>
+</div>
+<div class="act-box">
+<h3>② 직접 확인한 결과 기록 — AI 주장과 비교</h3>
+<fieldset class="act-res"><legend class="sr-only">통화·방문 결과</legend>
+<label class="act-r"><input type="radio" name="actres" value="open">운영 중 확인</label>
+<label class="act-r"><input type="radio" name="actres" value="changed">휴무·종료·변경 확인</label>
+<label class="act-r"><input type="radio" name="actres" value="booking">예약 필요</label>
+<label class="act-r"><input type="radio" name="actres" value="nocall">연결 안 됨</label>
+</fieldset>
+<label class="act-memo-l" for="actmemo">메모 (통화 시각·담당자·바뀐 내용)</label>
+<textarea class="act-memo" id="actmemo" rows="2" maxlength="400" data-act-memo placeholder="예: 12/28 10시 통화 — 정상 영업, 토요일은 12시까지"></textarea>
+<p class="act-verdict is-wait" data-act-verdict role="status" aria-live="polite">아직 기록 없음 — 통화 후 결과를 고르면 AI 주장과 나란히 비교해 드립니다.</p>
+<p class="act-saved small" data-act-saved></p>
+</div>
+</div>
+<p class="act-foot small">기록은 이 브라우저(localStorage)에만 저장되고 서버로 보내지 않습니다. AI 주장은 GenRank.com {WEEK_LABEL}({WEEK_START} 측정) 답변 원문 기준입니다.</p>
+</section>
+<script type="application/json" id="actdata">{ent_act_json}</script>'''
         body = f"""{header('../../', '')}
 <main class="wrap">
 <p class="crumb"><a href="../../index.html">검증실</a> / <a href="../../c/{esc(key)}/index.html">{esc(c['name'])}</a> / 검증 카드</p>
@@ -1743,6 +2161,7 @@ def build_entities(site):
 {badge_html(st)}
 <p><b>{esc(e['name'])}</b>은 4주 동안 AI 6곳 중 <b>{e['models_named']}곳</b>이 <b>{e['mentions']}번</b> 불렀습니다. {esc(status_line)}</p>
 </div>
+{act_html}
 <div class="card-grid">
 <div><span class="cl">4주 호명</span><span class="cv">{e['mentions']}/24</span><span class="cs">6곳 × 4주 중 이 이름을 댄 칸</span></div>
 <div><span class="cl">AI 합의</span><span class="cv">{e['models_named']}/6</span><span class="cs">{CONSENSUS_KO[consensus_class(e['models_named'])]} · 4주 동안 이 이름을 댄 AI</span></div>
@@ -1761,7 +2180,6 @@ def build_entities(site):
 <p class="small" style="margin-top:6px">GenRank.com API cells_4w(4주 창)와 이번 주 답변의 업체 목록에서 계산했습니다. ‘—’는 그 AI가 이 이름을 한 번도 말하지 않았다는 뜻입니다.</p>
 </div>
 <aside>
-<div class="box"><h3>전화로 물어볼 것</h3><ol class="ask">{''.join(f'<li>{esc(q)}</li>' for q in c['phone_questions'])}</ol></div>
 <div class="box"><h3>이 질문에 AI가 인용한 출처</h3><ul class="srclist">{src_rows}</ul></div>
 <div class="box"><h3>GenRank.com에서 보기</h3><p class="small"><a href="https://www.genrank.com/ko-kr/e/{esc(e['slug'])}" rel="noopener">GenRank.com에서 이 업체 보기</a><br><a href="{esc(c['genrank_category_url'])}" rel="noopener">부천 {esc(c['name'])} 지역 지수</a></p></div>
 <div class="box"><h3>방문 전에 이어서 할 일</h3><p class="small"><a href="{esc(map_url(e['name']))}" target="_blank" rel="noopener">네이버 지도에서 ‘{esc(e['name'])}’ 위치·영업시간 보기</a> — 지도에서 찾은 뒤 바로 위 ‘전화로 물어볼 것’ 3개를 물어보세요.</p></div>
@@ -1774,6 +2192,7 @@ def build_entities(site):
         desc = f"부천 {c['name']} {e['name']}: 4주 동안 AI 6곳 중 {e['models_named']}곳이 {e['mentions']}번 호명. 상태: {STATUS_LABEL[st]}. AI 답변 원문 근거와 전화로 확인할 것. 출처: GenRank.com"
         ogp = f"og/e-{slug[:48]}.png" if slug in entity_og_slugs(c) else f"og/c-{key}.png"
         out.write_text(page(f"{e['name']} — 부천 {c['name']} 검증 카드 | {SITE_NAME}", desc, "../../", body, og=ogp, canonical=f"{SITE_URL}/e/{slug}/"), encoding="utf-8")
+        (APP / "e" / slug / "visit.ics").write_text(visit_ics("ent-" + slug, e["name"], c["name"], STATUS_LABEL[st], ent_qs, f"{SITE_URL}/e/{slug}/"), encoding="utf-8")
         made += 1
     return made
 
@@ -1827,11 +2246,18 @@ Authorization: Bearer $GENRANK_API_KEY
 <p class="lead"><b>응답이 없을 때</b> — 갱신이 실패하거나 응답이 비면 마지막으로 받아 둔 판을 그대로 두고 <code>data/fetch_status.json</code>에 실패를 기록하며, 화면 맨 위에 “마지막으로 받은 판” 안내 줄을 띄웁니다. 업종에 4주 호명 업체가 없으면 목록 대신 안내 문구를 보여 줍니다.</p>
 
 <h2 style="margin-top:38px">7. 첫 화면·검색·GenRank.com 업종 링크·로딩 안내</h2>
-<p class="lead"><b>첫 화면</b> — 맨 위 ‘업종·업체 찾기’ 입력창(히어로 최상단, 설명보다 위)에 업종·업체 이름을 넣으면 60개 업종 목록이 즉시 걸러지고, 업체 3,030곳 색인(<code>assets/search-index.json</code>)에서 이름이 맞는 업체를 최대 12곳까지 보여 줍니다. ‘소아과·캠핑장·꽃집·안과·치과…’ 빠른 업종 칩은 해당 검증 페이지로 바로 갑니다.</p>
+<p class="lead"><b>첫 화면</b> — 맨 위 ‘업종·업체 찾기’ 입력창(히어로 최상단, 설명보다 위)은 업종 60개와 각 업종 4주 1위(대표 60곳)를 첫 HTML만으로 바로 거릅니다(네트워크 기다림 없음). 업체 3,030곳 전체 색인(<code>assets/search-index.json</code>)은 v4 경량 형식(약 105KB · gzip 약 27KB, v3 311KB)으로 화면을 그린 뒤 조용히 불러와, 도착하면 치고 있던 검색어에 결과를 자동으로 덧붙입니다. ‘소아과·캠핑장·꽃집·안과·치과…’ 빠른 업종 칩은 해당 검증 페이지로 바로 갑니다.</p>
+<p class="lead"><b>안내 문구</b> — 열자마자 “업종 이름 60개는 지금 바로 거릅니다 — 대표 업체 60곳도 바로 나오고, 업체 3,030곳 전체 색인은 준비되는 대로 자동으로 붙습니다.”, 색인이 도착하면 “업체 3,030곳 색인 준비됨”, 실패하면 “업체 색인을 불러오지 못했습니다 — 업종 이름 60개는 그대로 검색되고, 아래 목록에서 업체를 찾을 수 있습니다.”로 바꿔 보여 줍니다. v3에서 1.5초 뒤에 뜨던 “색인 응답이 느립니다 — 계속 기다리는 중입니다” 경고는 없앴습니다.</p>
 <p class="lead"><b>GenRank.com 업종 링크</b> — 첫 HTML(<code>index.html</code>)의 60개 업종 줄마다 그 업종의 GenRank.com 부천 순위 페이지(<code>https://www.genrank.com/ko-kr/c/&lt;업종키&gt;/r/gg-bucheon</code>) 링크를 직접 넣었습니다. 업종 페이지·업체 카드의 GenRank.com 링크와 같은 주소입니다.</p>
-<p class="lead"><b>로딩·느린 응답·실패 안내</b> — 화면을 연 뒤 JS가 <code>data/fetch_status.json</code>과 <code>assets/search-index.json</code>을 비동기로 읽습니다. 읽는 동안 “확인 중…/불러오는 중…”, 1.5~4초 넘게 응답이 없으면 “응답이 느립니다 — 마지막으로 받은 판(2026-12-20) 기준 화면을 그대로 보여 줍니다”, 실패하면 “불러오지 못했습니다 — 아래 60개 업종 목록에서 찾아 주세요”로 바꿔 보여 줍니다. 필터 결과가 0곳이면 “이 조건에 해당하는 업체가 없습니다. ‘전체’를 눌러 보세요.”를 표시합니다. JS를 꺼도 정적 HTML의 60개 업종·업체 검증 내용·GenRank.com 링크는 그대로 보입니다.</p>
+<p class="lead"><b>자료 상태 안내</b> — 화면을 연 뒤 JS가 <code>data/fetch_status.json</code>을 읽어 “자료 상태 정상 · 마지막 갱신 …” 또는 실패 시 “주의 — GenRank.com API에서 새 자료를 받지 못해 마지막으로 받은 판 기준 화면을 보여 줍니다”로 바꿔 보여 줍니다. 필터 결과가 0곳이면 “이 조건에 해당하는 업체가 없습니다. ‘전체’를 눌러 보세요.”를 표시합니다. JS를 꺼도 정적 HTML의 60개 업종·업체 검증 내용·GenRank.com 링크는 그대로 보입니다.</p>
 
-<h2 style="margin-top:38px">8. 출처·저작권</h2>
+<h2 style="margin-top:38px">8. v4 — 목록을 ‘오늘 할 일’로 (확인 기록·캘린더 알림)</h2>
+<p class="lead"><b>실행 카드</b> — 업체 검증 카드 맨 위에 ① 전화로 물어볼 것 3개(체크박스) ② 직접 확인한 결과(운영 중 확인 / 휴무·종료·변경 확인 / 예약 필요 / 연결 안 됨) ③ 메모 입력란을 두었습니다. 고르면 AI 주장(상태 배지)과 나란히 비교해 “AI 주장과 일치 / AI와 다름”을 보여 줍니다.</p>
+<p class="lead"><b>기록은 이 브라우저에만</b> — 기록은 <code>localStorage</code>(키 <code>grb.v4.check.{{슬러그}}</code>)에만 저장하고 서버로 보내지 않습니다. 업종 페이지 목록의 각 줄에는 ‘내 확인 · ○○’ 배지가 붙고, 위 요약은 이 목록에서 직접 확인한 곳 수와 AI 주장과 다른 기록 수를 셉니다.</p>
+<p class="lead"><b>캘린더(.ics)</b> — 업체·업종 페이지의 ‘캘린더 알림 (.ics)’은 다음 영업일(일요일 제외) 오전 9시 알림에 전화 질문 3개·페이지 주소·출처를 메모로 담은 일정 파일을 만듭니다. JS가 있으면 누른 시점의 기기 시계 기준으로 날짜를 다시 계산해 내려받고, JS가 없으면 미리 만들어 둔 <code>visit.ics</code>를 받습니다. 기기 시계 기준으로 “지금은 영업시간 밖일 수 있음 / 전화하기 좋은 시간” 안내도 바뀝니다.</p>
+<p class="lead"><b>좁은 화면(375px)</b> — 560px 이하에서 <code>table.pm</code>·<code>hist-table</code>은 가로 스크롤 대신 항목별 카드로 다시 흘러갑니다(각 칸에 항목 이름 표시). 버튼·체크박스 줄·라디오 줄은 44px 이상 터치 영역이고, 작은 회색 글자는 대비 4.5:1 이상(<code>--ink3 #6e675a</code>)으로 올렸습니다.</p>
+
+<h2 style="margin-top:38px">9. 출처·저작권</h2>
 <p class="lead">데이터 출처: GenRank.com. GenRank.com의 이용 조건에 따라 화면마다 출처를 밝히고 해당 GenRank.com 페이지로 링크합니다. 이 사이트는 공식 순위 사이트가 아니며, GenRank.com의 지수를 다시 배포하지 않습니다.</p>
 <p class="small" style="margin-top:12px">API 키는 빌드할 때 환경변수로만 쓰고 저장소·화면에 넣지 않습니다. 사이트는 정적 HTML로 생성하며 서버·유료 API가 없습니다.</p>
 </main>
@@ -1842,7 +2268,7 @@ Authorization: Bearer $GENRANK_API_KEY
 
 def build_runs(site):
     rows = "".join(
-        f'<tr><td>{esc(c["key"])}</td><td><a href="../c/{esc(c["key"])}/index.html">{esc(c["name"])}</a></td><td>{esc(c["group"])}</td><td class="n">{esc(c["week_start"])}</td><td class="n">{len(c["entities"])}</td><td class="n">{c["consensus"]["models"]}/6</td></tr>'
+        f'<tr><td data-label="업종 키">{esc(c["key"])}</td><td data-label="이름"><a href="../c/{esc(c["key"])}/index.html">{esc(c["name"])}</a></td><td data-label="분야">{esc(c["group"])}</td><td class="n" data-label="측정 주">{esc(c["week_start"])}</td><td class="n" data-label="4주 호명 업체">{len(c["entities"])}</td><td class="n" data-label="1위 합의">{c["consensus"]["models"]}/6</td></tr>'
         for c in site["categories"])
     r = site["run"]
     body = f"""{header('../', 'runs')}
@@ -1882,26 +2308,33 @@ def build_404():
 
 
 def build_search_index(site):
-    """첫 화면 ‘업종·업체 찾기’ 색인 — 업체 3,030곳 이름·업종·링크·상태 (JS가 비동기로 읽는다)."""
+    """v4 경량 색인 — 업종별 묶음·이름·링크 코드·상태 숫자 (v3 311KB → 약 105KB).
+    {"v":4,"week_start":…,"n":…,"g":[{"k":업종key,"n":업종명,"e":[[이름,링크코드,상태0~3],…]}]}
+    링크코드: "" → c/{key}/ · "e" → e/{이름 공백→-}-gg-bucheon/ · "e:slug" → e/{slug}/ ·
+             "a" → c/{key}/#{이름 공백→-}-gg-bucheon · "a:slug" → c/{key}/#{slug}
+    """
     page_slugs = entity_page_slugs(site)
-    cats = [{"n": c["name"], "u": f"c/{c['key']}/index.html"} for c in site["categories"]]
-    ents = []
+    groups, n = [], 0
     for c in site["categories"]:
         ents_c = c["entities"]
         shown_at = {e["slug"] for e in ents_c[:15]} | {e["slug"] for e in ents_c[15:] if e["status"] in ("danger", "warn")}
+        rows = []
         for e in ents_c:
+            nm = e["name"]
+            guess = nm.replace(" ", "-") + "-gg-bucheon"
             if e["slug"] in page_slugs:
-                url = f"e/{e['slug']}/index.html"
+                link = "e" if e["slug"] == guess else "e:" + e["slug"]
             elif e["slug"] in shown_at:
-                url = f"c/{c['key']}/index.html#{e['slug']}"
+                link = "a" if e["slug"] == guess else "a:" + e["slug"]
             else:
-                url = f"c/{c['key']}/index.html"
-            ents.append([e["name"], c["name"], url, e["status"]])
-    data = {"week_start": WEEK_START, "n": len(ents), "categories": cats, "entities": ents}
+                link = ""
+            rows.append([nm, link, STATUS_CODE.get(e["status"], 0)])
+            n += 1
+        groups.append({"k": c["key"], "n": c["name"], "e": rows})
+    data = {"v": 4, "week_start": WEEK_START, "n": n, "g": groups}
     out = APP / "assets" / "search-index.json"
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    return len(ents)
-
+    return n
 
 def build_fetch_status_public():
     """공개용 data/fetch_status.json — 화면 JS가 열 때마다 읽어 로딩·느린 응답·실패 안내를 보여 준다."""

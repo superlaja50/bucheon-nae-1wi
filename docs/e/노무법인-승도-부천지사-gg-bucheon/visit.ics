@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-노무법인-승도-부천지사-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 노무법인 승도 부천지사
+DESCRIPTION:부천 노무법인 및 공인노무사 · 노무법인 승도 
+ 부천지사 · AI 주장: 안심\n전화로 물어볼 것:\n1) 노동청 
+ 상담·권리구제 업무가 가능한가요?\n2) 첫 상담 비용은 
+ 얼마인가요?\n3) 산재·해고 문제 상담이 되나요?\n검증 
+ 페이지: https://superlaja50.github.io/bucheon-nae-1wi/e/노무법인-
+ 승도-부천지사-gg-bucheon/\n자료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 노무법인 승도 부천지
+ 사
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

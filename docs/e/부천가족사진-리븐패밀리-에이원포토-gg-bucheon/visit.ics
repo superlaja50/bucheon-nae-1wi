@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-부천가족사진-리븐패밀리-에이원포토-gg-bucheon@ai-ve
+ rify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 부천가족사진 리븐패밀리&에이원포
+ 토
+DESCRIPTION:부천 사진 스튜디오 · 부천가족사진 리븐패밀
+ 리&에이원포토 · AI 주장: 안심\n전화로 물어볼 것:\n1) 예
+ 약제로 운영하나요?\n2) 촬영 패키지와 가격을 알려 주세
+ 요.\n3) 원본·수정본 제공 범위는 어떻게 되나요?\n검증 
+ 페이지: https://superlaja50.github.io/bucheon-nae-1wi/e/부천가족사
+ 진-리븐패밀리-에이원포토-gg-bucheon/\n자료: GenRank.com 2026-
+ 12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 부천가족사진 리븐패
+ 밀리&에이원포토
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

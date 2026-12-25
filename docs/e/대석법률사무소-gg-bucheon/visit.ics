@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-대석법률사무소-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 대석법률사무소
+DESCRIPTION:부천 법률 서비스 · 대석법률사무소 · AI 주장: 
+ 안심\n전화로 물어볼 것:\n1) 첫 상담 비용이 있나요?\n2) 
+ 어떤 사건을 주로 다루시나요?\n3) 상담 예약 방법을 알
+ 려 주세요.\n검증 페이지: https://superlaja50.github.io/bucheon-na
+ e-1wi/e/대석법률사무소-gg-bucheon/\n자료: GenRank.com 2026-12-20 
+ 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 대석법률사무소
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-법무법인-마음다해-부천-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 법무법인 마음다해 부천
+DESCRIPTION:부천 이혼 및 가사 전문 변호사 · 법무법인 마
+ 음다해 부천 · AI 주장: 안심\n전화로 물어볼 것:\n1) 이혼
+ ·양육권 상담이 되나요?\n2) 첫 상담 비용과 준비 서류를
+  알려 주세요.\n3) 조정·소송 진행 기간은 얼마나 걸리나
+ 요?\n검증 페이지: https://superlaja50.github.io/bucheon-nae-1wi/e/
+ 법무법인-마음다해-부천-gg-bucheon/\n자료: GenRank.com 2026-12-
+ 20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 법무법인 마음다해 부
+ 천
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

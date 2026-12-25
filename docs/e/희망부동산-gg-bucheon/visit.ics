@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-희망부동산-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 희망부동산
+DESCRIPTION:부천 부동산 중개업소 · 희망부동산 · AI 주장: 
+ 안심\n전화로 물어볼 것:\n1) 중개보수 요율은 어떻게 되
+ 나요?\n2) 매물 확인 전 예약이 필요한가요?\n3) 전세·월
+ 세 매물이 있나요?\n검증 페이지: https://superlaja50.github.io/
+ bucheon-nae-1wi/e/희망부동산-gg-bucheon/\n자료: GenRank.com 2026-12
+ -20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 희망부동산
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

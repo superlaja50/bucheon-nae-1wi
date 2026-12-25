@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-연세본사랑병원-부천-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 연세본사랑병원 부천
+DESCRIPTION:부천 정형외과 · 연세본사랑병원 부천 · AI 주
+ 장: 안심\n전화로 물어볼 것:\n1) 토요일·일요일에도 진
+ 료하나요?\n2) 야간 진료는 몇 시까지인가요?\n3) 도수치
+ 료·주사 비용은 얼마인가요?\n검증 페이지: https://superlaj
+ a50.github.io/bucheon-nae-1wi/e/연세본사랑병원-부천-gg-bucheon/\n
+ 자료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 연세본사랑병원 부천
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

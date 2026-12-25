@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-부천삼성요양병원-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 부천삼성요양병원
+DESCRIPTION:부천 요양원 및 요양병원 · 부천삼성요양병원 
+ · AI 주장: 안심\n전화로 물어볼 것:\n1) 장기요양등급 절
+ 차를 안내받을 수 있나요?\n2) 입소 대기 기간과 비용은 
+ 얼마나 될까요?\n3) 면회 시간과 견학이 가능한가요?\n검
+ 증 페이지: https://superlaja50.github.io/bucheon-nae-1wi/e/부천삼
+ 성요양병원-gg-bucheon/\n자료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 부천삼성요양병원
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

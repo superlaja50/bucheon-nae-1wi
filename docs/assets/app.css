@@ -4,7 +4,7 @@
 @font-face{font-family:"Plex";src:url("../assets/fonts/IBMPlexSansKR-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
 @font-face{font-family:"Myeongjo";src:url("../assets/fonts/NanumMyeongjo-ExtraBold.ttf") format("truetype");font-weight:800;font-display:swap}
 :root{
-  --paper:#f2ede1; --sheet:#faf7ee; --ink:#181612; --ink2:#4b463d; --ink3:#7a7366;
+  --paper:#f2ede1; --sheet:#faf7ee; --ink:#181612; --ink2:#4b463d; --ink3:#6e675a;
   --rule:#c4baa6; --rule2:#ddd5c4;
   --danger:#9b2317; --warn:#8a5606; --ok:#1e5a41; --note:#3a5a6b;
   --maxw:1240px;
@@ -226,7 +226,7 @@ aside .box h3{font-size:15px;margin:0 0 6px;font-weight:700;letter-spacing:.01em
 .hist-table th,.hist-table td{padding:4px 2px;text-align:center;border-bottom:1px solid var(--rule2);font-variant-numeric:tabular-nums;white-space:nowrap}
 .hist-table th:first-child,.hist-table td:first-child{text-align:left;max-width:104px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hist-table th{font-weight:600;color:var(--ink3);font-size:11px}
-.hist-table td.z{color:var(--rule)}
+.hist-table td.z{color:var(--ink3)}
 
 table.pm{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
 table.pm th,table.pm td{border-bottom:1px solid var(--rule2);padding:7px 6px;text-align:left}
@@ -315,7 +315,7 @@ pre.code{overflow:auto;padding:14px 16px;border:1.5px solid #c4baa6;background:#
   aside .box a,.callout .call-go a,main p.small a{display:inline-flex;align-items:center;min-height:44px}
   .foot-links a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
   .ics a,.crumb a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
-  .qf-next a{display:inline-flex;align-items:center;min-height:44px}
+  .qf-next a,.qf-more a{display:inline-flex;align-items:center;min-height:44px}
   .mast-strip{flex-wrap:wrap;row-gap:2px}
 }
 @media(max-width:390px){
@@ -325,4 +325,82 @@ pre.code{overflow:auto;padding:14px 16px;border:1.5px solid #c4baa6;background:#
   h1{font-size:30px}
   .kpi b{font-size:24px}
   .catrow .cgen{white-space:normal}
+}
+
+/* ── v4: 접근성 기본값 — 포커스 링·모션 최소화·스크린리더 전용 ── */
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+
+/* ── v4: 실행 카드 — 오늘 바로 전화·방문 확인 기록(.ics · localStorage) ── */
+.act{margin:22px 0 0;border:2px solid var(--ink);background:var(--sheet);padding:16px 18px 14px}
+.act h2{font-family:"Myeongjo",serif;font-weight:800;font-size:clamp(20px,2.2vw,25px);line-height:1.25;letter-spacing:-.01em;margin:0}
+.act h3{font-family:"Plex",system-ui,sans-serif;font-weight:700;font-size:14.5px;line-height:1.4;letter-spacing:.01em;margin:0 0 8px}
+.act-now{margin:6px 0 0;font-size:13.5px;font-weight:600;line-height:1.5;color:var(--ink)}
+.act-claim{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:10px 0 0;padding:8px 0 0;border-top:1px solid var(--rule);font-size:13.5px;color:var(--ink2)}
+.act-claim .act-k{font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--ink3)}
+.act-claim b{color:var(--ink)}
+.act-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 24px;margin:12px 0 0}
+@media(max-width:760px){.act-grid{grid-template-columns:1fr}}
+.act-box{border-top:1px solid var(--ink);padding:10px 0 0;min-width:0}
+.act-qs{list-style:none;margin:0;padding:0}
+.act-q{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:8px 0;border-bottom:1px solid var(--rule2);font-size:14.5px;line-height:1.45;cursor:pointer}
+.act-q:last-child{border-bottom:0}
+.act-q input{flex:0 0 auto;width:22px;height:22px;margin:1px 0 0;accent-color:var(--ink)}
+.act-q .qn{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--ink3)}
+.act-q input:checked + span{color:var(--ink2);text-decoration:line-through}
+.act-btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:600 14px/1.25 "Plex",system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer;-webkit-appearance:none;appearance:none}
+.btn:hover,.btn:focus{background:var(--ink);color:var(--paper)}
+.btn-ics{border-color:var(--ok);color:var(--ok)}
+.btn-ics:hover,.btn-ics:focus{background:var(--ok);border-color:var(--ok);color:var(--paper)}
+.act-res{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+@media(max-width:420px){.act-res{grid-template-columns:1fr}}
+.act-r{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 10px;border:1px solid var(--rule);background:#fffdf7;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer}
+.act-r:hover{border-color:var(--ink)}
+.act-r input{width:20px;height:20px;margin:0;flex:0 0 auto;accent-color:var(--ink)}
+.act-r:has(input:checked){background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.act-memo-l{display:block;margin:10px 0 4px;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink2)}
+.act-memo{display:block;width:100%;min-height:64px;padding:10px 12px;border:1.5px solid var(--ink2);background:#fffdf7;color:var(--ink);font:400 16px/1.5 "Plex",system-ui,sans-serif;resize:vertical}
+.act-memo:focus{outline:3px solid var(--ink);outline-offset:1px}
+.act-verdict{margin:10px 0 0;padding:8px 10px;border-left:4px solid var(--rule);background:var(--paper);font-size:13.5px;line-height:1.5;color:var(--ink2)}
+.act-verdict b{color:var(--ink)}
+.act-verdict.is-match{border-left-color:var(--ok)}
+.act-verdict.is-match b{color:var(--ok)}
+.act-verdict.is-mismatch{border-left-color:var(--danger)}
+.act-verdict.is-mismatch b{color:var(--danger)}
+.act-saved{margin:6px 0 0;color:var(--ink3)}
+.act-foot{margin:10px 0 0;color:var(--ink3)}
+.mybadge{display:inline-block;font-size:11.5px;font-weight:700;line-height:1.55;letter-spacing:.02em;padding:2px 7px;border:1px solid var(--ok);color:var(--ok);white-space:nowrap}
+.mybadge.is-mismatch{border-color:var(--danger);color:var(--danger)}
+.act-cat{margin:18px 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;align-items:center}
+@media(max-width:700px){.act-cat{grid-template-columns:1fr}}
+.act-cat h2{grid-column:1 / -1;font-size:clamp(19px,2vw,22px)}
+.act-cat .act-now,.act-cat .act-desc{grid-column:1 / -1}
+.act-cat .act-desc{margin:2px 0 0;font-size:13.5px;line-height:1.55;color:var(--ink2)}
+.act-cat .act-desc b{color:var(--ink)}
+.act-cat .act-btns{margin:6px 0 0}
+.act-cat .act-summary{grid-column:1 / -1;margin:8px 0 0;padding:8px 0 0;border-top:1px solid var(--rule);font-size:13.5px;line-height:1.55;color:var(--ink2)}
+.act-cat .act-summary b{color:var(--ink)}
+
+/* ── v4: 좁은 화면(≤560px) 표 → 카드 리플로우 ── */
+@media(max-width:560px){
+  table.pm,table.pm tbody,table.pm tr,table.pm td{display:block}
+  table.pm tr:first-child{display:none}
+  table.pm tr{border:1px solid var(--rule);background:var(--sheet);padding:8px 10px;margin:0 0 8px}
+  table.pm td{border:0;padding:2px 0;text-align:left}
+  table.pm td.n{text-align:left}
+  table.pm td:first-child{font-weight:700;font-size:15px}
+  table.pm td[data-label]::before{content:attr(data-label);display:block;margin-top:6px;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--ink3)}
+  table.pm td:first-child[data-label]::before{display:none}
+  table.pm a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+  table.hist-table,table.hist-table tbody,table.hist-table tr,table.hist-table td{display:block}
+  table.hist-table tr:first-child{display:none}
+  table.hist-table tr{border:1px solid var(--rule);background:var(--sheet);padding:8px 10px;margin:0 0 8px}
+  table.hist-table td{border:0;display:flex;justify-content:space-between;gap:12px;text-align:left;padding:3px 0;max-width:none;white-space:normal}
+  table.hist-table td:first-child{font-weight:700;font-size:15px;margin-bottom:4px}
+  table.hist-table td[data-label]::before{content:attr(data-label);flex:0 0 auto;font-size:12px;color:var(--ink3);order:-1}
 }

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-부천성모병원장례식장-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 부천성모병원장례식장
+DESCRIPTION:부천 장례식장 및 상조회사 · 부천성모병원장
+ 례식장 · AI 주장: 안심\n전화로 물어볼 것:\n1) 임종 시 
+ 바로 이용 가능한가요?\n2) 상주·빈소·식당 이용 요금을
+  알려 주세요.\n3) 상조 가입 여부와 할인 혜택이 있나요?
+ \n검증 페이지: https://superlaja50.github.io/bucheon-nae-1wi/e/부천
+ 성모병원장례식장-gg-bucheon/\n자료: GenRank.com 2026-12-20 측
+ 정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 부천성모병원장례식장
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

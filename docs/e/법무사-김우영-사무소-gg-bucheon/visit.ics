@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-verify-bucheon//v4 KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ent-법무사-김우영-사무소-gg-bucheon@ai-verify-bucheon
+DTSTAMP:20261226T030000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T003000Z
+SUMMARY:전화 확인 — 법무사 김우영 사무소
+DESCRIPTION:부천 법무사 · 법무사 김우영 사무소 · AI 주장:
+  안심\n전화로 물어볼 것:\n1) 등기·내용증명 업무가 가
+ 능한가요?\n2) 수수료와 소요 기간을 알려 주세요.\n3) 방
+ 문 없이 서류 제출이 되나요?\n검증 페이지: https://superlaj
+ a50.github.io/bucheon-nae-1wi/e/법무사-김우영-사무소-gg-bucheon/\
+ n자료: GenRank.com 2026-12-20 측정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전화로 물어볼 것 3개 — 법무사 김우영 사무소
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
