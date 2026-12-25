@@ -140,7 +140,7 @@ OVERFLOW_JS = """() => {
   return {vw: vw, sw: document.documentElement.scrollWidth, bad: bad.slice(0, 12)};
 }"""
 
-PRIMARY_SEL = ('button, input[type="search"], .chip, .fbtn, .qf-results a, .nav a, .ent .elinks a, '
+PRIMARY_SEL = ('button, input[type="search"], .chip, .fbtn, .qf-results a, .nav a, .ent h3 a, .ent .elinks a, '
                '.story .links a, .catrow .cname, .catrow .cgen, .foot-links a, .ics a, .crumb a, '
                'aside .box a, .callout .call-go a')
 TOUCH_JS = """(sel) => {
@@ -346,6 +346,7 @@ try:
             pg.goto(base + "/e/여월농업공원-캠핑장-gg-bucheon/index.html"); pg.wait_for_load_state("networkidle"); time.sleep(0.2)
             rep["overflow"]["ecamp"] = pg.evaluate(OVERFLOW_JS)
             rep["touch_primary"]["ecamp"] = pg.evaluate(TOUCH_JS, PRIMARY_SEL)
+            rep["links"]["ecamp"] = pg.evaluate(ALL_LINKS_JS)
             pg.screenshot(path=str(OUT / f"v3_{key}_06_검증카드.png"))
             if w == 390:
                 pg.screenshot(path=str(OUT / f"v3_{key}_07_검증카드_전체.png"), full_page=True)
@@ -356,6 +357,7 @@ try:
                 pg.goto(base + path); pg.wait_for_load_state("networkidle"); time.sleep(0.15)
                 rep["overflow"][name] = pg.evaluate(OVERFLOW_JS)
                 rep["touch_primary"][name] = pg.evaluate(TOUCH_JS, PRIMARY_SEL)
+                rep["links"][name] = pg.evaluate(ALL_LINKS_JS)
             report["mobile"][key] = rep
             ctx.close()
 

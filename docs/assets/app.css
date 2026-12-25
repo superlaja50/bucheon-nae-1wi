@@ -306,6 +306,8 @@ pre.code{overflow:auto;padding:14px 16px;border:1.5px solid #c4baa6;background:#
   .nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-bottom:0}
   .ent .elinks{display:flex;flex-wrap:wrap;gap:0 14px}
   .ent .elinks a{display:inline-flex;align-items:center;min-height:44px;margin-right:0}
+  .ent h3 a{display:inline-flex;align-items:center;min-height:44px}
+  .facts .fv a,table.pm a,main p.lead a{display:inline-flex;align-items:center;min-height:44px}
   .story .links a{display:inline-flex;align-items:center;min-height:44px}
   .cnamecell{flex-direction:row;flex-wrap:wrap;align-items:center;gap:0 10px}
   .catrow .cname,.catrow .cgen{display:inline-flex;align-items:center;min-height:44px}
