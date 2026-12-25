@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-24T23:46:24.733Z"
+ },
+ "category": {
+  "key": "places-cafes",
+  "name_ko": "카페 및 베이커리",
+  "name_en": "Cafes & Bakeries",
+  "name_ja": "カフェ・ベーカリー",
+  "level": 2,
+  "geo_mode": null,
+  "priority": null,
+  "t": "place"
+ },
+ "total": 1,
+ "questions": [
+  {
+   "id": "69d5af8f-4d91-471c-b4af-13a25b797f03",
+   "slug": "places-cafes--gg-bucheon",
+   "text": "부천 카페 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 35.14,
+    "search_component": 35.14,
+    "estimate_component": null,
+    "basis": "search_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 55,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-10-20"
+   },
+   "estimates": [],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": {
+    "published": true,
+    "entities": 87,
+    "models_agreeing": 6,
+    "weeks": 4
+   }
+  }
+ ]
+}

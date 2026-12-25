@@ -1,0 +1,156 @@
+@font-face{font-family:"Plex";src:url("../assets/fonts/IBMPlexSansKR-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex";src:url("../assets/fonts/IBMPlexSansKR-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Plex";src:url("../assets/fonts/IBMPlexSansKR-SemiBold.ttf") format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Plex";src:url("../assets/fonts/IBMPlexSansKR-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Myeongjo";src:url("../assets/fonts/NanumMyeongjo-ExtraBold.ttf") format("truetype");font-weight:800;font-display:swap}
+:root{
+  --paper:#f2ede1; --sheet:#faf6ec; --ink:#1b1a17; --ink2:#57524a; --ink3:#7c766a;
+  --line:#c8bfad; --line-soft:#ddd5c5; --seal:#ae372b; --pass:#2e5a43; --warn:#8a5a12; --mark:#e9dcbf;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Plex",system-ui,sans-serif;font-size:16px;line-height:1.62;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+.sheet{max-width:1040px;margin:0 auto;padding:0 20px 72px}
+header.top{display:flex;align-items:baseline;justify-content:space-between;gap:8px 16px;padding:20px 0 14px;border-bottom:2px solid var(--ink)}
+.brand{font-family:"Myeongjo",serif;font-weight:800;font-size:22px;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.brand small{font-family:"Plex";font-weight:500;font-size:12px;letter-spacing:.04em;color:var(--ink2);margin-left:10px}
+nav.top{display:flex;flex-wrap:nowrap;gap:14px;white-space:nowrap}
+nav.top a{font-size:13px;color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--line);white-space:nowrap}
+nav.top a:hover{color:var(--ink);border-color:var(--ink)}
+@media(max-width:600px){
+  header.top{gap:6px 10px;padding:16px 0 10px}
+  .brand{font-size:19px}
+  .brand small{display:none}
+  nav.top{gap:10px}
+  nav.top a{font-size:12.5px}
+}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--ink2);text-transform:none;margin:0 0 8px}
+h1{font-family:"Myeongjo",serif;font-weight:800;font-size:clamp(28px,5.2vw,44px);line-height:1.18;letter-spacing:-.01em;margin:0 0 12px}
+h2{font-family:"Myeongjo",serif;font-weight:800;font-size:clamp(20px,3vw,26px);line-height:1.25;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--ink)}
+h3{font-size:17px;font-weight:700;margin:26px 0 8px}
+p.lead{font-size:17px;color:var(--ink2);margin:0 0 18px;max-width:46em}
+.hero{padding:34px 0 8px}
+.hero .one{font-size:clamp(18px,2.6vw,22px);font-weight:600;line-height:1.45;margin:0 0 6px}
+
+/* 프로필 (누가 가나) */
+.who{background:var(--sheet);border:1px solid var(--ink);padding:14px 16px 16px;margin:22px 0 8px}
+.who .who-label{font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--ink2);margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{appearance:none;background:transparent;border:1px solid var(--line);border-radius:0;color:var(--ink2);
+  font:600 15px/1 "Plex",sans-serif;padding:11px 14px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chip:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.who .hint{font-size:13px;color:var(--ink3);margin:10px 0 0}
+
+/* 목록 행 */
+.catlist{list-style:none;margin:0;padding:0}
+.catrow{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.4fr) auto;gap:6px 18px;align-items:baseline;
+  padding:16px 0;border-bottom:1px solid var(--line)}
+.catrow .cname{font-weight:700;font-size:17px}
+.catrow .cname a{text-decoration:none}
+.catrow .cname a:hover{border-bottom:1px solid var(--ink)}
+.catrow .cname .grp{display:block;font-size:12px;font-weight:500;color:var(--ink3);letter-spacing:.06em}
+.catrow .top1{min-width:0}
+.catrow .top1 .rankpos{font-size:12px;color:var(--ink3);margin-right:6px}
+.catrow .top1 .nm{font-weight:600}
+.catrow .top1 .note{display:block;font-size:13px;color:var(--ink2)}
+.catrow .num{text-align:right;font-variant-numeric:tabular-nums;font-size:13px;color:var(--ink2);white-space:nowrap}
+.catrow .num b{font-size:20px;font-weight:700;color:var(--ink);font-family:"Plex"}
+@media(max-width:720px){
+  .catrow{grid-template-columns:1fr auto;gap:2px 12px}
+  .catrow .top1{grid-column:1 / -1}
+  .catrow .num{grid-row:1;grid-column:2;text-align:right}
+  .catrow .cname{grid-column:1}
+}
+
+/* 호명 점 6개 */
+.six{display:inline-flex;gap:4px;vertical-align:middle}
+.dot{display:inline-flex;align-items:center;justify-content:center;width:27px;height:22px;border:1px solid var(--line);border-radius:0;
+  font-size:11px;letter-spacing:0;font-weight:600;color:var(--ink3);background:transparent}
+.dot.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.dot i{font-style:normal}
+
+/* 업체 행 (카테고리 페이지) */
+.ent{border-top:1px solid var(--line);padding:16px 0 14px}
+.ent:first-child{border-top:1px solid var(--ink)}
+.ent.excl{background:linear-gradient(0deg,transparent,transparent)}
+.ent.excl .ent-name{color:var(--ink2)}
+.ent-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.ent-no{font-family:"Myeongjo",serif;font-weight:800;font-size:20px;min-width:2.1em;color:var(--ink2)}
+.ent-name{font-size:19px;font-weight:700;text-decoration:none}
+.ent-name:hover{border-bottom:1px solid var(--ink)}
+.ent .six{margin-left:auto}
+.ent-meta{font-size:13px;color:var(--ink2);margin:2px 0 0 0;padding-left:0}
+.ent-meta span+span:before{content:" · ";color:var(--line)}
+.verdict{display:inline-block;font-weight:700;font-size:12px;letter-spacing:.06em;padding:2px 7px;border:1px solid currentColor;white-space:nowrap}
+.v-no{color:var(--seal)}
+.v-ok{color:var(--pass)}
+.v-warn{color:var(--warn)}
+.ent .stampbox{display:inline-block;margin-left:6px}
+ul.flags{list-style:none;margin:10px 0 0;padding:0}
+li.flag{margin:8px 0 0;padding:0 0 0 12px;border-left:2px solid var(--line);font-size:14px}
+li.flag b{font-weight:700;margin-right:8px}
+li.flag.flag-women_only,li.flag.flag-men_only{border-left-color:var(--seal)}
+li.flag.flag-closure{border-left-color:var(--warn)}
+.flag-note{font-size:12px;color:var(--ink3)}
+p.quote{margin:3px 0 0;color:var(--ink2);font-size:13.5px;line-height:1.5}
+.q-by{font-weight:600;color:var(--ink);margin-right:4px}
+.ent-links{font-size:12.5px;color:var(--ink3);margin:8px 0 0}
+.ent-links a{color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--line);margin-right:12px}
+
+/* 대형 판정 스탬프 */
+.stamp{display:inline-flex;align-items:center;justify-content:center;width:86px;height:86px;border:3px double var(--seal);border-radius:50%;
+  color:var(--seal);font-family:"Myeongjo",serif;font-weight:800;font-size:17px;line-height:1.1;text-align:center;transform:rotate(-7deg);
+  letter-spacing:.02em;padding:6px}
+.stamp.ok{border-color:var(--pass);color:var(--pass)}
+
+/* 나의 1위 블록 */
+.myfirst{display:grid;grid-template-columns:1fr auto;gap:12px 22px;align-items:center;background:var(--sheet);border:1px solid var(--ink);
+  padding:18px 20px 16px;margin:18px 0 6px}
+.myfirst .lbl{font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--ink2)}
+.myfirst .nm{font-family:"Myeongjo",serif;font-weight:800;font-size:clamp(24px,4.4vw,34px);line-height:1.2;margin:2px 0 2px}
+.myfirst .why{font-size:14px;color:var(--ink2)}
+.myfirst .why b{color:var(--ink)}
+.myfirst .six{margin-top:4px}
+@media(max-width:600px){.myfirst{grid-template-columns:1fr}.myfirst .stampbox{justify-self:start}}
+
+/* 사실 상자 */
+.finds{display:grid;gap:0;margin:8px 0 0;border-top:1px solid var(--ink)}
+.finds article{padding:14px 0 12px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:64px 1fr;gap:4px 16px}
+.finds .fnum{font-family:"Myeongjo",serif;font-weight:800;font-size:28px;color:var(--ink2);line-height:1}
+.finds h3{margin:0 0 2px;font-size:17px}
+.finds p{margin:0;color:var(--ink2);font-size:14.5px}
+.finds .srclink{font-size:12.5px;color:var(--ink3);margin-top:4px;display:block}
+
+/* 전화 질문 / 출처 */
+.ask{list-style:none;margin:8px 0 0;padding:0;counter-reset:ask}
+.ask li{counter-increment:ask;padding:8px 0 8px 30px;border-bottom:1px solid var(--line-soft);position:relative;font-size:15px}
+.ask li:before{content:counter(ask,decimal-leading-zero);position:absolute;left:0;top:9px;font-size:11px;font-weight:600;color:var(--ink3);letter-spacing:.08em}
+ul.srclist{list-style:none;margin:8px 0 0;padding:0}
+ul.srclist li{padding:7px 0;border-bottom:1px solid var(--line-soft);font-size:13px;line-height:1.45}
+ul.srclist li b{font-weight:600;font-size:13.5px}
+ul.srclist li .st{color:var(--ink2);margin-left:6px}
+ul.srclist li .sn{float:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+ul.srclist li .sm{display:block;font-size:11.5px;color:var(--ink3);margin-top:1px}
+.small{font-size:12.5px;color:var(--ink3)}
+.meta-line{font-size:13px;color:var(--ink2);margin:6px 0 0}
+.weekbadge{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;border:1px solid var(--ink2);padding:3px 8px;margin-right:8px;white-space:nowrap}
+.crumb{font-size:13px;color:var(--ink2);margin:18px 0 8px}
+.crumb a{text-decoration:none;border-bottom:1px solid var(--line)}
+.twocol{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+@media(min-width:920px){.twocol{grid-template-columns:minmax(0,1fr) 280px;gap:44px}.twocol aside{position:sticky;top:16px;align-self:start}}
+aside.box{border-top:2px solid var(--ink);padding-top:10px;margin-top:36px}
+aside.box h3{margin-top:0}
+footer.foot{margin-top:56px;border-top:2px solid var(--ink);padding-top:14px;font-size:12.5px;color:var(--ink2)}
+footer.foot p{margin:4px 0}
+footer.foot a{color:var(--ink2)}
+.src-note{font-size:12px;color:var(--ink3)}
+.ics{margin-top:8px}
+.ics a{font-size:13px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink)}
+table.pm{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
+table.pm th,table.pm td{border-bottom:1px solid var(--line-soft);padding:7px 6px;text-align:left}
+table.pm td.n,table.pm th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:11.5px;border:1px solid var(--line);padding:1px 6px;margin:2px 4px 0 0;color:var(--ink2)}
+.tag.women_only,.tag.men_only,.tag.closure{border-color:var(--seal);color:var(--seal)}
+.hidden{display:none}

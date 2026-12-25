@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-24T23:45:49.827Z"
+ },
+ "category": {
+  "key": "services-health-pediatrics",
+  "name_ko": "소아과",
+  "name_en": "Pediatric Clinics",
+  "name_ja": "小児科",
+  "level": 3,
+  "geo_mode": null,
+  "priority": null,
+  "t": "organization"
+ },
+ "total": 1,
+ "questions": [
+  {
+   "id": "7bbcf2c0-7ae6-4173-b48f-900acbdfac3d",
+   "slug": "services-health-pediatrics--gg-bucheon",
+   "text": "부천 소아과 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 44.23,
+    "search_component": 44.23,
+    "estimate_component": null,
+    "basis": "search_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 7,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-10-20"
+   },
+   "estimates": [],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": {
+    "published": true,
+    "entities": 57,
+    "models_agreeing": 6,
+    "weeks": 4
+   }
+  }
+ ]
+}

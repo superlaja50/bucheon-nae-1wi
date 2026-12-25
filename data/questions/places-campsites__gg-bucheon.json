@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-24T23:46:31.701Z"
+ },
+ "category": {
+  "key": "places-campsites",
+  "name_ko": "캠핑장 및 글램핑",
+  "name_en": "Campsites & Glamping",
+  "name_ja": "キャンプ場・グランピング",
+  "level": 3,
+  "geo_mode": null,
+  "priority": null,
+  "t": "place"
+ },
+ "total": 1,
+ "questions": [
+  {
+   "id": "c746a611-2301-4864-8bb1-c1945386fc4a",
+   "slug": "places-campsites--gg-bucheon",
+   "text": "부천 캠핑장 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 11.11,
+    "search_component": 11.11,
+    "estimate_component": null,
+    "basis": "search_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 7,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-10-20"
+   },
+   "estimates": [],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": {
+    "published": true,
+    "entities": 54,
+    "models_agreeing": 5,
+    "weeks": 4
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-24T23:46:10.835Z"
+ },
+ "category": {
+  "key": "services-fitness-martial-arts",
+  "name_ko": "태권도장 및 무술 도장",
+  "name_en": "Martial Arts Academies",
+  "name_ja": "格闘技ジム・武道",
+  "level": 3,
+  "geo_mode": null,
+  "priority": null,
+  "t": "organization"
+ },
+ "total": 1,
+ "questions": [
+  {
+   "id": "765de309-21ca-419b-b24a-ee871257d97a",
+   "slug": "services-fitness-martial-arts--gg-bucheon",
+   "text": "부천 태권도장 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 88.46,
+    "search_component": 88.46,
+    "estimate_component": null,
+    "basis": "search_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 3,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-10-20"
+   },
+   "estimates": [],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": {
+    "published": true,
+    "entities": 71,
+    "models_agreeing": 7,
+    "weeks": 4
+   }
+  }
+ ]
+}

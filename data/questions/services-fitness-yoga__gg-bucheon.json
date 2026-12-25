@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-24T23:46:45.497Z"
+ },
+ "category": {
+  "key": "services-fitness-yoga",
+  "name_ko": "요가 및 필라테스 스튜디오",
+  "name_en": "Yoga & Pilates Studios",
+  "name_ja": "ヨガ・ピラティス",
+  "level": 3,
+  "geo_mode": null,
+  "priority": null,
+  "t": "organization"
+ },
+ "total": 1,
+ "questions": [
+  {
+   "id": "5d84a49c-9f3c-4414-b6dd-a3df2b6bc998",
+   "slug": "services-fitness-yoga--gg-bucheon",
+   "text": "부천 필라테스 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 65.75,
+    "search_component": 65.75,
+    "estimate_component": null,
+    "basis": "search_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 10,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-10-20"
+   },
+   "estimates": [],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": {
+    "published": true,
+    "entities": 62,
+    "models_agreeing": 5,
+    "weeks": 4
+   }
+  }
+ ]
+}

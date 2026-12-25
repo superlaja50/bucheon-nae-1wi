@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-24T23:46:17.866Z"
+ },
+ "category": {
+  "key": "places-dining-korean",
+  "name_ko": "한식당",
+  "name_en": "Korean Restaurants",
+  "name_ja": "韓国料理店",
+  "level": 3,
+  "geo_mode": null,
+  "priority": null,
+  "t": "place"
+ },
+ "total": 1,
+ "questions": [
+  {
+   "id": "bd45aeec-bf50-4c0e-a139-57953d3d4667",
+   "slug": "places-dining-korean--gg-bucheon",
+   "text": "부천 한식 맛집 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": "6c52c2eb-639e-4d5a-bdfd-116f37aaf7c9",
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 31.15,
+    "search_component": 31.15,
+    "estimate_component": null,
+    "basis": "search_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 6,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-03"
+   },
+   "estimates": [],
+   "first_measured_week": "2026-12-06",
+   "weeks_measured": 3,
+   "gate": {
+    "published": false,
+    "entities": 65,
+    "models_agreeing": 5,
+    "weeks": 3
+   }
+  }
+ ]
+}

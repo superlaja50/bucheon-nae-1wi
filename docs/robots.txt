@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://superlaja50.github.io/bucheon-nae-1wi/sitemap.xml
